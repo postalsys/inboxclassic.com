@@ -115,7 +115,7 @@
     <li>Open the account’s properties in <b>File</b> &gt; <b>Accounts</b> and check the server names and ports.</li>
     <li>If sending fails, check the outgoing server’s security and port: typically SSL/TLS on port 465 or STARTTLS on port 587. Some networks block the mail ports, port 25 in particular.</li>
 </ol>
-<p>Inbox Classic tries again at the next check for mail. To try now, click <b>Send/Recv</b>.</p>
+<p>Inbox Classic tries again at the next check for mail. After two consecutive connection failures, a connection warning appears beside the account in the folder list and above its message list. To try now, click the warning icon, <b>Try Again</b> in the bar, or <b>Send/Recv</b>. The warning disappears when the account reconnects.</p>
 <p>A message you send without a connection stays in the local Outbox. Inbox Classic retries when it can connect; the server may still reject the message.</p>
 <nav class="related"><a href="drafts-outbox.html">Drafts and the Outbox</a> <a href="certificate-errors.html">Certificate errors</a> <a href="message-not-shown.html">A message is not shown</a></nav>
 </main></div>

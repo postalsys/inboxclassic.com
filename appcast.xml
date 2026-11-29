@@ -3,6 +3,38 @@
     <channel>
         <title>Inbox Classic</title>
         <item>
+            <title>0.23.0</title>
+            <pubDate>Sun, 29 Nov 2026 03:59:14 +0200</pubDate>
+            <sparkle:version>0.23.0</sparkle:version>
+            <sparkle:shortVersionString>0.23.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## [0.23.0](https://github.com/postalsys/inbox-classic/compare/v0.22.0...v0.23.0) (2026-11-28)
+
+Accounts that say when they are signed out, a reading pane that looks native on every platform, and big folders that stay fast.
+
+### Features
+
+* **Accounts say when they are signed out.** When a server refuses a password or a sign-in, or Microsoft 365 or Google ends one, a warning appears beside the account in the folder list (beside its Inbox when you have one account), with a bar above its messages that explains what to do. Click the warning or the bar's button to sign in again or enter the password. Inbox Classic asks once, then shows the warning in the status bar and on the tray or Dock icon, and the Outbox keeps your messages until you are back. An account that cannot reach its server twice in a row gets a gray warning. Organizations that need an administrator's approval, mailboxes with IMAP turned off and a browser sign-in to another address each have their own explanation. Retries slow down while signed out, so a wrong password does not get the mailbox locked. Also in Tools > Sign In Again.
+* **A native conversation view.** The messages of a conversation in the reading pane now look like the system's own mail apps: classic sunken panes on Windows, Mail-style cards on the Mac and libadwaita cards on Linux.
+* **Conversation commands in Windows' View menu.** Next and Previous in Conversation, Open All Messages and Fold All Messages, as on the Mac and Linux.
+
+### Performance Improvements
+
+* **Large folders stay fast.** Lists of 200,000 messages and more scroll, sort and select without delays on Linux, the Mac and Windows.
+
+### Bug Fixes
+
+* All messages of a conversation show their text after Open All, also one that arrives while the conversation is being built.
+* A very long message (a log of thousands of lines) scrolls inside its part of the reading pane instead of making the app run out of memory on Linux.
+* Windows no longer crashes now and then while switching folders with a conversation in the reading pane.
+* Translations reviewed for all 34 languages.
+
+
+]]></description>
+            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.23.0/InboxClassic.dmg" length="31238970" type="application/octet-stream" sparkle:edSignature="+Ox3bFFsd08CFStswEaG0JHfhB3UmFL5l1jklLQxD59FOajWAY/4XyzjpURAEftjSoDkJmWNbt6OAOy80OC1CQ=="/>
+        </item>
+        <item>
             <title>0.22.0</title>
             <pubDate>Thu, 26 Nov 2026 11:19:43 +0200</pubDate>
             <sparkle:version>0.22.0</sparkle:version>
@@ -54,39 +86,6 @@ Publish your encryption key and find other people's, and sender checks that a fo
 * **Brand logos need the provider's own logo check**, aligned with the sender, and a certified mark where the provider reports one.
 ]]></description>
             <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.21.0/InboxClassic.dmg" length="30084807" type="application/octet-stream" sparkle:edSignature="j/P6/gj1Pyq6DD6KMOa5mGb+5FwbgV2m3lElgxmiaVA4LWHmEOCJx9xtJc8mFbvVncxkXBLmjCnUNPyL+6VgCA=="/>
-        </item>
-        <item>
-            <title>0.20.1</title>
-            <pubDate>Sun, 22 Nov 2026 18:38:36 +0200</pubDate>
-            <sparkle:version>0.20.1</sparkle:version>
-            <sparkle:shortVersionString>0.20.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## [0.20.1](https://github.com/postalsys/inbox-classic/compare/v0.19.1...v0.20.1) (2026-11-22)
-
-Six new languages, a mailing-list bar for unsubscribing, and search that finds words written without spaces.
-
-### Features
-
-* **Japanese, Simplified Chinese, Traditional Chinese, Korean, Indonesian and Vietnamese.** The windows, the menus and the help in each, reviewed. Chinese follows your system: Taiwan, Hong Kong and Macau get Traditional Chinese, other regions Simplified. On Windows, Japanese, Chinese and Korean are drawn in the font Windows itself uses for them.
-* **Search finds Chinese, Japanese and Korean words** inside a subject or message, though these languages write no spaces between words. Replies and forwards recognise their reply prefixes (回复, 返信, 회신, 转发 and others), so a subject no longer collects "Re: 回复:".
-* **A mailing-list bar replaces the Unsubscribe link.** A message from a list shows a bar naming the list, with an Unsubscribe button. Unsubscribe from List is also in the Message menu and on a message's right-click menu. After you unsubscribe, the bar says when you asked, and tells you if the list keeps writing more than two days later.
-* **The other actions that looked like links are now buttons**: Download Pictures, Try Again, Create Rule and Clear search, and the setup buttons of Add Mail Account and AI Agents.
-* **A folder opens with a message.** Coming back to a folder shows the message you left it on, a folder opened for the first time shows its newest message, and the app starts in the folder it was closed in.
-* **Outlook.com and Microsoft 365 mail gets sign-in code cards, one-click Unsubscribe, brand logos and confirmed senders.** Microsoft gives its verdict on a sender in a different header from other providers, which the app now reads.
-* **Flag changes are not lost.** Read, flagged, colours and junk marks made offline, or while a connection failed, reach the server on the next Send/Recv.
-
-### Bug Fixes
-
-* **Typing Chinese, Japanese or Korean:** on the Mac, the search box no longer searches text you are still composing; on Linux, Enter in an address field confirms the composition instead of picking an address.
-* **On Windows, message boxes' buttons (Yes, No, OK, Cancel) are in the app's language,** not in Windows' own.
-* **Undo brings back every copy of a message moved together,** such as one delivered both by a mailing list and as a Cc.
-* **Undo and Mark All Read work on more than 1000 messages** with servers that limit how many one command may touch, and selecting thousands of separate messages no longer fails.
-* **Lists stay where you scrolled them** when they are read again after new mail, and a click while a list is being read is no longer lost.
-* **On Linux, rows drawn while scrolling quickly are filled in**, a row selected while still blank keeps its message, and a draft always opens.
-* **Unsubscribe by mail from a message window** writes from that message's account, on the Mac and Linux.
-]]></description>
-            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.20.1/InboxClassic.dmg" length="29547296" type="application/octet-stream" sparkle:edSignature="O3Bh7VEugZk0QGle03jzPfE3U8QN4NPPdBPuDoRoHVe5SjxHAAwLnPrDb/Ug8CNONrna9904fg+FDVKm/G+0Dg=="/>
         </item>
     </channel>
 </rss>

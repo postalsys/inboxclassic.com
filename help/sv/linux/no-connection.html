@@ -104,10 +104,10 @@
 <p class="summary">Vad du kan göra när e-postservern inte går att nå eller inte svarar.</p>
 <p>Du kan se något av följande i statusfältet eller läsfönstret:</p>
 <ul>
-    <li>”anslutningsfel: …”</li>
-    <li>”servern svarade inte i tid”</li>
+    <li>”connection error: …”</li>
+    <li>”the server did not answer in time”</li>
     <li>”anslutningen till servern misslyckades (…)”</li>
-    <li>”Det gick inte att nå e-postservern (…).”</li>
+    <li>”Anslutningen till e-postservern misslyckades eller avbröts (…).”</li>
 </ul>
 <p>Så här åtgärdar du det:</p>
 <ol>
@@ -115,8 +115,8 @@
     <li>Öppna kontots egenskaper i <b>Arkiv</b> &gt; <b>Konton</b> och kontrollera servernamnen och portarna.</li>
     <li>Om det inte går att skicka kontrollerar du leverantörens inställningar för utgående e-post. Kontrollera även säkerhetstypen: vanliga kombinationer är SSL/TLS med port 465 eller STARTTLS med port 587. Vissa nätverk blockerar e-postportarna, särskilt port 25.</li>
 </ol>
-<p>Inbox Classic försöker igen nästa gång e-posten kontrolleras. Om du vill försöka nu klickar du på <b>Skicka/ta emot</b>.</p>
-<p>Ett meddelande som du skickar när det inte finns någon anslutning väntar i Utkorgen medan Inbox Classic försöker igen. Om sändningen misslyckas visas ett fel; kontrollera Utkorgen för att se om meddelandet fortfarande väntar.</p>
+<p>Inbox Classic försöker igen nästa gång e-posten kontrolleras. Efter två anslutningsfel i följd visas en varning bredvid kontot i mapplistan och ovanför dess meddelandelista. Klicka på varningsikonen, på <b>Försök igen</b> i fältet eller på <b>Skicka/ta emot</b> för att försöka nu. Varningen försvinner när kontot ansluter igen.</p>
+<p>Ett meddelande som du skickar utan anslutning blir kvar i den lokala Utkorgen. Inbox Classic försöker igen när det går att ansluta; servern kan fortfarande avvisa meddelandet.</p>
 <nav class="related"><a href="drafts-outbox.html">Utkast och Utkorgen</a> <a href="certificate-errors.html">Certifikatfel</a> <a href="message-not-shown.html">Ett meddelande visas inte</a></nav>
 </main></div>
 </body>

@@ -107,7 +107,7 @@
     <li>«connection error: …»</li>
     <li>«the server did not answer in time»</li>
     <li>«a ligação ao servidor falhou (…)»</li>
-    <li>«Não foi possível obter a mensagem do servidor de correio (…).»</li>
+    <li>«A ligação ao servidor de correio falhou ou foi interrompida (…).»</li>
 </ul>
 <p>Para resolver:</p>
 <ol>
@@ -115,8 +115,8 @@
     <li>Abra as propriedades da conta em <b>Ficheiro</b> &gt; <b>Contas</b> e verifique os nomes dos servidores e as portas.</li>
     <li>Se o envio falhar, confirme a porta e o modo de encriptação indicados pelo fornecedor, por exemplo SSL/TLS na porta 465 ou STARTTLS na porta 587. Algumas redes bloqueiam as portas de correio, em especial a porta 25.</li>
 </ol>
-<p>O Inbox Classic tenta novamente na próxima verificação de correio. Para tentar de imediato, clique em <b>Enviar/Receber</b>.</p>
-<p>Uma mensagem que envie sem ligação fica na Caixa de Saída até ser possível contactar o servidor e concluir o envio. Uma ligação restabelecida permite nova tentativa, mas não garante que o envio seja aceite.</p>
+<p>O Inbox Classic tenta novamente na próxima verificação de correio. Após duas falhas de ligação consecutivas, aparece um aviso junto da conta na lista de pastas e por cima da respetiva lista de mensagens. Para tentar agora, clique no ícone de aviso, em <b>Tentar novamente</b> na barra ou em <b>Enviar/Receber</b>. O aviso desaparece quando a conta volta a ligar-se.</p>
+<p>Uma mensagem que envie sem ligação fica na Caixa de Saída local. O Inbox Classic tenta novamente quando consegue ligar-se; o servidor ainda pode recusar a mensagem.</p>
 <nav class="related"><a href="drafts-outbox.html">Rascunhos e Caixa de Saída</a> <a href="certificate-errors.html">Erros de certificado</a> <a href="message-not-shown.html">Uma mensagem não é mostrada</a></nav>
 </main></div>
 </body>
