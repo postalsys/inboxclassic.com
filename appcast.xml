@@ -3,6 +3,22 @@
     <channel>
         <title>Inbox Classic</title>
         <item>
+            <title>0.23.1</title>
+            <pubDate>Sun, 29 Nov 2026 07:35:05 +0200</pubDate>
+            <sparkle:version>0.23.1</sparkle:version>
+            <sparkle:shortVersionString>0.23.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## [0.23.1](https://github.com/postalsys/inbox-classic/compare/v0.23.0...v0.23.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* **windows:** the "1 file" button in the reading pane no longer shows a stray line when the pictures bar appears ([62cb3e4](https://github.com/postalsys/inbox-classic/commit/62cb3e4b2b01dbdb9cfeb99f290cbdfaf0304d4b))
+]]></description>
+            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.23.1/InboxClassic.dmg" length="31242885" type="application/octet-stream" sparkle:edSignature="2kV83HETpvIMt3x7HWL3M7aqx+ju+vOUlSGcjQwwr5it3yGwLc/cEYPK6rqlRKCrmXCLTz3IRwOnleZv2DtaAA=="/>
+        </item>
+        <item>
             <title>0.23.0</title>
             <pubDate>Sun, 29 Nov 2026 03:59:14 +0200</pubDate>
             <sparkle:version>0.23.0</sparkle:version>
@@ -59,33 +75,6 @@ Emoji reactions, the whole conversation in the reading pane, settings that follo
 * **The Options tabs fit in every language.**
 ]]></description>
             <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.22.0/InboxClassic.dmg" length="30790585" type="application/octet-stream" sparkle:edSignature="Rjhfe6Ll+axQ2UqLozWCnXFPfKx9P2v29klBEbdcjWGQoEtQyLIWB3ybAVJDEtARIAthm2Z/YDCDdsOTRreEBA=="/>
-        </item>
-        <item>
-            <title>0.21.0</title>
-            <pubDate>Mon, 23 Nov 2026 18:39:43 +0200</pubDate>
-            <sparkle:version>0.21.0</sparkle:version>
-            <sparkle:shortVersionString>0.21.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## [0.21.0](https://github.com/postalsys/inbox-classic/compare/v0.20.1...v0.21.0) (2026-11-23)
-
-Publish your encryption key and find other people's, and sender checks that a forged message can no longer fool.
-
-### Features
-
-* **Publish your key.** Encryption Keys > Publish puts your public key on keys.openpgp.org so others can find it by your address. The server sends a confirmation link to each address not yet listed; an address is listed only once you open its link.
-* **Find Key.** A message signed with a key you do not have offers Find Key beside its label: the key is looked up by its fingerprint, and the label then names who signed it. Contact Properties has Find Key for a contact without a usable key, and Encrypt looks up recipients' keys by itself, first at the address's own domain, then on keys.openpgp.org (which can be turned off in Reading settings).
-* **Import from Clipboard** in Encryption Keys adds a key copied as text, and **Import Key** on a key attached to a message adds it from the message. Keys that come in mail are taken as public keys only.
-* **The Address Book marks contacts who have a key**, with a stronger mark for keys you have verified.
-* **Trust sender checks from**, in Account Properties, names the servers whose checks on senders the account believes. It is filled in for well-known providers (with every regional Zoho server), and you can add your own server's name if it writes its checks under another one.
-
-### Bug Fixes
-
-* **Sender checks only believe your own provider's newest verdict**, the one your mail server writes on top of the message. A sender could write a verdict of their own lower down; at Zoho, which keeps such headers and whose own verdicts the app did not recognise, a forged message could show as a confirmed sender, offer a sign-in code card or show a brand logo. Messages from the last 90 days are checked again in the background after the update.
-* **More real senders are confirmed.** Mail from a subdomain of a confirmed domain (such as news.shop.com for shop.com) now counts, as do Gmail, Yahoo and GMX verdicts that name the signer only by its address, and verdicts with comments inside them (as some self-hosted servers write).
-* **Brand logos need the provider's own logo check**, aligned with the sender, and a certified mark where the provider reports one.
-]]></description>
-            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.21.0/InboxClassic.dmg" length="30084807" type="application/octet-stream" sparkle:edSignature="j/P6/gj1Pyq6DD6KMOa5mGb+5FwbgV2m3lElgxmiaVA4LWHmEOCJx9xtJc8mFbvVncxkXBLmjCnUNPyL+6VgCA=="/>
         </item>
     </channel>
 </rss>
