@@ -44,18 +44,24 @@
                 // private mode, the theme just does not persist
             }
             updateToggleIcons();
+            document.dispatchEvent(new Event('themechange'));
         });
     }
 
     if (window.matchMedia) {
-        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', updateToggleIcons);
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+            updateToggleIcons();
+            document.dispatchEvent(new Event('themechange'));
+        });
     }
     updateToggleIcons();
+    window.inboxclassicTheme = effectiveTheme;
 })();
 
 // The visitor's platform: its download is the button, the others are links
-// under it, and the screenshots are its own. Without this all three downloads
-// show, Windows first, with the Windows screenshots.
+// under it, and the screenshots are its own, the main window light or dark as
+// the page is. Without this all three downloads show, Windows first, with the
+// light Windows screenshots.
 (function () {
     let platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
     let agent = navigator.userAgent;
@@ -72,17 +78,19 @@
     // jump when one is swapped in; update these when the screenshots change
     let sizes = {
         windows: {
-            'read-1-html': [1086, 753],
-            'account-1-form': [442, 341],
-            'find-2-every-folder': [1086, 399],
-            'pictures-4-list': [1086, 753],
-            'write-5-new': [746, 400],
-            'write-31-encrypt': [746, 400],
-            'agents-4-send': [602, 471]
+            'read-1-html': [1084, 751],
+            'read-1c-html-dark': [1084, 751],
+            'account-1-form': [440, 421],
+            'find-2-every-folder': [1084, 398],
+            'pictures-4-list': [1084, 751],
+            'write-5-new': [744, 400],
+            'write-31-encrypt': [744, 400],
+            'agents-4-send': [600, 473]
         },
         mac: {
             'read-1-html': [1100, 811],
-            'account-1-form': [480, 448],
+            'read-1c-html-dark': [1100, 811],
+            'account-1-form': [480, 510],
             'find-2-every-folder': [1100, 478],
             'pictures-4-list': [1100, 805],
             'write-5-new': [760, 400],
@@ -91,7 +99,8 @@
         },
         linux: {
             'read-1-html': [1250, 750],
-            'account-1-form': [540, 504],
+            'read-1c-html-dark': [1250, 750],
+            'account-1-form': [540, 548],
             'find-2-every-folder': [1250, 398],
             'pictures-4-list': [1240, 740],
             'write-5-new': [750, 400],
@@ -100,17 +109,38 @@
         }
     };
 
-    function choose(chosen) {
-        document.documentElement.setAttribute('data-os', chosen);
+    // the platform whose screenshots show: Windows until one is chosen
+    let shown = 'windows';
+
+    // each screenshot of the platform shown; one with data-shot-dark (the
+    // main window at the top) is that platform's dark one while the page is
+    // dark, with its own alt text from data-alt-dark
+    function showShots() {
+        let dark = window.inboxclassicTheme && window.inboxclassicTheme() === 'dark';
         for (let img of document.querySelectorAll('img[data-shot]')) {
-            let name = img.getAttribute('data-shot');
-            let size = sizes[chosen] && sizes[chosen][name];
-            img.src = 'img/' + chosen + '/' + name + '.png';
+            if (!img.hasAttribute('data-alt-light')) {
+                img.setAttribute('data-alt-light', img.alt);
+            }
+            let darkName = dark && img.getAttribute('data-shot-dark');
+            let name = darkName || img.getAttribute('data-shot');
+            let size = sizes[shown] && sizes[shown][name];
+            let src = 'img/' + shown + '/' + name + '.png';
+            if (img.getAttribute('src') !== src) {
+                img.src = src;
+            }
+            img.alt = darkName ? img.getAttribute('data-alt-dark') : img.getAttribute('data-alt-light');
+            img.classList.toggle('app-shot-dark', Boolean(darkName));
             if (size) {
                 img.width = size[0];
                 img.height = size[1];
             }
         }
+    }
+
+    function choose(chosen) {
+        document.documentElement.setAttribute('data-os', chosen);
+        shown = chosen;
+        showShots();
     }
 
     for (let link of document.querySelectorAll('.os-also a')) {
@@ -119,11 +149,14 @@
             choose(link.getAttribute('data-os'));
         });
     }
+    document.addEventListener('themechange', showShots);
 
     // a link to one platform's download (#download-mac) chooses it
     let linked = /^#download-(windows|mac|linux)$/.exec(location.hash);
     if (linked || os) {
         choose(linked ? linked[1] : os);
+    } else {
+        showShots();
     }
 })();
 

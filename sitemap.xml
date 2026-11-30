@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://inboxclassic.com/</loc>
-        <lastmod>2026-11-19</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <image:image><image:loc>https://inboxclassic.com/img/windows/read-1-html.png</image:loc></image:image>
         <image:image><image:loc>https://inboxclassic.com/img/windows/account-1-form.png</image:loc></image:image>
         <image:image><image:loc>https://inboxclassic.com/img/windows/find-2-every-folder.png</image:loc></image:image>
@@ -11,6 +11,7 @@
         <image:image><image:loc>https://inboxclassic.com/img/windows/write-31-encrypt.png</image:loc></image:image>
         <image:image><image:loc>https://inboxclassic.com/img/mac/read-1-html.png</image:loc></image:image>
         <image:image><image:loc>https://inboxclassic.com/img/linux/read-1-html.png</image:loc></image:image>
+        <image:image><image:loc>https://inboxclassic.com/img/windows/read-1c-html-dark.png</image:loc></image:image>
     </url>
     <url>
         <loc>https://inboxclassic.com/privacy</loc>
