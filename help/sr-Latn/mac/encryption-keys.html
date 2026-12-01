@@ -79,7 +79,7 @@
 </ul>
 <h2>Rešavanje problema</h2>
 <ul>
-<li><a href="password-not-accepted.html">Lozinka nije prihvaćena</a></li>
+<li><a href="password-not-accepted.html">Prijava i pristup poštanskom sandučetu</a></li>
 <li><a href="certificate-errors.html">Greške sertifikata</a></li>
 <li><a href="encryption-errors.html">Greške šifrovanja</a></li>
 <li><a href="no-connection.html">Inbox Classic ne može da se poveže</a></li>
@@ -118,13 +118,13 @@
 <p>Ključ kontakta se od tada koristi za njegovu adresu. Ako se kasnije pojavi drugi ključ za istu adresu, i dalje se koristi trenutni, dok novi ne izaberete u svojstvima kontakta.</p>
 <p>Da biste podelili svoj javni ključ, izaberite ga i kliknite na <b>Izvezi</b>. Ključ naloga možete da izaberete i u njegovim svojstvima, na kartici <b>Bezbednost</b>.</p>
 <h2>Traženje ključeva</h2>
-<p>Kada uključite šifrovanje za primaoca koji nema ključ, Inbox Classic prvo traži na domenu njegove adrese, a zatim na keys.openpgp.org ako je ta pretraga uključena. Da biste sami potražili ključ kontakta koji nedostaje ili nije upotrebljiv, otvorite kontakt u adresaru i kliknite na <b>Pronađi ključ</b>. Adresar označava kontakte sa upotrebljivim ključevima, a izraženija oznaka označava ključeve sa potvrđenim vlasnikom.</p>
+<p>Kada uključite šifrovanje za primaoca koji nema ključ, Inbox Classic prvo traži u domenu njegove adrese. Ako tamo ne pronađe ključ, traži na keys.openpgp.org ako je ta pretraga uključena. Da biste sami potražili ključ koji nedostaje ili nije upotrebljiv, otvorite kontakt u Adresaru. Kliknite na <b>Pronađi ključ</b> u redu odgovarajuće adrese. Ako ključ nije pronađen, Inbox Classic to javlja. Ako pretraga nije dostupna, proverite internet vezu i pokušajte ponovo kasnije. Adresar označava kontakte sa upotrebljivim ključevima, a izraženija oznaka označava ključeve sa potvrđenim vlasnikom.</p>
 <p>Poruka potpisana ključem koji nemate prikazuje oznaku da ključ nije poznat. Kliknite na <b>Pronađi ključ</b> pored oznake da biste ga potražili na keys.openpgp.org. Šalje se otisak ili identifikator ključa iz potpisa, a ne adresa e-pošte. Ako je ključ pronađen, Inbox Classic ponovo proverava potpis i ažurira oznaku. Pronalaženje ključa ne potvrđuje njegovog vlasnika.</p>
 <p>Da biste isključili pretragu ključeva na keys.openpgp.org, isključite opciju <b>Traži ključeve na keys.openpgp.org</b> u podešavanjima Inbox Classic &gt; <b>Podešavanja</b> &gt; <b>Čitanje</b>.</p>
 <h2>Objavljivanje sopstvenog ključa</h2>
 <p>Da bi drugi mogli da pronađu vaš ključ, izaberite jedan od svojih ključeva i kliknite na <b>Objavi</b>. Inbox Classic otprema njegov javni deo na keys.openpgp.org i traži veze za potvrdu adresa koje još nisu u imeniku. Otvorite svaku vezu da bi ključ mogao da se pronađe po toj adresi. Već navedene adrese ne zahtevaju novu potvrdu.</p>
 <h2>Ključevi koji se prenose poštom</h2>
-<p>Ako je Autocrypt uključen i vašoj adresi za slanje dodeljen ključ, Inbox Classic šalje javni ključ uz vaše poruke. Druge aplikacije mogu da ga koriste za slanje šifrovanih poruka na vašu adresu. Kada otvorite primljenu poruku, Inbox Classic može da sačuva i javni ključ pošiljaoca. Time se ne potvrđuje kome ključ pripada. Da biste prestali da šaljete svoj ključ, isključite opciju <b>Šalji moj javni ključ uz moje poruke (Autocrypt)</b> na kartici <b>Bezbednost</b> u svojstvima naloga.</p>
+<p>Ako je Autocrypt uključen i vašoj adresi za slanje dodeljen ključ, Inbox Classic šalje javni ključ uz vaše poruke. Druge aplikacije mogu da ga koriste za slanje šifrovanih poruka na vašu adresu. Kada otvorite primljenu poruku, Inbox Classic može da sačuva i javni ključ pošiljaoca. Time se ne potvrđuje kome ključ pripada. Ako adresa već ima drugi ključ, novi čeka na vaš izbor. Da biste prestali da šaljete svoj ključ, isključite opciju <b>Šalji moj javni ključ uz moje poruke (Autocrypt)</b> na kartici <b>Bezbednost</b> u svojstvima naloga.</p>
 <h2>Istekli, opozvani i uklonjeni ključevi</h2>
 <p>Istekli ili opozvani ključ označen je u listi i više se ne koristi za novo šifrovanje. Kasniji istek ključa sam po sebi ne poništava potpise napravljene dok je ključ važio. Da biste prestali da koristite ključ, izaberite ga i kliknite na <b>Ukloni</b>. Pre uklanjanja sopstvenog ključa sačuvajte rezervnu kopiju jer vam može zatrebati za dešifrovanje starije pošte.</p>
 <nav class="related"><a href="verify-a-key.html">Provera ključa kontakta</a> <a href="address-book.html">Adresar</a> <a href="manage-accounts.html">Uređivanje, razmeštanje i uklanjanje naloga</a></nav>

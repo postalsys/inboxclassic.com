@@ -79,7 +79,7 @@
 </ul>
 <h2>Problēmu novēršana</h2>
 <ul>
-<li><a href="password-not-accepted.html">Parole netiek pieņemta</a></li>
+<li><a href="password-not-accepted.html">Pierakstīšanās un piekļuve pastkastei</a></li>
 <li><a href="certificate-errors.html">Sertifikātu kļūdas</a></li>
 <li><a href="encryption-errors.html">Šifrēšanas kļūdas</a></li>
 <li><a href="no-connection.html">Inbox Classic nevar izveidot savienojumu</a></li>
@@ -104,11 +104,16 @@
 <h1>Ziņojumu lasīšana</h1>
 <p class="summary">Lasiet ziņojumu lasīšanas rūtī vai atsevišķā logā un pārvietojieties pa pastu ar tastatūru.</p>
 <p>Atlasiet ziņojumu sarakstā, lai to redzētu lasīšanas rūtī zem informācijas par sūtītāju, datumu, adresātiem un tematu. Ziņojums tiek atzīmēts kā lasīts, kad tas ir bijis redzams vienu sekundi. Saraksts rāda katra ziņojuma datumu, bet nekad vēlāku par tā saņemšanas brīdi, tāpēc pasts ar nākotnes datumu nepaliek saraksta augšā.</p>
-<p>Kad atgriežaties mapē, Inbox Classic atlasa pēdējo skatīto ziņojumu vai tā sarunu, ja tas joprojām ir sarakstā. Pretējā gadījumā tiek atlasīts jaunākais ziņojums vai tā saruna. Pēc noklusējuma sakļautas sarunas rinda atver tās ziņojumus kopā, sākot ar vecāko nelasīto ziņojumu vai jaunāko, ja visi ir izlasīti. Inbox Classic atceras mapi un pēdējo skatīto ziņojumu arī pēc programmas restartēšanas.</p>
+<p>Kad atgriežaties mapē, Inbox Classic atlasa pēdējo skatīto ziņojumu vai tā sarunu, ja tas joprojām ir sarakstā. Pretējā gadījumā tiek atlasīts jaunākais ziņojums vai tā saruna. Sarunas rinda atver tās ziņojumus kopā, sākot ar vecāko nelasīto ziņojumu vai jaunāko, ja visi ir izlasīti. Inbox Classic atceras mapi un pēdējo skatīto ziņojumu arī pēc programmas restartēšanas.</p>
 <ul>
     <li>Lai mainītu ziņojuma lasīšanas statusu, izvēlieties <b>Rediģēt</b> &gt; <b>Atzīmēt kā lasītu</b> (<kbd>⇧⌘U</kbd>) vai <b>Atzīmēt kā nelasītu</b>.</li>
     <li>Lai atzīmētu visus mapes ziņojumus kā lasītus, izvēlieties <b>Rediģēt</b> &gt; <b>Atzīmēt visus kā lasītus</b> (<kbd>⌥⇧⌘A</kbd>) vai ar peles labo pogu noklikšķiniet uz mapes.</li>
 </ul>
+
+<h2>Informācija par ziņojumu</h2>
+<p>Lai atvērtu informāciju par ziņojumu, noklikšķiniet uz adresātu un datuma rindas zem sūtītāja vārda. Tajā pilnībā redzami sūtītājs, ziņojumā norādītie adresāti, atsevišķa atbildes adrese, ja tāda ir, un ziņojuma datums. Lai informāciju atkal paslēptu, noklikšķiniet uz <b>Paslēpt informāciju</b>.</p>
+<p><b>Piegāde</b> norāda, vai pasta pakalpojumu sniedzēja reģistrētais ziņojuma saņemšanai izmantotais savienojums bija šifrēts. Tas neapraksta visus savienojumus, pa kuriem ziņojums pārsūtīts. <b>Parakstītājs</b> uzskaita ar sūtītāja adresi saistītos domēnus, kuru parakstus pakalpojumu sniedzējs atzina par derīgiem. Tas neapstiprina sūtītāja identitāti. Šīs rindas parādās tikai tad, ja Inbox Classic var identificēt attiecīgos pakalpojumu sniedzēja pievienotos ierakstus.</p>
+
 <h2>Tikai nelasītie ziņojumi</h2>
 <p>Lai sarakstā rādītu tikai nelasītos ziņojumus, izvēlieties <b>Skats</b> &gt; <b>Slēpt lasītos ziņojumus</b> vai noklikšķiniet uz filtra pogas rīkjoslā. Tas darbojas katrā mapē un paliek ieslēgts, līdz to izslēdzat. Ziņojums, kas atzīmēts kā lasīts pēc pašreizējā saraksta atvēršanas, paliek redzams, līdz pārejat uz citu sarakstu.</p>
 <h2>Ziņojums atsevišķā logā</h2>
@@ -116,15 +121,16 @@
 <h2>Lasīšana ar tastatūru</h2>
 <ul>
     <li><b>Skats</b> &gt; <b>Nākamais ziņojums</b> (<kbd>⌘]</kbd>) un <b>Iepriekšējais ziņojums</b> (<kbd>⌘[</kbd>) pārvieto atlasi uz nākamo vai iepriekšējo ziņojumu.</li>
-    <li><b>Skats</b> &gt; <b>Nākamais nelasītais ziņojums</b> vai <kbd>N</kbd> ziņojumu sarakstā atrod nākamo nelasīto ziņojumu. Ja mapē tādu vairs nav, tiek piedāvāta nākamā mape, kurā tādi ir.</li>
+    <li><b>Skats</b> &gt; <b>Nākamais nelasītais ziņojums</b> vai <kbd>N</kbd> ziņojumu sarakstā atrod nākamo nelasīto ziņojumu. Ja mapē tādu vairs nav, programma var piedāvāt citu mapi ar nelasītiem ziņojumiem.</li>
     <li><b>Skats</b> &gt; <b>Pāriet uz mapi</b> (<kbd>⇧⌘Y</kbd>) atver jebkuru jebkura konta mapi. Ierakstiet daļu tās nosaukuma, lai to atrastu.</li>
     <li><b>Rediģēt</b> &gt; <b>Meklēt šajā ziņojumā</b> (<kbd>⌥⌘F</kbd>) atrod vārdus parādītajā ziņojumā.</li>
 </ul>
 <h2>Iepriekšējie ziņojumi atbildē</h2>
 <p>Atbildē bieži ir iekļauti iepriekšējie ziņojumi. Inbox Classic tos sakļauj aiz pogas ••• zem tā, ko uzrakstīja sūtītājs. Noklikšķiniet uz tās, lai tos redzētu.</p>
 <p>Uzreiz pēc konta pievienošanas rūts var rādīt, ka ziņojums vēl tiek lejupielādēts. Skatiet <a href="message-not-shown.html">Ziņojums netiek parādīts</a>.</p>
-<h2>Tumšais režīms</h2><p>Kad jūsu Mac ir tumšajā režīmā, arī ziņojumi, kurus lasāt un rakstāt, izmanto tumšu fonu. Ziņojumi ar savām fona krāsām, piemēram, informatīvie izdevumi un čeki, saglabā savu sākotnējo izskatu, ja vien tiem nav tumšās versijas. Drukāšanai vienmēr tiek izmantots gaišais režīms. Lai ziņojumi paliktu gaišajā režīmā, izslēdziet opciju „<b>Rādīt ziņojumus uz tumša fona, kad sistēmā ir tumšais režīms</b>” iestatījumos Inbox Classic &gt; <b>Iestatījumi</b> &gt; <b>Lasīšana</b>.</p>
+<h2>Tumšais režīms</h2>
 
+<p>Kad Inbox Classic izmanto tumšo režīmu, arī ziņojumi, kurus lasāt un rakstāt, pēc noklusējuma izmanto tumšu fonu. Ziņojumi ar savām fona krāsām, piemēram, informatīvie izdevumi un čeki, saglabā šīs krāsas, ja vien tiem nav tumšās versijas. Drukāšanai vienmēr tiek izmantots gaišais režīms. Lai ziņojumi paliktu gaišajā režīmā, izslēdziet opciju „<b>Rādīt ziņojumus uz tumša fona, kad Inbox Classic izmanto tumšo režīmu</b>” iestatījumos Inbox Classic &gt; <b>Iestatījumi</b> &gt; <b>Lasīšana</b>.</p>
 <h2>Teksta lielums</h2>
 <p>Lai ziņojumus rādītu lielākus vai mazākus, izvēlieties <b>Skats</b> &gt; <b>Teksta lielums</b> un atlasiet lielumu. Tas maina arī attēlojuma lielumu, kamēr rakstāt ziņojumu, nemainot formatējumu, ko redz adresāti. Izvēlieties <b>Vidējs</b>, lai atgrieztos pie noklusējuma lieluma.</p>
 <nav class="related"><a href="conversations.html">Sarunas</a> <a href="organize-mail.html">Ziņojumu atzīmēšana ar karodziņu, arhivēšana un pārvietošana</a> <a href="message-not-shown.html">Ziņojums netiek parādīts</a></nav>

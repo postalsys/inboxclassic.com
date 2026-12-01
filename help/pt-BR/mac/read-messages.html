@@ -79,7 +79,7 @@
 </ul>
 <h2>Solução de problemas</h2>
 <ul>
-<li><a href="password-not-accepted.html">A senha não é aceita</a></li>
+<li><a href="password-not-accepted.html">Login e acesso à caixa de correio</a></li>
 <li><a href="certificate-errors.html">Erros de certificado</a></li>
 <li><a href="encryption-errors.html">Erros de criptografia</a></li>
 <li><a href="no-connection.html">O Inbox Classic não consegue se conectar</a></li>
@@ -103,11 +103,16 @@
 <h1>Ler mensagens</h1>
 <p class="summary">Leia uma mensagem no painel de leitura ou em uma janela própria, e navegue pelos seus e-mails com o teclado.</p>
 <p>Selecione uma mensagem na lista para vê-la no painel de leitura, abaixo do remetente, da data, dos destinatários e do assunto. Uma mensagem é marcada como lida depois de ser exibida por um segundo. A lista mostra a data de cada mensagem, limitada pela data de recebimento informada pelo servidor. Assim, um e-mail com data no futuro não fica no topo da lista.</p>
-<p>Quando você volta a uma pasta, o Inbox Classic seleciona a última mensagem que você visualizou ou a conversa à qual ela pertence, se ainda estiver na lista. Caso contrário, seleciona a mensagem mais recente ou a conversa à qual ela pertence. Por padrão, uma conversa recolhida mostra a conversa inteira, a partir da mensagem não lida mais antiga, ou da mais recente quando todas foram lidas. O Inbox Classic lembra a pasta e a última mensagem visualizada mesmo após ser reiniciado.</p>
+<p>Quando você volta a uma pasta, o Inbox Classic seleciona a última mensagem que você visualizou ou a conversa à qual ela pertence, se ainda estiver na lista. Caso contrário, seleciona a mensagem mais recente ou a conversa à qual ela pertence. A linha de uma conversa mostra a conversa inteira, a partir da mensagem não lida mais antiga, ou da mais recente quando todas foram lidas. O Inbox Classic lembra a pasta e a última mensagem visualizada mesmo após ser reiniciado.</p>
 <ul>
     <li>Para alterar essa marcação manualmente, escolha <b>Editar</b> &gt; <b>Marcar como lida</b> (<kbd>⇧⌘U</kbd>) ou <b>Marcar como não lida</b>.</li>
     <li>Para marcar todas as mensagens de uma pasta como lidas, escolha <b>Editar</b> &gt; <b>Marcar todas como lidas</b> (<kbd>⌥⇧⌘A</kbd>), ou clique na pasta com o botão direito do mouse.</li>
 </ul>
+
+<h2>Os detalhes de uma mensagem</h2>
+<p>Clique na linha dos destinatários e da data, abaixo do nome do remetente, para abrir os detalhes da mensagem. Eles mostram o remetente, os destinatários indicados, o endereço de resposta caso seja diferente e a data da mensagem, sem cortes. Clique em <b>Ocultar detalhes</b> para ocultar os detalhes de novo.</p>
+<p><b>Entrega</b> informa se a conexão de recebimento registrada pelo seu provedor de e-mail estava criptografada. Não descreve todas as conexões pelas quais a mensagem passou. <b>Assinada por</b> lista os domínios de assinatura relacionados ao endereço do remetente cujas assinaturas foram aceitas pelo seu provedor. Isso não verifica a identidade do remetente. Essas linhas só aparecem quando o Inbox Classic consegue identificar os registros correspondentes do seu provedor.</p>
+
 <h2>Mostrar apenas mensagens não lidas</h2>
 <p>Para mostrar só as mensagens que você não leu, escolha <b>Exibir</b> &gt; <b>Ocultar mensagens lidas</b>, ou clique no botão de filtro da barra de ferramentas. Funciona em todas as pastas e fica ativo até você desativá-lo. Uma mensagem marcada como lida depois que você abre a lista atual continua visível até você mudar de lista.</p>
 <h2>Uma mensagem em uma janela própria</h2>
@@ -115,15 +120,16 @@
 <h2>Ler com o teclado</h2>
 <ul>
     <li><b>Exibir</b> &gt; <b>Próxima mensagem</b> (<kbd>⌘]</kbd>) e <b>Mensagem anterior</b> (<kbd>⌘[</kbd>) selecionam a mensagem seguinte ou anterior da lista.</li>
-    <li><b>Exibir</b> &gt; <b>Próxima mensagem não lida</b>, ou <kbd>N</kbd> na lista de mensagens, encontra a próxima mensagem não lida. Se não houver outras mensagens não lidas na pasta atual, o aplicativo oferece a opção de ir para a próxima pasta que tenha alguma.</li>
+    <li><b>Exibir</b> &gt; <b>Próxima mensagem não lida</b>, ou <kbd>N</kbd> na lista de mensagens, encontra a próxima mensagem não lida. Se não houver outras mensagens não lidas na pasta atual, o aplicativo pode oferecer a opção de ir para outra pasta que tenha alguma.</li>
     <li><b>Exibir</b> &gt; <b>Ir para pasta</b> (<kbd>⇧⌘Y</kbd>) abre qualquer pasta de qualquer conta. Digite parte do nome para encontrá-la.</li>
     <li><b>Editar</b> &gt; <b>Localizar nesta mensagem</b> (<kbd>⌥⌘F</kbd>) encontra palavras na mensagem exibida.</li>
 </ul>
 <h2>Mensagens anteriores em uma resposta</h2>
 <p>As respostas costumam incluir o texto de mensagens anteriores. O Inbox Classic mantém esse texto recolhido sob um botão •••, abaixo da resposta do remetente. Clique no botão para expandi-lo.</p>
 <p>Logo depois de você adicionar uma conta, o painel pode indicar que uma mensagem ainda está sendo baixada. Consulte <a href="message-not-shown.html">Uma mensagem não aparece</a>.</p>
-<h2>Modo escuro</h2><p>Quando o Mac está no modo escuro, as mensagens que você lê e escreve também usam um fundo escuro. As mensagens com cores de fundo próprias, como newsletters e recibos, mantêm a aparência original, a não ser que incluam uma versão escura. A impressão sempre usa o modo claro. Para manter as mensagens no modo claro, desative <b>Mostrar as mensagens em um fundo escuro quando o sistema está no modo escuro</b> em Inbox Classic &gt; <b>Ajustes</b> &gt; <b>Leitura</b>.</p>
+<h2>Modo escuro</h2>
 
+<p>Quando o Inbox Classic está no modo escuro, as mensagens que você lê e escreve também usam um fundo escuro por padrão. As mensagens com cores de fundo próprias, como newsletters e recibos, mantêm essas cores, a não ser que incluam uma versão escura. A impressão sempre usa o modo claro. Para manter as mensagens no modo claro, desative <b>Mostrar as mensagens em um fundo escuro quando o Inbox Classic está no modo escuro</b> em Inbox Classic &gt; <b>Ajustes</b> &gt; <b>Leitura</b>.</p>
 <h2>Tamanho do texto</h2>
 <p>Para aumentar ou diminuir o texto das mensagens, escolha <b>Exibir</b> &gt; <b>Tamanho do texto</b> e selecione um tamanho. Isso também muda o tamanho de exibição enquanto você escreve uma mensagem, sem alterar a formatação que os destinatários veem. Escolha <b>Médio</b> para voltar ao tamanho de exibição padrão.</p>
 <nav class="related"><a href="conversations.html">Conversas</a> <a href="organize-mail.html">Sinalizar, arquivar e mover mensagens</a> <a href="message-not-shown.html">Uma mensagem não aparece</a></nav>

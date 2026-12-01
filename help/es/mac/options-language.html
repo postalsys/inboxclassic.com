@@ -79,7 +79,7 @@
 </ul>
 <h2>Solución de problemas</h2>
 <ul>
-<li><a href="password-not-accepted.html">No se acepta la contraseña</a></li>
+<li><a href="password-not-accepted.html">Inicio de sesión y acceso al buzón</a></li>
 <li><a href="certificate-errors.html">Errores de certificado</a></li>
 <li><a href="encryption-errors.html">Errores de cifrado</a></li>
 <li><a href="no-connection.html">Inbox Classic no se puede conectar</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Configuración</h1>
-<p class="summary">Configure el idioma, la presentación del correo y los avisos, y elija qué mensajes se descargan con antelación.</p>
-<p>Abra Inbox Classic &gt; <b>Ajustes</b>. La configuración se organiza en tres páginas: <b>General</b>, <b>Lectura</b> y <b>Descarga</b>. Los cambios se aplican de inmediato, salvo el idioma, que requiere reiniciar Inbox Classic.</p>
+<p class="summary">Elija el idioma de Inbox Classic, configure la presentación del correo, los avisos y las descargas, y sincronice la configuración entre equipos.</p>
+<p>Abra Inbox Classic &gt; <b>Ajustes</b>. La configuración se organiza en cuatro páginas: <b>General</b>, <b>Lectura</b>, <b>Descarga</b> y <b>Sincronización</b>. Los cambios se aplican de inmediato, salvo el idioma, que requiere reiniciar Inbox Classic.</p>
 <h2><b>General</b></h2>
 <ul>
     <li>En <b>Idioma</b> puede elegir el idioma de las ventanas y de esta ayuda. Seleccione el idioma del sistema u otro de la lista. Inbox Classic busca un idioma compatible entre las preferencias del sistema. Si no encuentra ninguno, usa el inglés.</li>
@@ -118,11 +118,11 @@
     <li>En <b>Diseño</b> puede elegir el diseño clásico, el diseño en columnas o el ajuste automático al ancho de la ventana. Consulte <a href="layouts.html">Diseños</a>.</li>
     <li><b>Agrupar los mensajes por conversación</b> agrupa los mensajes de una conversación en una sola fila. Esta opción está activada de forma predeterminada.</li>
     <li><b>Mostrar las imágenes de los remitentes en la lista de mensajes</b> muestra logotipos de marca o fotos de la Libreta de direcciones en el diseño en columnas cuando se confirma el dominio del remitente. Si no hay imagen, muestra las iniciales. Esta opción está activada de forma predeterminada.</li>
-    <li><b>Mostrar los mensajes sobre fondo oscuro cuando el sistema esté en modo oscuro</b> muestra los mensajes sobre fondo oscuro al leerlos y redactarlos cuando el sistema está en modo oscuro. Esta opción está activada de forma predeterminada.</li>
+    <li><b>Mostrar los mensajes sobre fondo oscuro cuando Inbox Classic esté en modo oscuro</b> muestra los mensajes sobre fondo oscuro al leerlos y redactarlos cuando Inbox Classic está en modo oscuro. Esta opción está activada de forma predeterminada.</li>
     <li><b>Mostrar los archivos adjuntos en los mensajes</b> muestra las imágenes y las primeras páginas de los archivos PDF después del texto del mensaje. Está activada de forma predeterminada. Desactive <b>Mostrar archivos PDF en los mensajes</b> para mostrar imágenes, pero no PDF. Consulte <a href="attachments.html">Archivos adjuntos</a>.</li>
     <li><b>Descargar las imágenes de todos los mensajes</b> descarga automáticamente las imágenes externas de todos los mensajes, salvo en la carpeta de correo no deseado. En las partes cifradas de un mensaje, debe autorizar la carga de imágenes externas cada vez. Está desactivada de forma predeterminada, ya que los remitentes pueden saber cuándo lee sus mensajes. Consulte <a href="pictures-tracking.html">Imágenes y seguimiento</a>.</li>
     <li><b>Remitentes de confianza</b> abre la lista de remitentes cuyas imágenes se descargan automáticamente cuando se confirma el dominio del remitente. También permite quitar remitentes de esa lista. En correo no deseado y en las partes cifradas sigue siendo necesaria una autorización aparte.</li>
-    <li>La opción <b>Buscar en mensajes cifrados</b> está activada de forma predeterminada. Si las claves necesarias están disponibles, Inbox Classic descifra los mensajes descargados en segundo plano. Así puede buscar en su contenido y ver una vista previa y el asunto protegido en la lista. El contenido descifrado se guarda sin cifrar en el índice local de búsqueda. Al desactivar esta opción, se elimina del índice. Los agentes de IA no pueden buscar en ese contenido.</li>
+    <li>La opción <b>Buscar en mensajes cifrados</b> está activada de forma predeterminada. Si las claves necesarias están disponibles, Inbox Classic descifra los mensajes descargados en segundo plano. Así puede buscar en su contenido y ver una vista previa y el asunto protegido en la lista. El texto descifrado y los asuntos protegidos se guardan sin cifrar en el índice local de búsqueda. Al desactivar esta opción, esos datos se eliminan del índice y vuelven a mostrarse los asuntos externos. Los agentes de IA no pueden buscar en ese contenido.</li>
     <li>La opción <b>Buscar claves en keys.openpgp.org</b> está activada de forma predeterminada. Al buscar una clave por dirección de correo, primero se consulta el dominio de esa dirección y después, si hace falta, keys.openpgp.org. Al servidor de claves se envía la dirección buscada o, si busca por huella digital o identificador de clave, ese identificador.</li>
 </ul>
 <h2><b>Descarga</b></h2>
@@ -130,6 +130,8 @@
     <li>En <b>Descargar mensajes con antelación</b> puede elegir qué mensajes se descargan antes de abrirlos. De forma predeterminada, se descargan los mensajes de los últimos 30 días que no superen 1 MB cada uno. Consulte <a href="download-ahead.html">Descargar mensajes con antelación</a>.</li>
     <li><b>Espacio máximo por cuenta</b> limita el espacio de las copias locales de contenido, con un valor predeterminado de 1 GB por cuenta. Se conservan los borradores y los mensajes abiertos desde el inicio del programa, por lo que el límite puede superarse. No limita toda la base de datos.</li>
 </ul>
+<h2><b>Sincronización</b></h2>
+<p>Elija los tipos de datos de configuración que desea sincronizar entre equipos, como las cuentas y los ajustes. Consulte <a href="sync.html">Sincronizar sus equipos</a>.</p>
 
 <p>También puede elegir el idioma solo para Inbox Classic en <i>Ajustes del Sistema &gt; General &gt; Idioma y región &gt; Aplicaciones</i>.</p>
 <nav class="related"><a href="new-mail.html">Recibir correo nuevo</a> <a href="conversations.html">Conversaciones</a> <a href="sign-in-codes.html">Códigos de inicio de sesión</a></nav>

@@ -79,7 +79,7 @@
 </ul>
 <h2>Felsökning</h2>
 <ul>
-<li><a href="password-not-accepted.html">Lösenordet godtas inte</a></li>
+<li><a href="password-not-accepted.html">Inloggning och åtkomst till brevlådan</a></li>
 <li><a href="certificate-errors.html">Certifikatfel</a></li>
 <li><a href="encryption-errors.html">Krypteringsfel</a></li>
 <li><a href="no-connection.html">Inbox Classic kan inte ansluta</a></li>
@@ -103,11 +103,16 @@
 <h1>Läsa meddelanden</h1>
 <p class="summary">Läs ett meddelande i läsfönstret eller i ett eget fönster, och gå igenom din e-post med tangentbordet.</p>
 <p>Markera ett meddelande i listan för att se det i läsfönstret, under avsändare, datum, mottagare och ämne. Ett meddelande markeras som läst när det har visats i en sekund. Listan visar varje meddelandes datum, men aldrig ett senare än när det kom fram, så e-post som är daterad i framtiden stannar inte överst.</p>
-<p>När du går tillbaka till en mapp markerar Inbox Classic meddelandet du senast hade öppet, eller dess konversation, om det fortfarande finns i listan. Annars markeras det senaste meddelandet eller dess konversation. Som standard visar en hopfälld konversation hela konversationen, från det äldsta olästa meddelandet, eller det senaste när alla är lästa. Inbox Classic kommer ihåg mappen och det senast visade meddelandet även efter en omstart.</p>
+<p>När du går tillbaka till en mapp markerar Inbox Classic meddelandet du senast hade öppet, eller dess konversation, om det fortfarande finns i listan. Annars markeras det senaste meddelandet eller dess konversation. En konversations rad visar hela konversationen, från det äldsta olästa meddelandet, eller det senaste när alla är lästa. Inbox Classic kommer ihåg mappen och det senast visade meddelandet även efter en omstart.</p>
 <ul>
     <li>Om du vill markera det själv väljer du <b>Redigera</b> &gt; <b>Markera som läst</b> (<kbd>Ctrl</kbd>+<kbd>Q</kbd>) eller <b>Markera som oläst</b>.</li>
     <li>Om du vill markera alla meddelanden i en mapp som lästa väljer du <b>Redigera</b> &gt; <b>Markera alla som lästa</b> (<kbd>Ctrl</kbd>+<kbd>Skift</kbd>+<kbd>A</kbd>), eller högerklickar på mappen.</li>
 </ul>
+
+<h2>Ett meddelandes detaljer</h2>
+<p>Klicka på raden med mottagarna och datumet under avsändarens namn för att öppna meddelandets detaljer. Där visas avsändaren, de angivna mottagarna, en eventuell separat svarsadress och meddelandets datum i sin helhet. Klicka på <b>Dölj detaljer</b> för att dölja detaljerna igen.</p>
+<p><b>Leverans</b> visar om anslutningen för mottagning som din e-postleverantör har registrerat var krypterad. Det beskriver inte alla anslutningar som meddelandet har passerat. <b>Signerat av</b> visar signerande domäner som hör ihop med avsändarens adress och vars signaturer din leverantör har godkänt. Det verifierar inte avsändarens identitet. Dessa rader visas bara när Inbox Classic kan identifiera de relevanta uppgifterna från din leverantör.</p>
+
 <h2>Bara olästa meddelanden</h2>
 <p>Om du bara vill se de meddelanden du inte har läst väljer du <b>Visa</b> &gt; <b>Dölj lästa meddelanden</b>, eller klickar på filterknappen i rubrikfältet. Det fungerar i alla mappar och är på tills du stänger av det. Ett meddelande som markeras som läst efter att du öppnat den aktuella listan står kvar tills du byter lista.</p>
 <h2>Ett meddelande i ett eget fönster</h2>
@@ -115,15 +120,16 @@
 <h2>Läsa med tangentbordet</h2>
 <ul>
     <li><b>Visa</b> &gt; <b>Nästa meddelande</b> (<kbd>Ctrl</kbd>+<kbd>.</kbd>) och <b>Föregående meddelande</b> (<kbd>Ctrl</kbd>+<kbd>Skift</kbd>+<kbd>,</kbd>) går nedåt och uppåt i listan.</li>
-    <li><b>Visa</b> &gt; <b>Nästa olästa meddelande</b>, eller <kbd>N</kbd> i meddelandelistan, hittar nästa olästa meddelande. När mappen inte har några kvar föreslår den nästa mapp som har det.</li>
+    <li><b>Visa</b> &gt; <b>Nästa olästa meddelande</b>, eller <kbd>N</kbd> i meddelandelistan, hittar nästa olästa meddelande. När den aktuella mappen inte har några kvar kan programmet föreslå en annan mapp med olästa meddelanden.</li>
     <li><b>Visa</b> &gt; <b>Gå till mapp</b> (<kbd>Ctrl</kbd>+<kbd>Y</kbd>) öppnar vilken mapp som helst i vilket konto som helst. Skriv en del av namnet för att hitta den.</li>
     <li><b>Redigera</b> &gt; <b>Sök i det här meddelandet</b> (<kbd>F3</kbd>) söker efter ord i meddelandet som visas.</li>
 </ul>
 <h2>Tidigare meddelanden i ett svar</h2>
 <p>Ett svar innehåller ofta meddelandena före det. Inbox Classic döljer dem bakom en •••-knapp under det som avsändaren skrev. Klicka på den för att se dem.</p>
 <p>Direkt efter att du har lagt till ett konto kan läsfönstret säga att ett meddelande fortfarande hämtas. Se <a href="message-not-shown.html">Ett meddelande visas inte</a>.</p>
+<h2>Mörkt läge</h2>
 
-<h2>Mörkt läge</h2><p>När skrivbordet är i mörkt läge får meddelanden du läser och skriver också en mörk bakgrund. Meddelanden med egna bakgrundsfärger, till exempel nyhetsbrev och kvitton, behåller sitt ursprungliga utseende om de inte har en mörk version. Utskrifter använder alltid ljust läge. Om du vill visa meddelanden i ljust läge stänger du av <b>Visa meddelanden på mörk bakgrund när systemet använder mörkt läge</b> i <b>Huvudmeny</b> &gt; <b>Inställningar</b> &gt; <b>Läsning</b>.</p>
+<p>När Inbox Classic använder mörkt läge får meddelanden du läser och skriver som standard också en mörk bakgrund. Meddelanden med egna bakgrundsfärger, till exempel nyhetsbrev och kvitton, behåller dessa färger om de inte har en mörk version. Utskrifter använder alltid ljust läge. Om du vill visa meddelanden i ljust läge stänger du av <b>Visa meddelanden på mörk bakgrund när Inbox Classic använder mörkt läge</b> i <b>Huvudmeny</b> &gt; <b>Inställningar</b> &gt; <b>Läsning</b>.</p>
 <h2>Textstorlek</h2>
 <p>Om du vill visa meddelanden större eller mindre väljer du <b>Visa</b> &gt; <b>Textstorlek</b> och en storlek. Det ändrar också visningsstorleken medan du skriver ett meddelande, utan att ändra formateringen som mottagarna ser. Välj <b>Medel</b> för att gå tillbaka till standardstorleken.</p>
 <nav class="related"><a href="conversations.html">Konversationer</a> <a href="organize-mail.html">Flagga, arkivera och flytta meddelanden</a> <a href="message-not-shown.html">Ett meddelande visas inte</a></nav>

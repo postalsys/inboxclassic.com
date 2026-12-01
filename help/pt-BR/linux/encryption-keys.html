@@ -79,7 +79,7 @@
 </ul>
 <h2>Solução de problemas</h2>
 <ul>
-<li><a href="password-not-accepted.html">A senha não é aceita</a></li>
+<li><a href="password-not-accepted.html">Login e acesso à caixa de correio</a></li>
 <li><a href="certificate-errors.html">Erros de certificado</a></li>
 <li><a href="encryption-errors.html">Erros de criptografia</a></li>
 <li><a href="no-connection.html">O Inbox Classic não consegue se conectar</a></li>
@@ -113,12 +113,12 @@
 <h2>Proteção das chaves no computador</h2>
 <p>Suas chaves privadas são protegidas por uma chave mestra armazenada no chaveiro do sistema, por isso você não precisa digitar uma frase secreta a cada uso. A frase secreta protege o arquivo de backup. Se uma chave aparecer bloqueada, a chave mestra de proteção pode estar indisponível. Primeiro verifique se o armazenamento de credenciais está disponível e desbloqueado. Se a chave de proteção estiver ausente, restaure a chave privada: clique em <b>Importar</b> e escolha o backup dessa chave privada.</p>
 <h2>Adicionar chaves</h2>
-<p>Clique em <b>Importar</b> para adicionar uma chave de um arquivo, como uma que um contato enviou para você ou um backup seu. Se a chave privada estiver protegida por uma frase secreta, você precisará digitá-la durante a importação. Depois, o Inbox Classic pergunta se deve associar a chave importada aos seus endereços de e-mail.</p>
+<p>Clique em <b>Importar</b> para adicionar uma chave de um arquivo, como uma que um contato enviou para você ou um backup seu. Se a chave privada estiver protegida por uma frase secreta, você precisará digitá-la durante a importação. Ao importar uma chave sua, o Inbox Classic pergunta se deve associá-la aos seus endereços de e-mail.</p>
 <p>Para adicionar uma chave copiada como texto, clique em <b>Importar da área de transferência</b>. Para adicionar uma chave pública anexada a uma mensagem, abra o menu do anexo e escolha <b>Importar chave</b>. Só é possível importar chaves públicas diretamente das mensagens. Para restaurar sua própria chave privada, salve o anexo e importe o arquivo aqui.</p>
 <p>A chave importada de um contato passa a ser usada para o endereço correspondente. Se mais tarde aparecer uma chave diferente para o mesmo endereço, a atual continua em uso até você escolher a nova nas propriedades do contato.</p>
 <p>Para compartilhar sua chave pública, selecione-a e clique em <b>Exportar</b>. Você também pode escolher a chave da sua conta nas propriedades dela, na guia <b>Segurança</b>.</p>
 <h2>Procurar chaves</h2>
-<p>Quando você ativa a criptografia para um destinatário sem chave, o Inbox Classic consulta primeiro o domínio do endereço dele e depois keys.openpgp.org, se essa busca estiver ativada. Para procurar uma chave ausente ou que não pode ser usada, abra o contato no Catálogo de Endereços e clique em <b>Procurar chave</b>. O Catálogo de Endereços marca os contatos com chaves utilizáveis e mostra uma marca mais destacada para as chaves verificadas.</p>
+<p>Quando você ativa a criptografia para um destinatário sem chave, o Inbox Classic consulta primeiro o domínio do endereço dele. Se não encontrar nenhuma chave no domínio, consulta keys.openpgp.org, se essa busca estiver ativada. Para procurar uma chave ausente ou que não pode ser usada, abra o contato no Catálogo de Endereços. Clique em <b>Procurar chave</b> na linha desse endereço. Se a busca não encontrar nenhuma chave, o Inbox Classic informa isso. Se a busca estiver indisponível, verifique sua conexão com a internet e tente novamente mais tarde. O Catálogo de Endereços marca os contatos com chaves utilizáveis e mostra uma marca mais destacada para as chaves verificadas.</p>
 <p>Se uma mensagem estiver assinada com uma chave que você não tem, o indicador informa que a chave é desconhecida. Clique em <b>Procurar chave</b>, ao lado do indicador, para procurá-la em keys.openpgp.org. A busca envia a impressão digital ou o ID da chave da assinatura, não um endereço de e-mail. Se uma chave for encontrada, o Inbox Classic verifica a assinatura novamente e atualiza o indicador. Encontrar uma chave não confirma a quem ela pertence.</p>
 <p>Para parar de procurar chaves em keys.openpgp.org, desative <b>Procurar chaves em keys.openpgp.org</b> em <b>Menu principal</b> &gt; <b>Preferências</b> &gt; <b>Leitura</b>. A busca no domínio continua disponível.</p>
 <h2>Publicar sua chave</h2>

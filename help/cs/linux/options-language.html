@@ -79,7 +79,7 @@
 </ul>
 <h2>Řešení potíží</h2>
 <ul>
-<li><a href="password-not-accepted.html">Server odmítá přihlášení</a></li>
+<li><a href="password-not-accepted.html">Přihlášení a přístup ke schránce</a></li>
 <li><a href="certificate-errors.html">Chyby certifikátu</a></li>
 <li><a href="encryption-errors.html">Chyby šifrování</a></li>
 <li><a href="no-connection.html">Inbox Classic se nemůže připojit</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Nastavení</h1>
-<p class="summary">Nastavte jazyk aplikace Inbox Classic, zobrazení zpráv, oznámení a stahování pošty předem.</p>
-<p>Zvolte <b>Hlavní nabídka</b> &gt; <b>Předvolby</b>. Nastavení najdete na třech stránkách: <b>Obecné</b>, <b>Čtení</b> a <b>Stahování</b>. Změny se projeví okamžitě, s výjimkou volby jazyka.</p>
+<p class="summary">Nastavte jazyk aplikace Inbox Classic, zobrazení zpráv, oznámení, stahování a synchronizaci nastavení mezi počítači.</p>
+<p>Zvolte <b>Hlavní nabídka</b> &gt; <b>Předvolby</b>. Nastavení najdete na čtyřech stránkách: <b>Obecné</b>, <b>Čtení</b>, <b>Stahování</b> a <b>Synchronizace</b>. Změny se projeví okamžitě, s výjimkou volby jazyka.</p>
 <h2><b>Obecné</b></h2>
 <ul>
     <li>Volbou <b>Jazyk</b> nastavíte jazyk oken a této nápovědy. Můžete použít jazyk systému nebo vybrat jiný ze seznamu. Inbox Classic postupně zkouší preferované jazyky systému. Pokud žádný nepodporuje, použije angličtinu.</li>
@@ -116,13 +116,13 @@
 <h2><b>Čtení</b></h2>
 <ul>
     <li>Volbou <b>Rozložení</b> vyberete klasické rozložení, rozložení do sloupců nebo automatický výběr podle šířky okna. Viz <a href="layouts.html">Rozložení</a>.</li>
-    <li>Volba <b>Seskupovat zprávy podle konverzace</b> seskupí zprávu a odpovědi na ni do konverzace. Sbalená konverzace zabírá v seznamu jediný řádek. Ve výchozím nastavení je tato volba zapnutá.</li>
+    <li>Volba <b>Seskupovat zprávy podle konverzace</b> seskupí zprávu a odpovědi na ni do konverzace. Každá konverzace zabírá v seznamu jediný řádek. Ve výchozím nastavení je tato volba zapnutá.</li>
     <li>Volba <b>Zobrazovat obrázky odesílatelů v seznamu zpráv</b> zobrazuje v rozložení do sloupců loga značek nebo obrázky z Adresáře, pokud je doména odesílatele ověřená. Není-li obrázek dostupný, zobrazí se iniciály. Ve výchozím nastavení je tato volba zapnutá.</li>
-    <li>Volba <b>Zobrazovat zprávy na tmavém pozadí, když je systém v tmavém režimu</b> zobrazuje čtené i rozepsané zprávy na tmavém pozadí, když je systém v tmavém režimu. Ve výchozím nastavení je zapnutá.</li>
+    <li>Volba <b>Zobrazovat zprávy na tmavém pozadí, když Inbox Classic používá tmavý režim</b> zobrazuje čtené i rozepsané zprávy na tmavém pozadí, když Inbox Classic používá tmavý režim. Ve výchozím nastavení je zapnutá.</li>
     <li><b>Zobrazovat přílohy ve zprávách</b> zobrazuje obrázky a první stránky souborů PDF pod textem zprávy. Ve výchozím nastavení je tato volba zapnutá. Vypnutím volby <b>Zobrazovat soubory PDF ve zprávách</b> skryjete pouze náhledy PDF, obrázky zůstanou. Viz <a href="attachments.html">Přílohy</a>.</li>
     <li>Volba <b>Stahovat obrázky ve všech zprávách</b> zapne automatické stahování obrázků z internetu ve zprávách mimo složku Nevyžádaná pošta. Ve výchozím nastavení je vypnutá, protože stažení může odesílateli prozradit, kdy zprávu otevřete. V šifrovaných částech zprávy musíte stahování obrázků z internetu výslovně povolit při každém otevření. Viz <a href="pictures-tracking.html">Obrázky a sledování</a>.</li>
     <li>Tlačítko <b>Důvěryhodní odesílatelé</b> otevře seznam odesílatelů a domén, u kterých jste povolili automatické stahování obrázků. Položky můžete ze seznamu odebrat. Automatické stahování vyžaduje ověřenou doménu odesílatele; ve složce Nevyžádaná pošta a v šifrovaných částech zpráv je stále nutné výslovné povolení.</li>
-    <li>Volba <b>Hledat v šifrovaných zprávách</b> je ve výchozím nastavení zapnutá. Pokud jsou k dispozici odpovídající soukromé klíče, může Inbox Classic dešifrovat stažené zprávy na pozadí. Pak můžete hledat v jejich textu a seznam zobrazí začátek textu i předmět ze šifrované části, pokud je uveden. Dešifrovaný obsah se ukládá nešifrovaně do místního vyhledávacího indexu. Vypnutím této volby se tento obsah z indexu odstraní a v seznamu se obnoví vnější předměty zpráv. Agenti AI v dešifrovaném obsahu hledat nemohou.</li>
+    <li>Volba <b>Hledat v šifrovaných zprávách</b> indexuje stažené šifrované zprávy, pokud jsou k dispozici použitelné dešifrovací klíče. Pak můžete hledat v jejich textu i chráněných předmětech. Ve výchozím nastavení je zapnutá. Text i chráněné předměty se ukládají nešifrovaně do místního indexu. Vypnutím této volby se dešifrované údaje z indexu odstraní a v seznamu se obnoví vnější předměty zpráv. Textové hledání agentů AI tyto dešifrované údaje nezahrnuje.</li>
     <li>Volba <b>Hledat klíče na keys.openpgp.org</b> je ve výchozím nastavení zapnutá. Při hledání klíče podle e-mailové adresy se nejprve prohledá doména této adresy a poté podle potřeby keys.openpgp.org. Na server klíčů se odešle hledaná adresa. Pokud hledáte podle otisku nebo ID klíče, odešle se tento identifikátor místo adresy.</li>
 </ul>
 <h2><b>Stahování</b></h2>
@@ -130,6 +130,8 @@
     <li>Volbou <b>Stahovat zprávy předem</b> určíte, které zprávy se stáhnou, než je otevřete. Ve výchozím nastavení se stahují zprávy z posledních 30 dnů o velikosti nejvýše 1 MB každá. Viz <a href="download-ahead.html">Stahování zpráv předem</a>.</li>
     <li><b>Limit místa pro každý účet</b> omezuje obsah zpráv v mezipaměti každého účtu, nikoli celou databázi. Výchozí limit je 1 GB. Koncepty a zprávy otevřené od spuštění aplikace se zachovávají, proto lze limit překročit.</li>
 </ul>
+<h2><b>Synchronizace</b></h2>
+<p>Vyberte typy konfiguračních údajů, které chcete synchronizovat mezi počítači, například účty a nastavení. Viz <a href="sync.html">Synchronizace počítačů</a>.</p>
 
 
 <nav class="related"><a href="new-mail.html">Příjem nové pošty</a> <a href="conversations.html">Konverzace</a> <a href="sign-in-codes.html">Přihlašovací kódy</a></nav>

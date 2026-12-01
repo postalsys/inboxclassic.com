@@ -79,7 +79,7 @@
 </ul>
 <h2>Risoluzione dei problemi</h2>
 <ul>
-<li><a href="password-not-accepted.html">La password non viene accettata</a></li>
+<li><a href="password-not-accepted.html">Accesso all’account e alla casella di posta</a></li>
 <li><a href="certificate-errors.html">Errori di certificato</a></li>
 <li><a href="encryption-errors.html">Errori di crittografia della connessione</a></li>
 <li><a href="no-connection.html">Inbox Classic non riesce a connettersi</a></li>
@@ -118,13 +118,13 @@
 <p>Da quel momento la chiave di un contatto viene usata per il suo indirizzo. Se in seguito compare una chiave diversa per lo stesso indirizzo, resta in uso quella attuale finché non scegli la nuova nelle proprietà del contatto.</p>
 <p>Per condividere la tua chiave pubblica, selezionala e fai clic su <b>Esporta</b>. Puoi anche scegliere la chiave del tuo account nelle sue proprietà, nella scheda <b>Sicurezza</b>.</p>
 <h2>Cercare chiavi</h2>
-<p>Quando attivi la crittografia per un destinatario senza chiave, Inbox Classic interroga prima il dominio del suo indirizzo, poi keys.openpgp.org se la ricerca è attiva. Per cercare una chiave mancante o inutilizzabile, apri il contatto nella Rubrica e fai clic su <b>Trova chiave</b>. La Rubrica contrassegna i contatti con chiavi utilizzabili e mostra un simbolo più marcato per le chiavi verificate.</p>
+<p>Quando attivi la crittografia per un destinatario senza chiave, Inbox Classic interroga prima il dominio del suo indirizzo. Se non trova alcuna chiave nel dominio, interroga keys.openpgp.org, se la ricerca è attiva. Per cercare una chiave mancante o non utilizzabile, apri il contatto nella Rubrica. Fai clic su <b>Trova chiave</b> nella riga di quell’indirizzo. Se la ricerca non trova alcuna chiave, Inbox Classic lo segnala. Se la ricerca non è disponibile, controlla la connessione a Internet e riprova più tardi. La Rubrica contrassegna i contatti con chiavi utilizzabili e mostra un simbolo più marcato per le chiavi verificate.</p>
 <p>Se un messaggio è firmato con una chiave che non hai, l’indicatore segnala che la chiave è sconosciuta. Fai clic su <b>Trova chiave</b> accanto all’indicatore per cercarla su keys.openpgp.org. La ricerca invia l’impronta o l’ID della chiave della firma, non un indirizzo e-mail. Se viene trovata una chiave, Inbox Classic controlla di nuovo la firma e aggiorna l’indicatore. Trovare una chiave non verifica a chi appartiene.</p>
 <p>Per disattivare la ricerca di chiavi su keys.openpgp.org, disattiva <b>Cerca le chiavi su keys.openpgp.org</b> in <b>Menu principale</b> &gt; <b>Preferenze</b> &gt; <b>Lettura</b>. La ricerca nel dominio rimane disponibile.</p>
 <h2>Pubblicare la tua chiave</h2>
 <p>Per permettere agli altri di trovare la tua chiave, seleziona una delle tue chiavi e fai clic su <b>Pubblica</b>. Inbox Classic carica la parte pubblica su keys.openpgp.org e richiede i link di conferma per gli indirizzi non ancora pubblicati. Apri ogni link per rendere ricercabile l’indirizzo corrispondente. Gli indirizzi già pubblicati non richiedono un’altra conferma.</p>
 <h2>Chiavi inviate con la posta</h2>
-<p>Se Autocrypt è attivo e al tuo indirizzo mittente è associata una chiave, Inbox Classic include la chiave pubblica nei tuoi messaggi. Le altre app possono usarla per inviarti messaggi crittografati. Quando apri un messaggio ricevuto, Inbox Classic può anche acquisire la chiave pubblica del mittente. Questo non conferma a chi appartiene la chiave. Per non inviare più la tua, disattiva l’opzione <b>Invia la mia chiave pubblica con i miei messaggi (Autocrypt)</b> nella scheda <b>Sicurezza</b> delle proprietà dell’account.</p>
+<p>Se Autocrypt è attivo e al tuo indirizzo mittente è associata una chiave, Inbox Classic include la chiave pubblica nei tuoi messaggi. Le altre app possono usarla per inviarti messaggi crittografati. Quando apri un messaggio ricevuto, Inbox Classic può anche acquisire la chiave pubblica del mittente. Questo non conferma a chi appartiene la chiave. Se all’indirizzo è già associata una chiave diversa, quella nuova resta in attesa della tua scelta. Per non inviare più la tua, disattiva l’opzione <b>Invia la mia chiave pubblica con i miei messaggi (Autocrypt)</b> nella scheda <b>Sicurezza</b> delle proprietà dell’account.</p>
 <h2>Chiavi scadute, revocate e rimosse</h2>
 <p>Una chiave scaduta o revocata è indicata come tale nell’elenco e non viene più usata per crittografare nuovi messaggi. La successiva scadenza di una chiave non invalida da sola le firme create quando era valida. Per smettere di usare una chiave, selezionala e fai clic su <b>Rimuovi</b>. Conserva un backup prima di rimuovere una tua chiave: potrebbe servirti per decrittografare la posta meno recente.</p>
 <nav class="related"><a href="verify-a-key.html">Verificare la chiave di un contatto</a> <a href="address-book.html">La Rubrica</a> <a href="manage-accounts.html">Modificare, ordinare e rimuovere gli account</a></nav>

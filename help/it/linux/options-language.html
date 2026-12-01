@@ -79,7 +79,7 @@
 </ul>
 <h2>Risoluzione dei problemi</h2>
 <ul>
-<li><a href="password-not-accepted.html">La password non viene accettata</a></li>
+<li><a href="password-not-accepted.html">Accesso all’account e alla casella di posta</a></li>
 <li><a href="certificate-errors.html">Errori di certificato</a></li>
 <li><a href="encryption-errors.html">Errori di crittografia della connessione</a></li>
 <li><a href="no-connection.html">Inbox Classic non riesce a connettersi</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Impostazioni</h1>
-<p class="summary">Scegli la lingua di Inbox Classic e configura la visualizzazione dei messaggi, le notifiche e il download anticipato della posta.</p>
-<p>Apri <b>Menu principale</b> &gt; <b>Preferenze</b>. Le impostazioni sono divise in tre pagine: <b>Generali</b>, <b>Lettura</b> e <b>Download</b>. Le modifiche hanno effetto immediato, tranne il cambio di lingua, che richiede il riavvio.</p>
+<p class="summary">Scegli la lingua di Inbox Classic, configura la visualizzazione della posta, le notifiche e i download e sincronizza la configurazione tra computer.</p>
+<p>Apri <b>Menu principale</b> &gt; <b>Preferenze</b>. Le impostazioni sono divise in quattro pagine: <b>Generali</b>, <b>Lettura</b>, <b>Download</b> e <b>Sincronizzazione</b>. Le modifiche hanno effetto immediato, tranne il cambio di lingua, che richiede il riavvio.</p>
 <h2><b>Generali</b></h2>
 <ul>
     <li>Con <b>Lingua</b> scegli la lingua delle finestre e di questa guida. Puoi usare la lingua del sistema o un’altra lingua dell’elenco. Con la lingua del sistema viene scelta la prima lingua supportata nell’elenco delle lingue preferite; in mancanza di una corrispondenza viene usato l’inglese.</li>
@@ -118,11 +118,11 @@
     <li>Con <b>Layout</b> scegli il layout classico, quello a colonne o l’adattamento automatico alla larghezza della finestra. Vedi <a href="layouts.html">Layout</a>.</li>
     <li><b>Raggruppa i messaggi per conversazione</b> raggruppa su una sola riga i messaggi della stessa conversazione. Questa opzione è attiva per impostazione predefinita.</li>
     <li><b>Mostra le immagini dei mittenti nell’elenco dei messaggi</b> mostra i loghi o le immagini della Rubrica nel layout a colonne quando il dominio del mittente è verificato; in mancanza di un’immagine mostra le iniziali. Questa opzione è attiva per impostazione predefinita.</li>
-    <li><b>Mostra i messaggi su sfondo scuro quando il sistema è in modalità scura</b> mostra su sfondo scuro i messaggi che leggi e scrivi quando il sistema è in modalità scura. Questa opzione è attiva per impostazione predefinita.</li>
+    <li><b>Mostra i messaggi su sfondo scuro quando Inbox Classic è in modalità scura</b> mostra su sfondo scuro i messaggi che leggi e scrivi quando Inbox Classic è in modalità scura. Questa opzione è attiva per impostazione predefinita.</li>
     <li><b>Mostra gli allegati nei messaggi</b> mostra le immagini e le prime pagine dei file PDF dopo il testo di un messaggio. L’opzione è attiva per impostazione predefinita. Disattivando <b>Mostra i file PDF nei messaggi</b> vengono nascoste solo le anteprime PDF; le immagini restano visibili. Vedi <a href="attachments.html">Allegati</a>.</li>
     <li><b>Scarica le immagini in tutti i messaggi</b> scarica automaticamente le immagini esterne dei messaggi, tranne nella cartella della posta indesiderata. Nelle parti crittografate occorre comunque autorizzare il caricamento ogni volta. Questa opzione è disattivata per impostazione predefinita, perché i mittenti possono così sapere quando leggi i loro messaggi. Vedi <a href="pictures-tracking.html">Immagini e tracciamento</a>.</li>
     <li><b>Mittenti attendibili</b> apre l’elenco dei mittenti le cui immagini vengono scaricate automaticamente quando il loro dominio è verificato. Puoi rimuovere mittenti e domini dall’elenco. In Posta indesiderata e nelle parti crittografate serve comunque un’autorizzazione esplicita.</li>
-    <li>L’opzione <b>Cerca nei messaggi crittografati</b> è attiva per impostazione predefinita. Se le chiavi private necessarie sono disponibili, Inbox Classic può decrittografare in background i messaggi scaricati. Puoi così cercare nel testo e vedere nell’elenco un’anteprima e l’oggetto protetto, se presente. Il contenuto decrittografato viene salvato in chiaro nell’indice di ricerca locale. Disattivando l’opzione, quel contenuto viene rimosso dall’indice. Gli agenti IA non possono cercare nel contenuto decrittografato.</li>
+    <li>L’opzione <b>Cerca nei messaggi crittografati</b> è attiva per impostazione predefinita. Se le chiavi private necessarie sono disponibili, Inbox Classic può decrittografare in background i messaggi scaricati. Puoi così cercare nel testo e vedere nell’elenco un’anteprima e l’oggetto protetto, se presente. Il testo decrittografato e gli oggetti protetti vengono salvati in chiaro nell’indice di ricerca locale. Disattivando l’opzione, questi dati vengono rimossi dall’indice e vengono ripristinati gli oggetti esterni. Gli agenti IA non possono cercare nel contenuto decrittografato.</li>
     <li>L’opzione <b>Cerca le chiavi su keys.openpgp.org</b> è attiva per impostazione predefinita. Quando cerchi una chiave per indirizzo e-mail, viene consultato prima il dominio di quell’indirizzo e poi, se necessario, keys.openpgp.org. Al server delle chiavi viene inviato l’indirizzo cercato. Se cerchi per impronta digitale o ID della chiave, viene inviato quel codice al posto dell’indirizzo.</li>
 </ul>
 <h2><b>Download</b></h2>
@@ -130,6 +130,8 @@
     <li>Con <b>Scarica i messaggi in anticipo</b> scegli quali messaggi scaricare prima di aprirli. Per impostazione predefinita vengono scaricati i messaggi degli ultimi 30 giorni di dimensioni non superiori a 1 MB. Vedi <a href="download-ahead.html">Scaricare i messaggi in anticipo</a>.</li>
     <li><b>Limite di spazio per account</b> imposta un limite indicativo per le copie locali del testo dei messaggi di ciascun account, non per l’intero database. Le bozze e i messaggi aperti dall’avvio dell’app vengono conservati. Il limite predefinito è di 1 GB per account.</li>
 </ul>
+<h2><b>Sincronizzazione</b></h2>
+<p>Scegli quali tipi di dati di configurazione sincronizzare tra computer, ad esempio account e impostazioni. Vedi <a href="sync.html">Sincronizzare i tuoi computer</a>.</p>
 
 
 <nav class="related"><a href="new-mail.html">Ricevere nuova posta</a> <a href="conversations.html">Conversazioni</a> <a href="sign-in-codes.html">Codici di accesso</a></nav>

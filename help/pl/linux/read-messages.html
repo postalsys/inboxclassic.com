@@ -79,7 +79,7 @@
 </ul>
 <h2>Rozwiązywanie problemów</h2>
 <ul>
-<li><a href="password-not-accepted.html">Hasło nie zostało zaakceptowane</a></li>
+<li><a href="password-not-accepted.html">Logowanie i dostęp do skrzynki pocztowej</a></li>
 <li><a href="certificate-errors.html">Błędy certyfikatów</a></li>
 <li><a href="encryption-errors.html">Błędy szyfrowania</a></li>
 <li><a href="no-connection.html">Inbox Classic nie może się połączyć</a></li>
@@ -103,11 +103,16 @@
 <h1>Czytanie wiadomości</h1>
 <p class="summary">Czytaj wiadomość w okienku odczytu lub w osobnym oknie i przeglądaj pocztę za pomocą klawiatury.</p>
 <p>Zaznacz wiadomość na liście, aby zobaczyć ją w okienku odczytu, pod nadawcą, datą, odbiorcami i tematem. Wiadomość jest oznaczana jako przeczytana, gdy była wyświetlana przez sekundę. Lista pokazuje datę każdej wiadomości, ale nigdy późniejszą niż chwila jej nadejścia, więc poczta z datą z przyszłości nie zostaje na górze.</p>
-<p>Po powrocie do folderu Inbox Classic zaznacza ostatnio wyświetlaną wiadomość lub jej konwersację, jeśli nadal jest na liście. W przeciwnym razie zaznacza najnowszą wiadomość lub jej konwersację. Domyślnie zwinięta konwersacja otwiera swoje wiadomości razem, zaczynając od najstarszej nieprzeczytanej albo od najnowszej, gdy wszystkie są przeczytane. Inbox Classic pamięta folder i ostatnio wyświetlaną wiadomość także po ponownym uruchomieniu.</p>
+<p>Po powrocie do folderu Inbox Classic zaznacza ostatnio wyświetlaną wiadomość lub jej konwersację, jeśli nadal jest na liście. W przeciwnym razie zaznacza najnowszą wiadomość lub jej konwersację. Wiersz konwersacji otwiera jej wiadomości razem, zaczynając od najstarszej nieprzeczytanej albo od najnowszej, gdy wszystkie są przeczytane. Inbox Classic pamięta folder i ostatnio wyświetlaną wiadomość także po ponownym uruchomieniu.</p>
 <ul>
     <li>Aby oznaczyć ją samodzielnie, wybierz <b>Edycja</b> &gt; <b>Oznacz jako przeczytane</b> (<kbd>Ctrl</kbd>+<kbd>Q</kbd>) lub <b>Oznacz jako nieprzeczytane</b>.</li>
     <li>Aby oznaczyć jako przeczytane wszystkie wiadomości folderu, wybierz <b>Edycja</b> &gt; <b>Oznacz wszystkie jako przeczytane</b> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd>) albo kliknij folder prawym przyciskiem myszy.</li>
 </ul>
+
+<h2>Szczegóły wiadomości</h2>
+<p>Kliknij wiersz z odbiorcami i datą pod nazwą nadawcy, aby otworzyć szczegóły wiadomości. Pokazują one pełne dane nadawcy i wymienionych odbiorców, ewentualny odrębny adres do odpowiedzi oraz datę wiadomości. Kliknij <b>Ukryj szczegóły</b>, aby ponownie ukryć szczegóły.</p>
+<p>Pole <b>Dostarczenie</b> informuje, czy połączenie użyte do odebrania wiadomości, zarejestrowane przez Twojego dostawcę poczty, było szyfrowane. Nie opisuje wszystkich połączeń, przez które przeszła wiadomość. Pole <b>Podpisane przez</b> wymienia domeny podpisujące związane z adresem nadawcy, których podpisy Twój dostawca uznał za prawidłowe. Nie potwierdza to tożsamości nadawcy. Te wiersze pojawiają się tylko wtedy, gdy Inbox Classic może rozpoznać odpowiednie zapisy pochodzące od Twojego dostawcy.</p>
+
 <h2>Tylko nieprzeczytane wiadomości</h2>
 <p>Aby pokazać tylko wiadomości, których nie przeczytano, wybierz <b>Widok</b> &gt; <b>Ukryj przeczytane wiadomości</b> albo kliknij przycisk filtru na pasku nagłówka. Filtr działa w każdym folderze i pozostaje aktywny, dopóki go nie wyłączysz. Wiadomość oznaczona jako przeczytana po otwarciu bieżącej listy pozostaje widoczna do czasu zmiany listy.</p>
 <h2>Wiadomość w osobnym oknie</h2>
@@ -115,15 +120,16 @@
 <h2>Czytanie za pomocą klawiatury</h2>
 <ul>
     <li><b>Widok</b> &gt; <b>Następna wiadomość</b> (<kbd>Ctrl</kbd>+<kbd>.</kbd>) i <b>Poprzednia wiadomość</b> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>,</kbd>) przechodzą w dół i w górę listy.</li>
-    <li><b>Widok</b> &gt; <b>Następna nieprzeczytana wiadomość</b> albo <kbd>N</kbd> na liście wiadomości znajduje następną nieprzeczytaną wiadomość. Gdy w folderze już takich nie ma, proponuje następny folder, który je ma.</li>
+    <li><b>Widok</b> &gt; <b>Następna nieprzeczytana wiadomość</b> albo <kbd>N</kbd> na liście wiadomości znajduje następną nieprzeczytaną wiadomość. Gdy w bieżącym folderze już takich nie ma, może zaproponować inny folder z nieprzeczytaną pocztą.</li>
     <li><b>Widok</b> &gt; <b>Przejdź do folderu</b> (<kbd>Ctrl</kbd>+<kbd>Y</kbd>) otwiera dowolny folder dowolnego konta. Wpisz część jego nazwy, aby go znaleźć.</li>
     <li><b>Edycja</b> &gt; <b>Znajdź w tej wiadomości</b> (<kbd>F3</kbd>) znajduje słowa w wyświetlanej wiadomości.</li>
 </ul>
 <h2>Wcześniejsze wiadomości w odpowiedzi</h2>
 <p>Odpowiedź często zawiera wcześniejsze wiadomości. Inbox Classic zwija je pod treścią napisaną przez nadawcę i pokazuje przycisk •••. Kliknij go, aby je zobaczyć.</p>
 <p>Tuż po dodaniu konta okienko może informować, że wiadomość jest jeszcze pobierana. Zobacz <a href="message-not-shown.html">Wiadomość nie jest wyświetlana</a>.</p>
+<h2>Tryb ciemny</h2>
 
-<h2>Tryb ciemny</h2><p>Gdy pulpit jest w trybie ciemnym, czytane i pisane wiadomości też mają ciemne tło. Wiadomości z własnymi kolorami tła, takie jak biuletyny i potwierdzenia zakupu, zachowują swój pierwotny wygląd, chyba że mają wersję ciemną. Wiadomości są zawsze drukowane w trybie jasnym. Aby wiadomości pozostały w trybie jasnym, wyłącz <b>Pokazuj wiadomości na ciemnym tle, gdy system jest w trybie ciemnym</b> w <b>Menu główne</b> &gt; <b>Preferencje</b> &gt; <b>Czytanie</b>.</p>
+<p>Gdy Inbox Classic używa trybu ciemnego, czytane i pisane wiadomości domyślnie też mają ciemne tło. Wiadomości z własnymi kolorami tła, takie jak biuletyny i potwierdzenia zakupu, zachowują te kolory, chyba że mają wersję ciemną. Wiadomości są zawsze drukowane w trybie jasnym. Aby wiadomości pozostały w trybie jasnym, wyłącz opcję „<b>Pokazuj wiadomości na ciemnym tle, gdy Inbox Classic używa trybu ciemnego</b>” w <b>Menu główne</b> &gt; <b>Preferencje</b> &gt; <b>Czytanie</b>.</p>
 <h2>Rozmiar tekstu</h2>
 <p>Aby powiększyć lub pomniejszyć wyświetlany tekst, wybierz <b>Widok</b> &gt; <b>Rozmiar tekstu</b> i wybierz rozmiar. Zmienia to też rozmiar wyświetlania podczas pisania wiadomości, bez zmiany formatowania, które widzą odbiorcy. Wybierz <b>Średni</b>, aby wrócić do domyślnego rozmiaru.</p>
 <nav class="related"><a href="conversations.html">Konwersacje</a> <a href="organize-mail.html">Oznaczanie flagą, archiwizowanie i przenoszenie wiadomości</a> <a href="message-not-shown.html">Wiadomość nie jest wyświetlana</a></nav>

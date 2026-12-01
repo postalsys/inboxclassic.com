@@ -3,6 +3,55 @@
     <channel>
         <title>Inbox Classic</title>
         <item>
+            <title>0.25.0</title>
+            <pubDate>Tue, 01 Dec 2026 08:38:04 +0200</pubDate>
+            <sparkle:version>0.25.0</sparkle:version>
+            <sparkle:shortVersionString>0.25.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## [0.25.0](https://github.com/postalsys/inbox-classic/compare/v0.23.2...v0.25.0) (2026-12-01)
+
+0.24.0 was never published, so this release brings everything since 0.23.2.
+
+### Windows looks like Windows 11
+
+* Inbox Classic on Windows is now a Windows 11 app: a slim command bar, a folder pane like File Explorer's, compact message rows, conversations shown as cards with sender pictures, and Segoe UI throughout. The Outlook Express style look is gone.
+* Dark mode: when Windows is set to dark, the whole app follows, including menus, dialogs, the reading pane, the editor and the help. It switches as soon as you change the setting. Newsletters with their own colors keep them, and Options > Reading can keep messages on a light background.
+* The unread count on the taskbar button is a smooth rounded square that stays sharp at every display scale.
+
+### Conversations and message details
+
+* A conversation is one row in the message list, and the reading pane shows the whole conversation. Rows no longer expand.
+* Click the line under the sender's name to see the message's details: everyone it was sent to, Reply-To, whether it arrived over an encrypted connection, and which domain signed it.
+
+### Address Book and encryption keys
+
+* Add Sender to Address Book opens the contact, new or existing, so you can see it was added and fix the name. A sender's whole name is kept as the display name.
+* A contact with several addresses shows a key row for each address, with its own Verify, Find Key and choice when a newer key arrives.
+* Find Key says plainly when no key was found instead of showing a network error, and publishing your key explains a failure in plain words.
+
+### Sign-in
+
+* Microsoft's temporary "User is authenticated but not connected" answer no longer leaves an Outlook account stuck with only a Help link. It is treated as a connection problem and retried with a fresh token, and Try Again and Sign In Again are always available.
+* The account's last error is shown in its tooltip, under the account bar and in Properties. A log without passwords or tokens is kept next to the mail store.
+* Settings sync shares a sign-in only after you sign in again, not every time the provider renews a token, so synced computers no longer replace each other's sign-ins.
+* A connection that succeeded just before a sign-in was refused no longer hides the refusal.
+
+### Fixes
+
+* Grouped searches open up to 30 times faster in large mailboxes.
+* Windows: Enter opens the selected message, also right after moving with the arrow keys.
+* Windows: confirming a key updates the open message's OpenPGP bar right away.
+* Windows: a click anywhere on a row selects it when the reading pane is beside the list.
+* Linux: the messages of a conversation always show their text when it opens.
+* Linux: a message's More menu says Open instead of "&Open".
+* Mac: a newly shown message starts at its top.
+* Open All downloads a conversation from its first message.
+* Every language reviewed for the new texts and help.
+]]></description>
+            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.25.0/InboxClassic.dmg" length="31842518" type="application/octet-stream" sparkle:edSignature="FbT1K1UHWoQkMhOS9EsChEioFZ7A7rdHzPpH/7MrBjFrsFVIYTOJBY4upK12i0YlCdWkI7Q3lGgq5TGuqzZ6Bg=="/>
+        </item>
+        <item>
             <title>0.23.2</title>
             <pubDate>Sun, 29 Nov 2026 12:20:59 +0200</pubDate>
             <sparkle:version>0.23.2</sparkle:version>
@@ -33,38 +82,6 @@
 * **windows:** the "1 file" button in the reading pane no longer shows a stray line when the pictures bar appears ([62cb3e4](https://github.com/postalsys/inbox-classic/commit/62cb3e4b2b01dbdb9cfeb99f290cbdfaf0304d4b))
 ]]></description>
             <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.23.1/InboxClassic.dmg" length="31242885" type="application/octet-stream" sparkle:edSignature="2kV83HETpvIMt3x7HWL3M7aqx+ju+vOUlSGcjQwwr5it3yGwLc/cEYPK6rqlRKCrmXCLTz3IRwOnleZv2DtaAA=="/>
-        </item>
-        <item>
-            <title>0.23.0</title>
-            <pubDate>Sun, 29 Nov 2026 03:59:14 +0200</pubDate>
-            <sparkle:version>0.23.0</sparkle:version>
-            <sparkle:shortVersionString>0.23.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## [0.23.0](https://github.com/postalsys/inbox-classic/compare/v0.22.0...v0.23.0) (2026-11-28)
-
-Accounts that say when they are signed out, a reading pane that looks native on every platform, and big folders that stay fast.
-
-### Features
-
-* **Accounts say when they are signed out.** When a server refuses a password or a sign-in, or Microsoft 365 or Google ends one, a warning appears beside the account in the folder list (beside its Inbox when you have one account), with a bar above its messages that explains what to do. Click the warning or the bar's button to sign in again or enter the password. Inbox Classic asks once, then shows the warning in the status bar and on the tray or Dock icon, and the Outbox keeps your messages until you are back. An account that cannot reach its server twice in a row gets a gray warning. Organizations that need an administrator's approval, mailboxes with IMAP turned off and a browser sign-in to another address each have their own explanation. Retries slow down while signed out, so a wrong password does not get the mailbox locked. Also in Tools > Sign In Again.
-* **A native conversation view.** The messages of a conversation in the reading pane now look like the system's own mail apps: classic sunken panes on Windows, Mail-style cards on the Mac and libadwaita cards on Linux.
-* **Conversation commands in Windows' View menu.** Next and Previous in Conversation, Open All Messages and Fold All Messages, as on the Mac and Linux.
-
-### Performance Improvements
-
-* **Large folders stay fast.** Lists of 200,000 messages and more scroll, sort and select without delays on Linux, the Mac and Windows.
-
-### Bug Fixes
-
-* All messages of a conversation show their text after Open All, also one that arrives while the conversation is being built.
-* A very long message (a log of thousands of lines) scrolls inside its part of the reading pane instead of making the app run out of memory on Linux.
-* Windows no longer crashes now and then while switching folders with a conversation in the reading pane.
-* Translations reviewed for all 34 languages.
-
-
-]]></description>
-            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.23.0/InboxClassic.dmg" length="31238970" type="application/octet-stream" sparkle:edSignature="+Ox3bFFsd08CFStswEaG0JHfhB3UmFL5l1jklLQxD59FOajWAY/4XyzjpURAEftjSoDkJmWNbt6OAOy80OC1CQ=="/>
         </item>
     </channel>
 </rss>

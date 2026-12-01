@@ -79,7 +79,7 @@
 </ul>
 <h2>Problemen oplossen</h2>
 <ul>
-<li><a href="password-not-accepted.html">Het wachtwoord wordt niet geaccepteerd</a></li>
+<li><a href="password-not-accepted.html">Aanmelden en toegang tot je mailbox</a></li>
 <li><a href="certificate-errors.html">Certificaatfouten</a></li>
 <li><a href="encryption-errors.html">Problemen met verbindingsbeveiliging</a></li>
 <li><a href="no-connection.html">Inbox Classic kan geen verbinding maken</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Instellingen</h1>
-<p class="summary">Kies de taal van Inbox Classic en stel in hoe berichten worden weergegeven, welke meldingen je krijgt en wat vooraf wordt gedownload.</p>
-<p>Open <b>Hoofdmenu</b> &gt; <b>Voorkeuren</b>. De instellingen staan op drie pagina’s: <b>Algemeen</b>, <b>Lezen</b> en <b>Downloaden</b>. Wijzigingen worden meteen toegepast, behalve de taalkeuze; die geldt na het opnieuw starten.</p>
+<p class="summary">Kies de taal van Inbox Classic, pas de weergave van e-mail, meldingen en downloads aan en synchroniseer je configuratie tussen computers.</p>
+<p>Open <b>Hoofdmenu</b> &gt; <b>Voorkeuren</b>. De instellingen staan op vier pagina’s: <b>Algemeen</b>, <b>Lezen</b>, <b>Downloaden</b> en <b>Synchronisatie</b>. Wijzigingen worden meteen toegepast, behalve de taalkeuze; die geldt na het opnieuw starten.</p>
 <h2><b>Algemeen</b></h2>
 <ul>
     <li>Met <b>Taal</b> kies je de taal van de vensters en deze help. Kies de systeemtaal of een andere taal uit de lijst. Bij de systeemtaal kiest de app de eerste ondersteunde taal uit je lijst met voorkeurstalen. Als geen daarvan wordt ondersteund, gebruikt de app Engels.</li>
@@ -118,11 +118,11 @@
     <li>Met <b>Indeling</b> kies je de klassieke indeling, de kolomindeling of een automatische indeling op basis van de vensterbreedte. Zie <a href="layouts.html">Indelingen</a>.</li>
     <li><b>Berichten groeperen per gesprek</b> groepeert berichten uit hetzelfde gesprek op één regel. Deze optie staat standaard aan.</li>
     <li><b>Afbeeldingen van afzenders tonen in de berichtenlijst</b> toont in de kolomindeling merklogo’s of afbeeldingen uit het Adresboek als het afzenderdomein is bevestigd. Zonder afbeelding worden initialen getoond. Deze optie staat standaard aan.</li>
-    <li><b>Berichten op een donkere achtergrond tonen als het systeem in de donkere modus staat</b> toont berichten op een donkere achtergrond bij het lezen en schrijven als het systeem in de donkere modus staat. Deze optie staat standaard aan.</li>
+    <li><b>Berichten op een donkere achtergrond tonen als Inbox Classic in de donkere modus staat</b> toont berichten op een donkere achtergrond bij het lezen en schrijven als Inbox Classic in de donkere modus staat. Deze optie staat standaard aan.</li>
     <li><b>Bijlagen in berichten tonen</b> toont afbeeldingen en de eerste pagina’s van PDF-bestanden na de tekst van een bericht. Deze optie staat standaard aan. Als je <b>PDF-bestanden in berichten tonen</b> uitzet, worden alleen PDF-voorbeelden verborgen; afbeeldingen blijven zichtbaar. Zie <a href="attachments.html">Bijlagen</a>.</li>
     <li><b>Afbeeldingen in alle berichten downloaden</b> downloadt automatisch de externe afbeeldingen van alle berichten, behalve in de map voor ongewenste e-mail. In versleutelde berichtdelen moet je het laden van externe afbeeldingen steeds opnieuw toestaan. Deze optie staat standaard uit, omdat afzenders dan kunnen zien wanneer je hun berichten leest. Zie <a href="pictures-tracking.html">Afbeeldingen en tracking</a>.</li>
     <li><b>Vertrouwde afzenders</b> opent de lijst met afzenders van wie afbeeldingen automatisch worden gedownload als hun domein is bevestigd. Je kunt afzenders en domeinen uit deze lijst verwijderen. In Ongewenste e-mail en versleutelde delen blijft afzonderlijke toestemming nodig.</li>
-    <li>De optie <b>Zoeken in versleutelde berichten</b> staat standaard aan. Met de juiste privésleutels kan Inbox Classic gedownloade berichten op de achtergrond ontsleutelen. Je kunt dan in de tekst zoeken en de lijst toont een tekstvoorbeeld, met het onderwerp uit het versleutelde deel als dat aanwezig is. De ontsleutelde inhoud wordt onversleuteld opgeslagen in de lokale zoekindex. Als je deze optie uitzet, wordt die inhoud uit de index verwijderd. AI-agents kunnen de ontsleutelde inhoud niet doorzoeken.</li>
+    <li>De optie <b>Zoeken in versleutelde berichten</b> staat standaard aan. Met de juiste privésleutels kan Inbox Classic gedownloade berichten op de achtergrond ontsleutelen. Je kunt dan in de tekst zoeken en de lijst toont een tekstvoorbeeld, met het onderwerp uit het versleutelde deel als dat aanwezig is. De ontsleutelde tekst en beschermde onderwerpen worden onversleuteld opgeslagen in de lokale zoekindex. Als je deze optie uitzet, worden die gegevens uit de index verwijderd en worden de onderwerpen uit het onversleutelde deel weer getoond. AI-agents kunnen de ontsleutelde inhoud niet doorzoeken.</li>
     <li>De optie <b>Sleutels zoeken op keys.openpgp.org</b> staat standaard aan. Bij het zoeken op e-mailadres wordt eerst het domein van dat adres geraadpleegd en daarna, zo nodig, keys.openpgp.org. Naar de sleutelserver wordt het gezochte adres gestuurd. Zoek je op vingerafdruk of sleutel-ID, dan wordt die code verstuurd in plaats van het adres.</li>
 </ul>
 <h2><b>Downloaden</b></h2>
@@ -130,6 +130,8 @@
     <li>Met <b>Berichten vooraf downloaden</b> kies je welke berichten worden gedownload voordat je ze opent. Standaard zijn dat berichten van de laatste 30 dagen die niet groter zijn dan 1 MB. Zie <a href="download-ahead.html">Berichten vooraf downloaden</a>.</li>
     <li><b>Opslaglimiet per account</b> is een richtwaarde voor de lokale kopieën van berichttekst, niet voor de hele database. Concepten en berichten die sinds het starten van de app zijn geopend, worden behouden. De opslag kan daardoor de limiet overschrijden. De standaardlimiet is 1 GB per account.</li>
 </ul>
+<h2><b>Synchronisatie</b></h2>
+<p>Kies welke soorten configuratiegegevens je tussen computers wilt synchroniseren, zoals accounts en instellingen. Zie <a href="sync.html">Je computers synchroniseren</a>.</p>
 
 
 <nav class="related"><a href="new-mail.html">Nieuwe e-mail ophalen</a> <a href="conversations.html">Gesprekken</a> <a href="sign-in-codes.html">Aanmeldcodes</a></nav>

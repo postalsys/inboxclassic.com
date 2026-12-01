@@ -79,7 +79,7 @@
 </ul>
 <h2>Troubleshooting</h2>
 <ul>
-<li><a href="password-not-accepted.html">The password is not accepted</a></li>
+<li><a href="password-not-accepted.html">Sign-in and mailbox access</a></li>
 <li><a href="certificate-errors.html">Certificate errors</a></li>
 <li><a href="encryption-errors.html">Encryption errors</a></li>
 <li><a href="no-connection.html">Inbox Classic cannot connect</a></li>
@@ -118,7 +118,7 @@
 <p>A contact’s key is used for their address from then on. If a different key for the same address turns up later, the current one stays in use until you choose the new one in the contact’s properties.</p>
 <p>To share your public key, select it and click <b>Export</b>. You can also choose your account’s key in its properties, on the <b>Security</b> tab.</p>
 <h2>Finding keys</h2>
-<p>When you turn on encryption for a recipient who has no key, Inbox Classic asks the address’s domain first, then keys.openpgp.org if that lookup is enabled. To look for a missing or unusable contact key yourself, open the contact in the Address Book and click <b>Find Key</b>. The Address Book marks contacts with usable keys and shows a stronger mark for verified keys.</p>
+<p>When you turn on encryption for a recipient who has no key, Inbox Classic asks the address’s domain first. If no key is found there, it asks keys.openpgp.org if that lookup is enabled. To look for a missing or unusable key yourself, open the contact in the Address Book. Click <b>Find Key</b> on that address’s row. If the search finds no key, Inbox Classic says so. If the lookup is unavailable, check your internet connection and try again later. The Address Book marks contacts with usable keys and shows a stronger mark for verified keys.</p>
 <p>A message signed with a key you do not have says that the key is not known. Click <b>Find Key</b> beside its label to look it up on keys.openpgp.org. This sends the signature’s key fingerprint or key ID, not an email address. If a key is found, Inbox Classic checks the signature again and updates the label. Finding a key does not verify its owner.</p>
 <p>To stop looking up keys on keys.openpgp.org, turn off <b>Look up keys on keys.openpgp.org</b> under <b>Main Menu</b> &gt; <b>Preferences</b> &gt; <b>Reading</b>.</p>
 <h2>Publishing your key</h2>

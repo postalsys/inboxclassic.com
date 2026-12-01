@@ -79,7 +79,7 @@
 </ul>
 <h2>Řešení potíží</h2>
 <ul>
-<li><a href="password-not-accepted.html">Server odmítá přihlášení</a></li>
+<li><a href="password-not-accepted.html">Přihlášení a přístup ke schránce</a></li>
 <li><a href="certificate-errors.html">Chyby certifikátu</a></li>
 <li><a href="encryption-errors.html">Chyby šifrování</a></li>
 <li><a href="no-connection.html">Inbox Classic se nemůže připojit</a></li>
@@ -103,11 +103,16 @@
 <h1>Čtení zpráv</h1>
 <p class="summary">Čtěte zprávy v podokně čtení nebo v samostatném okně a procházejte poštu pomocí klávesnice.</p>
 <p>Vyberte zprávu v seznamu. Její obsah se zobrazí v podokně čtení pod údaji o odesílateli, datu, příjemcích a předmětu. Po jedné sekundě zobrazení se označí jako přečtená. Datum v seznamu není nikdy pozdější než datum doručení. Zprávy s nesprávným budoucím datem tak nezůstávají nahoře.</p>
-<p>Když se vrátíte do složky, Inbox Classic vybere naposledy prohlíženou zprávu nebo její konverzaci, pokud je stále v seznamu. Jinak vybere nejnovější zprávu nebo její konverzaci. Ve výchozím nastavení otevře sbalená konverzace své zprávy společně, počínaje nejstarší nepřečtenou, nebo nejnovější, pokud jsou všechny přečtené. Inbox Classic si pamatuje složku a naposledy prohlíženou zprávu i po restartu.</p>
+<p>Když se vrátíte do složky, Inbox Classic vybere naposledy prohlíženou zprávu nebo její konverzaci, pokud je stále v seznamu. Jinak vybere nejnovější zprávu nebo její konverzaci. Řádek konverzace otevře její zprávy společně, počínaje nejstarší nepřečtenou, nebo nejnovější, pokud jsou všechny přečtené. Inbox Classic si pamatuje složku a naposledy prohlíženou zprávu i po restartu.</p>
 <ul>
     <li>Chcete-li stav přečtení změnit ručně, zvolte <b>Úpravy</b> &gt; <b>Označit jako přečtené</b> (<kbd>⇧⌘U</kbd>) nebo <b>Označit jako nepřečtené</b>.</li>
     <li>Chcete-li označit jako přečtené všechny zprávy složky, zvolte <b>Úpravy</b> &gt; <b>Označit vše jako přečtené</b> (<kbd>⌥⇧⌘A</kbd>). Stejný příkaz najdete po kliknutí pravým tlačítkem na složku.</li>
 </ul>
+
+<h2>Podrobnosti zprávy</h2>
+<p>Kliknutím na řádek s příjemci a datem pod jménem odesílatele otevřete podrobnosti zprávy. Zobrazují v plném znění odesílatele, uvedené příjemce, případnou odlišnou adresu pro odpověď a datum zprávy. Kliknutím na <b>Skrýt podrobnosti</b> podrobnosti opět skryjete.</p>
+<p>Údaj <b>Doručení</b> uvádí, zda bylo spojení použité k přijetí zprávy, které zaznamenal váš poskytovatel pošty, šifrované. Nepopisuje všechna spojení, kterými zpráva prošla. Údaj <b>Podepsáno</b> uvádí podepisující domény související s adresou odesílatele, jejichž podpisy váš poskytovatel uznal za platné. Tím se neověřuje totožnost odesílatele. Tyto řádky se zobrazují jen tehdy, když Inbox Classic dokáže rozpoznat příslušné záznamy od vašeho poskytovatele.</p>
+
 <h2>Jen nepřečtené zprávy</h2>
 <p>Chcete-li vidět jen zprávy, které jste nečetli, zvolte <b>Zobrazit</b> &gt; <b>Skrýt přečtené zprávy</b>, nebo klikněte na tlačítko filtru na panelu nástrojů. Filtr platí pro všechny složky a zůstane zapnutý, dokud jej nevypnete. Zpráva označená jako přečtená po otevření aktuálního seznamu zůstane viditelná, dokud nepřejdete do jiného seznamu.</p>
 <h2>Zpráva ve vlastním okně</h2>
@@ -115,15 +120,16 @@
 <h2>Čtení pomocí klávesnice</h2>
 <ul>
     <li>Příkazy <b>Zobrazit</b> &gt; <b>Další zpráva</b> (<kbd>⌘]</kbd>) a <b>Předchozí zpráva</b> (<kbd>⌘[</kbd>) přejdete na další nebo předchozí zprávu v seznamu.</li>
-    <li><b>Zobrazit</b> &gt; <b>Další nepřečtená zpráva</b>, nebo <kbd>N</kbd> v seznamu zpráv, najde další nepřečtenou zprávu. Když ve složce žádná nezbývá, nabídne další složku, která nějakou má.</li>
+    <li><b>Zobrazit</b> &gt; <b>Další nepřečtená zpráva</b>, nebo <kbd>N</kbd> v seznamu zpráv, najde další nepřečtenou zprávu. Když v aktuální složce žádná nezbývá, může nabídnout jinou složku s nepřečtenou poštou.</li>
     <li><b>Zobrazit</b> &gt; <b>Přejít do složky</b> (<kbd>⇧⌘Y</kbd>) otevře libovolnou složku libovolného účtu. Najdete ji napsáním části jejího názvu.</li>
     <li><b>Úpravy</b> &gt; <b>Najít v této zprávě</b> (<kbd>⌥⌘F</kbd>) hledá slova v zobrazené zprávě.</li>
 </ul>
 <h2>Starší zprávy v odpovědi</h2>
 <p>Odpovědi často obsahují citace z předchozích zpráv. Inbox Classic tyto citace sbalí a na jejich místě zobrazí tlačítko •••. Kliknutím na tlačítko je rozbalíte.</p>
 <p>Hned po přidání účtu může podokno hlásit, že se zpráva ještě stahuje. Viz <a href="message-not-shown.html">Zpráva se nezobrazuje</a>.</p>
-<h2>Tmavý režim</h2><p>Když je váš Mac v tmavém režimu, zprávy, které čtete a píšete, mají také tmavé pozadí. Zprávy s vlastními barvami pozadí, například zpravodaje a účtenky, si zachovají původní vzhled, pokud nemají tmavou verzi. Tisk vždy používá světlý režim. Chcete-li mít zprávy ve světlém režimu, vypněte volbu „<b>Zobrazovat zprávy na tmavém pozadí, když je systém v tmavém režimu</b>“ na stránce Inbox Classic &gt; <b>Nastavení</b> &gt; <b>Čtení</b>.</p>
+<h2>Tmavý režim</h2>
 
+<p>Když Inbox Classic používá tmavý režim, mají ve výchozím nastavení tmavé pozadí i zprávy, které čtete a píšete. Zprávy s vlastními barvami pozadí, například zpravodaje a účtenky, si tyto barvy zachovají, pokud nemají tmavou verzi. Tisk vždy používá světlý režim. Chcete-li mít zprávy ve světlém režimu, vypněte volbu „<b>Zobrazovat zprávy na tmavém pozadí, když Inbox Classic používá tmavý režim</b>“ na stránce Inbox Classic &gt; <b>Nastavení</b> &gt; <b>Čtení</b>.</p>
 <h2>Velikost textu</h2>
 <p>Chcete-li zvětšit nebo zmenšit text zpráv, zvolte <b>Zobrazit</b> &gt; <b>Velikost textu</b> a vyberte velikost. Mění se tím i velikost zobrazení při psaní zprávy, aniž by se změnilo formátování, které vidí příjemci. Volbou <b>Střední</b> se vrátíte k výchozí velikosti zobrazení.</p>
 <nav class="related"><a href="conversations.html">Konverzace</a> <a href="organize-mail.html">Označování příznakem, archivace a přesouvání zpráv</a> <a href="message-not-shown.html">Zpráva se nezobrazuje</a></nav>

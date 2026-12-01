@@ -79,7 +79,7 @@
 </ul>
 <h2>Riešenie problémov</h2>
 <ul>
-<li><a href="password-not-accepted.html">Server odmieta heslo alebo prihlásenie</a></li>
+<li><a href="password-not-accepted.html">Prihlásenie a prístup k schránke</a></li>
 <li><a href="certificate-errors.html">Chyby certifikátu</a></li>
 <li><a href="encryption-errors.html">Chyby zabezpečeného pripojenia</a></li>
 <li><a href="no-connection.html">Inbox Classic sa nemôže pripojiť</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Nastavenia</h1>
-<p class="summary">Vyberte jazyk Inbox Classic, spôsob, akým zobrazuje a oznamuje vašu poštu, a čo sťahuje vopred.</p>
-<p>Vyberte Inbox Classic &gt; <b>Nastavenia</b>. Nastavenia sú na troch stránkach: <b>Všeobecné</b>, <b>Čítanie</b> a <b>Sťahovanie</b>. Zmeny platia okamžite okrem jazyka, ktorý sa zmení po reštartovaní Inbox Classic.</p>
+<p class="summary">Vyberte jazyk Inbox Classic, zobrazenie pošty, upozornenia a sťahovanie a synchronizujte nastavenia medzi počítačmi.</p>
+<p>Vyberte Inbox Classic &gt; <b>Nastavenia</b>. Nastavenia sú na štyroch stránkach: <b>Všeobecné</b>, <b>Čítanie</b>, <b>Sťahovanie</b> a <b>Synchronizácia</b>. Zmeny platia okamžite okrem jazyka, ktorý sa zmení po reštartovaní Inbox Classic.</p>
 <h2><b>Všeobecné</b></h2>
 <ul>
     <li><b>Jazyk</b> určuje jazyk okien a tohto pomocníka: jazyk vášho systému alebo niektorý z jazykov v zozname. Pri systémovej voľbe hľadá podporovaný jazyk podľa poradia jazykových predvolieb systému; až potom použije angličtinu.</li>
@@ -118,11 +118,11 @@
     <li><b>Rozloženie</b> určuje rozloženie: automatické podľa šírky okna, klasické alebo so stĺpcami. Pozrite si tému <a href="layouts.html">Rozloženia</a>.</li>
     <li><b>Zoskupovať správy podľa konverzácií</b> zoskupí správy, ktoré si navzájom odpovedajú, do jedného riadka. Predvolene je zapnuté.</li>
     <li><b>Zobrazovať obrázky odosielateľov v zozname správ</b> zobrazuje v rozložení so stĺpcami logá značiek, obrázky kontaktov a iniciály. Predvolene je zapnuté.</li>
-    <li><b>Zobrazovať správy na tmavom pozadí, keď je systém v tmavom režime</b> zobrazuje správy, ktoré čítate a píšete, na tmavom pozadí, keď je systém v tmavom režime. Predvolene je zapnuté.</li>
+    <li>Možnosť „<b>Zobrazovať správy na tmavom pozadí, keď Inbox Classic používa tmavý režim</b>“ zobrazuje správy, ktoré čítate a píšete, na tmavom pozadí, keď Inbox Classic používa tmavý režim. Predvolene je zapnutá.</li>
     <li><b>Zobrazovať prílohy v správach</b> zobrazuje obrázky a prvé strany súborov PDF pod textom správy. Predvolene je táto možnosť zapnutá. Vypnutím možnosti <b>Zobrazovať súbory PDF v správach</b> vynecháte iba náhľady PDF. Pozrite <a href="attachments.html">Prílohy</a>.</li>
     <li><b>Sťahovať obrázky vo všetkých správach</b> povolí automatické sťahovanie obrázkov okrem Nevyžiadanej pošty a šifrovaných častí správ. Predvolene je vypnuté, pretože odosielatelia potom môžu zistiť, kedy ich správy čítate. Pozrite si tému <a href="pictures-tracking.html">Obrázky a sledovanie</a>.</li>
     <li><b>Dôveryhodní odosielatelia</b> otvorí zoznam odosielateľov povolených na automatické sťahovanie obrázkov. Môžete ich z neho odstrániť. Automatické sťahovanie vyžaduje potvrdenú doménu; neplatí v Nevyžiadanej pošte ani v šifrovaných častiach.</li>
-    <li><b>Hľadať v šifrovaných správach</b> povolí pokus o dešifrovanie správ dostupnými kľúčmi pri stiahnutí alebo otvorení. Úspešne dešifrovaný text a chránený predmet sa zaradia do miestneho nešifrovaného indexu na vyhľadávanie a zobrazenie v zozname. Možnosť je predvolene zapnutá. Vypnutie odstráni odvodené údaje z indexu a obnoví vonkajšie predmety. AI agenti dešifrovaný obsah neprehľadávajú.</li>
+    <li>Možnosť <b>Hľadať v šifrovaných správach</b> indexuje stiahnuté šifrované správy, ak sú dostupné použiteľné dešifrovacie kľúče. Môžete potom vyhľadávať v ich texte aj chránených predmetoch. Predvolene je zapnutá. Text a chránené predmety sa ukladajú nešifrované do miestneho indexu. Vypnutím tejto možnosti sa dešifrované údaje z indexu odstránia a obnovia sa vonkajšie predmety správ. Textové vyhľadávanie AI agentov tieto dešifrované údaje nezahŕňa.</li>
     <li><b>Hľadať kľúče na keys.openpgp.org</b> povolí hľadanie na keys.openpgp.org, ak sa kľúč nenájde na doméne adresy. Pri hľadaní podľa adresy sa odošle adresa; pri hľadaní podľa identifikátora alebo odtlačku sa odošle tento údaj. Možnosť je predvolene zapnutá.</li>
 </ul>
 <h2><b>Sťahovanie</b></h2>
@@ -130,6 +130,8 @@
     <li><b>Sťahovať správy vopred</b> určuje správy, ktoré sa stiahnu skôr, ako ich otvoríte: predvolene nedávne správy, každá do 1 MB. Pozrite si tému <a href="download-ahead.html">Správy stiahnuté vopred</a>.</li>
     <li><b>Limit úložiska na konto</b> obmedzuje miestne kópie obsahu správ jednotlivých kont, nie všetky údaje aplikácie. Koncepty a správy otvorené od spustenia sa pri uvoľňovaní miesta neodstraňujú, preto môže byť limit prekročený. Predvolená hodnota je 1 GB.</li>
 </ul>
+<h2><b>Synchronizácia</b></h2>
+<p>Vyberte typy konfiguračných údajov, ktoré chcete synchronizovať medzi počítačmi, napríklad kontá a nastavenia. Pozrite si tému <a href="sync.html">Synchronizácia počítačov</a>.</p>
 
 <p>Jazyk iba pre Inbox Classic môžete vybrať aj v časti <i>Systémové nastavenia &gt; Všeobecné &gt; Jazyk a oblasť &gt; Aplikácie</i>.</p>
 <nav class="related"><a href="new-mail.html">Prijímanie novej pošty</a> <a href="conversations.html">Konverzácie</a> <a href="sign-in-codes.html">Jednorazové kódy</a></nav>

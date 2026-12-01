@@ -79,7 +79,7 @@
 </ul>
 <h2>Rozwiązywanie problemów</h2>
 <ul>
-<li><a href="password-not-accepted.html">Hasło nie zostało zaakceptowane</a></li>
+<li><a href="password-not-accepted.html">Logowanie i dostęp do skrzynki pocztowej</a></li>
 <li><a href="certificate-errors.html">Błędy certyfikatów</a></li>
 <li><a href="encryption-errors.html">Błędy szyfrowania</a></li>
 <li><a href="no-connection.html">Inbox Classic nie może się połączyć</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Ustawienia</h1>
-<p class="summary">Wybierz język Inbox Classic, sposób wyświetlania poczty i powiadamiania o niej oraz to, co jest pobierane z wyprzedzeniem.</p>
-<p>Wybierz <b>Menu główne</b> &gt; <b>Preferencje</b>. Ustawienia są na trzech stronach: <b>Ogólne</b>, <b>Czytanie</b> i <b>Pobieranie</b>. Zmiany są stosowane od razu, z wyjątkiem języka, który zmienia się po ponownym uruchomieniu Inbox Classic.</p>
+<p class="summary">Wybierz język Inbox Classic, wygląd poczty, powiadomienia i pobieranie oraz synchronizuj konfigurację między komputerami.</p>
+<p>Wybierz <b>Menu główne</b> &gt; <b>Preferencje</b>. Ustawienia są na czterech stronach: <b>Ogólne</b>, <b>Czytanie</b>, <b>Pobieranie</b> i <b>Synchronizacja</b>. Zmiany są stosowane od razu, z wyjątkiem języka, który zmienia się po ponownym uruchomieniu Inbox Classic.</p>
 <h2><b>Ogólne</b></h2>
 <ul>
     <li>Pole <b>Język</b> pozwala wybrać język okien i tej pomocy: język systemu albo jeden z języków z listy. Program sprawdza preferowane języki systemu, a gdy żaden nie jest dostępny, używa angielskiego.</li>
@@ -118,11 +118,11 @@
     <li>Pole <b>Układ</b> pozwala wybrać układ: automatyczny według szerokości okna, klasyczny lub kolumnowy. Zobacz <a href="layouts.html">Układy</a>.</li>
     <li>Opcja <b>Grupuj wiadomości według konwersacji</b> grupuje wiadomości i odpowiedzi na nie w jednym wierszu konwersacji. Domyślnie jest włączona.</li>
     <li>Opcja <b>Pokazuj obrazy nadawców na liście wiadomości</b> pokazuje w układzie kolumnowym logo marek, zdjęcia kontaktów i inicjały. Domyślnie jest włączona.</li>
-    <li>Opcja <b>Pokazuj wiadomości na ciemnym tle, gdy system jest w trybie ciemnym</b> pokazuje czytane i pisane wiadomości na ciemnym tle, gdy system jest w trybie ciemnym. Domyślnie jest włączona.</li>
+    <li>Opcja „<b>Pokazuj wiadomości na ciemnym tle, gdy Inbox Classic używa trybu ciemnego</b>” pokazuje czytane i pisane wiadomości na ciemnym tle, gdy Inbox Classic używa trybu ciemnego. Domyślnie jest włączona.</li>
     <li>Opcja <b>Pokazuj załączniki w wiadomościach</b> pokazuje obrazy i pierwsze strony plików PDF pod tekstem wiadomości. Domyślnie jest włączona. Aby wyświetlać tylko obrazy, wyłącz <b>Pokazuj pliki PDF w wiadomościach</b>. Zobacz <a href="attachments.html">Załączniki</a>.</li>
     <li>Opcja <b>Pobieraj obrazy we wszystkich wiadomościach</b> pobiera obrazy wiadomości z wyjątkiem folderu Wiadomości-śmieci. Zaszyfrowane części nadal wymagają osobnej zgody. Domyślnie jest wyłączona, bo nadawcy mogą wtedy poznać, kiedy czytasz ich wiadomości. Zobacz <a href="pictures-tracking.html">Obrazy i śledzenie</a>.</li>
     <li>Przycisk <b>Zaufani nadawcy</b> pokazuje listę nadawców, których obrazy mogą być pobierane automatycznie po potwierdzeniu domeny przez dostawcę, i pozwala ich z niej usunąć. W folderze Wiadomości-śmieci i w zaszyfrowanych częściach nadal potrzebna jest osobna zgoda.</li>
-    <li>Opcja <b>Szukaj w zaszyfrowanych wiadomościach</b> pozwala programowi próbować odszyfrować pobrane wiadomości za pomocą dostępnych kluczy, aby wyszukiwanie znajdowało słowa w ich treści, a lista pokazywała ich rzeczywiste tematy. Domyślnie jest włączona. Ich tekst jest przechowywany bez szyfrowania w indeksie wyszukiwania na tym komputerze; wyłączenie opcji usuwa odszyfrowane dane z indeksu i przywraca zewnętrzne tematy wiadomości. Agenci AI nie przeszukują odszyfrowanej treści.</li>
+    <li>Opcja <b>Szukaj w zaszyfrowanych wiadomościach</b> indeksuje pobrane zaszyfrowane wiadomości, jeśli dostępne są klucze umożliwiające ich odszyfrowanie. Pozwala to wyszukiwać ich tekst i chronione tematy. Domyślnie jest włączona. Tekst i chronione tematy są przechowywane bez szyfrowania w lokalnym indeksie. Wyłączenie opcji usuwa odszyfrowane dane z indeksu i przywraca zewnętrzne tematy wiadomości. Wyszukiwanie tekstowe agentów AI pomija te odszyfrowane dane.</li>
     <li>Opcja <b>Szukaj kluczy na keys.openpgp.org</b> pozwala Inbox Classic wyszukać klucz odbiorcy w keys.openpgp.org po sprawdzeniu domeny jego adresu. Przy wyszukiwaniu według adresu wysyłany jest ten adres. Osobne wyszukiwanie według odcisku lub identyfikatora klucza wysyła ten identyfikator. Domyślnie jest włączona.</li>
 </ul>
 <h2><b>Pobieranie</b></h2>
@@ -130,6 +130,8 @@
     <li>Ustawienie <b>Pobieraj wiadomości z wyprzedzeniem</b> określa wiadomości pobierane przed ich otwarciem: domyślnie najnowsze wiadomości, do 1 MB każda. Zobacz <a href="download-ahead.html">Wiadomości pobierane z wyprzedzeniem</a>.</li>
     <li><b>Limit miejsca na konto</b> określa limit pobranych kopii treści dla każdego konta, domyślnie 1 GB. Wersje robocze i wiadomości otwarte od uruchomienia programu są chronione przed usunięciem, więc limit może zostać przekroczony. Nie jest to limit całej bazy poczty.</li>
 </ul>
+<h2><b>Synchronizacja</b></h2>
+<p>Wybierz rodzaje danych konfiguracji do synchronizowania między komputerami, na przykład konta i ustawienia. Zobacz <a href="sync.html">Synchronizacja komputerów</a>.</p>
 
 
 <nav class="related"><a href="new-mail.html">Odbieranie nowej poczty</a> <a href="conversations.html">Konwersacje</a> <a href="sign-in-codes.html">Kody logowania</a></nav>

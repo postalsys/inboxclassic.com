@@ -79,7 +79,7 @@
 </ul>
 <h2>Hibaelhárítás</h2>
 <ul>
-<li><a href="password-not-accepted.html">A kiszolgáló nem fogadja el a jelszót</a></li>
+<li><a href="password-not-accepted.html">Bejelentkezés és a postafiók elérése</a></li>
 <li><a href="certificate-errors.html">Tanúsítványhibák</a></li>
 <li><a href="encryption-errors.html">Titkosítási hibák</a></li>
 <li><a href="no-connection.html">Az Inbox Classic nem tud kapcsolódni</a></li>
@@ -103,11 +103,16 @@
 <h1>Üzenetek olvasása</h1>
 <p class="summary">Olvassa az üzeneteket az olvasóablakban vagy külön ablakban, és lépkedjen közöttük a billentyűzettel.</p>
 <p>A listában kijelölt üzenet az olvasóablakban jelenik meg, a feladó, a dátum, a címzettek és a tárgy alatt. A program egy másodperc után olvasottként jelöli meg. Ha az üzenetet az érkezésénél későbbre keltezték, a listában az érkezés időpontja jelenik meg. Így a jövőre keltezett levelek nem ragadnak a lista tetején.</p>
-<p>Ha visszatér egy mappába, az Inbox Classic kijelöli a legutóbb megtekintett üzenetet vagy a hozzá tartozó beszélgetést, ha még szerepel a listán. Ellenkező esetben a legújabb üzenetet vagy a hozzá tartozó beszélgetést jelöli ki. Alapértelmezés szerint az összecsukott beszélgetés együtt nyitja meg az üzeneteit, a legrégebbi olvasatlannál kezdve, vagy a legújabbnál, ha mind olvasott. Az Inbox Classic az újraindítások között is megjegyzi a mappát és a legutóbb megtekintett üzenetet.</p>
+<p>Ha visszatér egy mappába, az Inbox Classic kijelöli a legutóbb megtekintett üzenetet vagy a hozzá tartozó beszélgetést, ha még szerepel a listán. Ellenkező esetben a legújabb üzenetet vagy a hozzá tartozó beszélgetést jelöli ki. A beszélgetés sora együtt nyitja meg az üzeneteit, a legrégebbi olvasatlannál kezdve, vagy a legújabbnál, ha mind olvasott. Az Inbox Classic az újraindítások között is megjegyzi a mappát és a legutóbb megtekintett üzenetet.</p>
 <ul>
     <li>Az olvasottság kézi módosításához válassza ezt: <b>Szerkesztés</b> &gt; <b>Megjelölés olvasottként</b> (<kbd>⇧⌘U</kbd>) vagy <b>Megjelölés olvasatlanként</b>.</li>
     <li>Egy mappa összes üzenetének olvasottként jelöléséhez válassza ezt: <b>Szerkesztés</b> &gt; <b>Összes megjelölése olvasottként</b> (<kbd>⌥⇧⌘A</kbd>). A parancs a mappa helyi menüjében is elérhető.</li>
 </ul>
+
+<h2>Az üzenet részletei</h2>
+<p>Az üzenet részleteinek megnyitásához kattintson a feladó neve alatti, címzetteket és dátumot mutató sorra. A részletekben teljes egészében látható a feladó, a felsorolt címzettek, az esetleges külön válaszcím és az üzenet dátuma. Az újbóli elrejtéshez kattintson a <b>Részletek elrejtése</b> feliratra.</p>
+<p>A <b>Kézbesítés</b> mező azt jelzi, hogy a levelezési szolgáltató által rögzített fogadó kapcsolat titkosított volt-e. Nem ad tájékoztatást minden kapcsolatról, amelyen az üzenet áthaladt. Az <b>Aláíró</b> mező a feladó címéhez kapcsolódó azon aláíró tartományokat sorolja fel, amelyek aláírását a szolgáltató érvényesnek fogadta el. Ez nem igazolja a feladó személyazonosságát. Ezek a sorok csak akkor jelennek meg, ha az Inbox Classic azonosítani tudja a szolgáltatótól származó megfelelő bejegyzéseket.</p>
+
 <h2>Csak az olvasatlan üzenetek</h2>
 <p>Ha csak az olvasatlan üzeneteket szeretné látni, válassza ezt: <b>Nézet</b> &gt; <b>Olvasott üzenetek elrejtése</b>, vagy kattintson az eszköztár szűrőgombjára. A szűrő minden mappában érvényes, amíg ki nem kapcsolja. Az aktuális lista megnyitása után olvasottként megjelölt üzenet látható marad, amíg másik listára nem vált.</p>
 <h2>Üzenet külön ablakban</h2>
@@ -115,15 +120,16 @@
 <h2>Olvasás a billentyűzettel</h2>
 <ul>
     <li>A lista következő vagy előző üzenetére ezekkel a parancsokkal léphet: <b>Nézet</b> &gt; <b>Következő üzenet</b> (<kbd>⌘]</kbd>), illetve <b>Előző üzenet</b> (<kbd>⌘[</kbd>).</li>
-    <li>A következő olvasatlan üzenethez válassza ezt: <b>Nézet</b> &gt; <b>Következő olvasatlan üzenet</b>, vagy nyomja le az <kbd>N</kbd> billentyűt az üzenetlistában. Ha a mappában már nincs olvasatlan üzenet, a program felajánlja a következő olyan mappát, amelyben van.</li>
+    <li>A következő olvasatlan üzenethez válassza ezt: <b>Nézet</b> &gt; <b>Következő olvasatlan üzenet</b>, vagy nyomja le az <kbd>N</kbd> billentyűt az üzenetlistában. Ha az aktuális mappában már nincs olvasatlan üzenet, a program felajánlhat egy másik mappát, amelyben van.</li>
     <li>Bármelyik fiók mappáját megnyithatja ezzel: <b>Nézet</b> &gt; <b>Ugrás mappára</b> (<kbd>⇧⌘Y</kbd>). A kereséshez írja be a mappanév egy részét.</li>
     <li>A megjelenített üzenet szövegében ezzel kereshet: <b>Szerkesztés</b> &gt; <b>Keresés ebben az üzenetben</b> (<kbd>⌥⌘F</kbd>).</li>
 </ul>
 <h2>Korábbi üzenetek egy válaszban</h2>
 <p>A válaszok gyakran idézik a korábbi üzeneteket. Az Inbox Classic az idézett részeket a feladó új szövege alatt, egy ••• gomb mögé rejti. Kattintson a gombra a megjelenítésükhöz.</p>
 <p>Közvetlenül egy fiók hozzáadása után az olvasóablak jelezheti, hogy az üzenet letöltése még folyamatban van. Lásd: <a href="message-not-shown.html">Egy üzenet nem jelenik meg</a>.</p>
-<h2>Sötét mód</h2><p>Ha a Mac sötét módot használ, az olvasott és a szerkesztett üzenetek háttere is sötét. A saját háttérszínnel rendelkező üzenetek, például hírlevelek és nyugták, megőrzik eredeti megjelenésüket, ha nincs sötét változatuk. Nyomtatáskor mindig a világos megjelenés érvényes. A világos üzenetháttér megtartásához kapcsolja ki az <b>Üzenetek sötét háttéren, ha a rendszer sötét módban van</b> beállítást itt: Inbox Classic &gt; <b>Beállítások</b> &gt; <b>Olvasás</b>.</p>
+<h2>Sötét mód</h2>
 
+<p>Ha az Inbox Classic sötét módot használ, alapértelmezés szerint az olvasott és a szerkesztett üzenetek háttere is sötét. A saját háttérszínnel rendelkező üzenetek, például hírlevelek és nyugták, megőrzik ezeket a színeket, ha nincs sötét változatuk. Nyomtatáskor mindig a világos megjelenés érvényes. A világos üzenetháttér megtartásához kapcsolja ki az „<b>Üzenetek sötét háttéren, ha az Inbox Classic sötét módot használ</b>” beállítást itt: Inbox Classic &gt; <b>Beállítások</b> &gt; <b>Olvasás</b>.</p>
 <h2>Szövegméret</h2>
 <p>Az üzenetek megjelenítési méretét itt választhatja ki: <b>Nézet</b> &gt; <b>Betűméret</b>. Ez a szerkesztőben látható méretet is módosítja, a címzettek által látott formázást azonban nem. Az alapértelmezett mérethez válassza a <b>Közepes</b> lehetőséget.</p>
 <nav class="related"><a href="conversations.html">Beszélgetések</a> <a href="organize-mail.html">Üzenetek megjelölése, archiválása és áthelyezése</a> <a href="message-not-shown.html">Egy üzenet nem jelenik meg</a></nav>

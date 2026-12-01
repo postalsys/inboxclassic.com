@@ -79,7 +79,7 @@
 </ul>
 <h2>Feilsøking</h2>
 <ul>
-<li><a href="password-not-accepted.html">Passordet godtas ikke</a></li>
+<li><a href="password-not-accepted.html">Pålogging og tilgang til postkassen</a></li>
 <li><a href="certificate-errors.html">Sertifikatfeil</a></li>
 <li><a href="encryption-errors.html">Krypteringsfeil</a></li>
 <li><a href="no-connection.html">Inbox Classic får ikke kontakt</a></li>
@@ -103,11 +103,16 @@
 <h1>Les meldinger</h1>
 <p class="summary">Les en melding i leseruten eller i et eget vindu, og gå gjennom e-posten med tastaturet.</p>
 <p>Merk en melding i listen for å se den i leseruten, under avsender, dato, mottakere og emne. En melding merkes som lest når den har vært vist i ett sekund. Listen viser datoen til hver melding, men aldri en senere dato enn da den kom, så e-post datert frem i tid blir ikke liggende øverst.</p>
-<p>Når du går tilbake til en mappe, velger Inbox Classic meldingen du sist hadde åpen, eller samtalen den tilhører, hvis den fortsatt er på listen. Ellers velges den nyeste meldingen eller samtalen den tilhører. Som standard vises meldingene i en sammentrukket samtale samlet, fra den eldste uleste meldingen, eller den nyeste når alle er lest. Inbox Classic husker mappen og den sist viste meldingen også etter en omstart.</p>
+<p>Når du går tilbake til en mappe, velger Inbox Classic meldingen du sist hadde åpen, eller samtalen den tilhører, hvis den fortsatt er på listen. Ellers velges den nyeste meldingen eller samtalen den tilhører. Raden til en samtale viser meldingene samlet, fra den eldste uleste meldingen, eller den nyeste når alle er lest. Inbox Classic husker mappen og den sist viste meldingen også etter en omstart.</p>
 <ul>
     <li>Velg <b>Rediger</b> &gt; <b>Merk som lest</b> (<kbd>Ctrl</kbd>+<kbd>Q</kbd>) eller <b>Merk som ulest</b> for å merke den selv.</li>
     <li>Velg <b>Rediger</b> &gt; <b>Merk alle som lest</b> (<kbd>Ctrl</kbd>+<kbd>Skift</kbd>+<kbd>A</kbd>), eller høyreklikk på mappen, for å merke alle meldingene i en mappe som lest.</li>
 </ul>
+
+<h2>Detaljene til en melding</h2>
+<p>Klikk på linjen med mottakerne og datoen under avsenderens navn for å åpne meldingens detaljer. Der vises avsenderen, de oppførte mottakerne, en eventuell egen svaradresse og meldingens dato i sin helhet. Klikk på <b>Skjul detaljer</b> for å skjule detaljene igjen.</p>
+<p><b>Levering</b> viser om tilkoblingen som e-postleverandøren din registrerte ved mottak, var kryptert. Dette beskriver ikke alle tilkoblingene meldingen har gått gjennom. <b>Signert av</b> viser signeringsdomener som er knyttet til avsenderens adresse, og som leverandøren din har godkjent signaturene fra. Dette bekrefter ikke avsenderens identitet. Disse linjene vises bare når Inbox Classic kan identifisere de relevante opplysningene fra leverandøren din.</p>
+
 <h2>Bare uleste meldinger</h2>
 <p>Velg <b>Vis</b> &gt; <b>Skjul leste meldinger</b>, eller klikk på filterknappen på topplinjen, for å vise bare meldingene du ikke har lest. Det virker i alle mapper og er på til du slår det av. En melding som merkes som lest etter at du åpnet den gjeldende listen, blir stående til du bytter liste.</p>
 <h2>En melding i et eget vindu</h2>
@@ -115,15 +120,16 @@
 <h2>Lese med tastaturet</h2>
 <ul>
     <li><b>Vis</b> &gt; <b>Neste melding</b> (<kbd>Ctrl</kbd>+<kbd>.</kbd>) og <b>Forrige melding</b> (<kbd>Ctrl</kbd>+<kbd>Skift</kbd>+<kbd>,</kbd>) går ned og opp i listen.</li>
-    <li><b>Vis</b> &gt; <b>Neste uleste melding</b>, eller <kbd>N</kbd> i meldingslisten, finner neste uleste melding. Når mappen ikke har flere uleste meldinger, tilbyr Inbox Classic å gå til neste mappe som har det.</li>
+    <li><b>Vis</b> &gt; <b>Neste uleste melding</b>, eller <kbd>N</kbd> i meldingslisten, finner neste uleste melding. Når den aktuelle mappen ikke har flere uleste meldinger, kan Inbox Classic tilby å gå til en annen mappe med uleste meldinger.</li>
     <li><b>Vis</b> &gt; <b>Gå til mappe</b> (<kbd>Ctrl</kbd>+<kbd>Y</kbd>) åpner en hvilken som helst mappe i en hvilken som helst konto. Skriv en del av navnet for å finne den.</li>
     <li><b>Rediger</b> &gt; <b>Finn i denne meldingen</b> (<kbd>F3</kbd>) finner ord i meldingen som vises.</li>
 </ul>
 <h2>Tidligere meldinger i et svar</h2>
 <p>Svar inneholder ofte sitater fra tidligere meldinger. Inbox Classic skjuler disse bak en •••-knapp under avsenderens nye tekst. Klikk på den for å se dem.</p>
 <p>Rett etter at du har lagt til en konto, kan ruten si at en melding fortsatt lastes ned. Se <a href="message-not-shown.html">En melding vises ikke</a>.</p>
+<h2>Mørk modus</h2>
 
-<h2>Mørk modus</h2><p>Når skrivebordet er i mørk modus, får også meldingene du leser og skriver, mørk bakgrunn. Meldinger med egne bakgrunnsfarger, for eksempel nyhetsbrev og kvitteringer, beholder sitt opprinnelige utseende med mindre de har en mørk versjon. Utskrift bruker alltid lys modus. Slå av <b>Vis meldinger på mørk bakgrunn når systemet bruker mørk modus</b> i <b>Hovedmeny</b> &gt; <b>Brukervalg</b> &gt; <b>Lesing</b> for å beholde meldingene i lys modus.</p>
+<p>Når Inbox Classic bruker mørk modus, får meldingene du leser og skriver, som standard også mørk bakgrunn. Meldinger med egne bakgrunnsfarger, for eksempel nyhetsbrev og kvitteringer, beholder disse fargene med mindre de har en mørk versjon. Utskrift bruker alltid lys modus. Slå av <b>Vis meldinger på mørk bakgrunn når Inbox Classic bruker mørk modus</b> i <b>Hovedmeny</b> &gt; <b>Brukervalg</b> &gt; <b>Lesing</b> for å beholde meldingene i lys modus.</p>
 <h2>Tekststørrelse</h2>
 <p>Velg <b>Vis</b> &gt; <b>Tekststørrelse</b> og en størrelse for å vise meldinger større eller mindre. Dette endrer også visningsstørrelsen mens du skriver en melding, uten å endre formateringen mottakerne ser. Velg <b>Middels</b> for å gå tilbake til standard visningsstørrelse.</p>
 <nav class="related"><a href="conversations.html">Samtaler</a> <a href="organize-mail.html">Flagg, arkiver og flytt meldinger</a> <a href="message-not-shown.html">En melding vises ikke</a></nav>

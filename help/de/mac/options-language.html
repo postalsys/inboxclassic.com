@@ -79,7 +79,7 @@
 </ul>
 <h2>Problembehandlung</h2>
 <ul>
-<li><a href="password-not-accepted.html">Das Passwort wird nicht angenommen</a></li>
+<li><a href="password-not-accepted.html">Anmeldung und Postfachzugriff</a></li>
 <li><a href="certificate-errors.html">Zertifikatfehler</a></li>
 <li><a href="encryption-errors.html">Verschlüsselungsfehler</a></li>
 <li><a href="no-connection.html">Inbox Classic kann keine Verbindung herstellen</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Einstellungen</h1>
-<p class="summary">Passen Sie Sprache, Nachrichtenansicht und Benachrichtigungen an und legen Sie fest, welche Nachrichten vorab heruntergeladen werden.</p>
-<p>Öffnen Sie Inbox Classic &gt; <b>Einstellungen</b>. Die Einstellungen verteilen sich auf drei Seiten: <b>Allgemein</b>, <b>Lesen</b> und <b>Herunterladen</b>. Änderungen werden sofort übernommen; ein Sprachwechsel benötigt einen Neustart.</p>
+<p class="summary">Wählen Sie die Sprache von Inbox Classic, passen Sie Nachrichtenansicht, Benachrichtigungen und Downloads an und synchronisieren Sie Ihre Einrichtung zwischen Computern.</p>
+<p>Öffnen Sie Inbox Classic &gt; <b>Einstellungen</b>. Die Einstellungen verteilen sich auf vier Seiten: <b>Allgemein</b>, <b>Lesen</b>, <b>Herunterladen</b> und <b>Synchronisierung</b>. Änderungen werden sofort übernommen; ein Sprachwechsel benötigt einen Neustart.</p>
 <h2><b>Allgemein</b></h2>
 <ul>
     <li>Unter <b>Sprache</b> wählen Sie die Sprache der Programmfenster und dieser Hilfe. Wählen Sie die Systemsprache oder eine andere Sprache aus der Liste. Inbox Classic versucht die bevorzugten Systemsprachen und verwendet Englisch, falls keine unterstützt wird.</li>
@@ -118,11 +118,11 @@
     <li>Unter <b>Layout</b> wählen Sie zwischen dem klassischen Layout und dem Spaltenlayout oder lassen das Layout automatisch an die Fensterbreite anpassen. Siehe <a href="layouts.html">Layouts</a>.</li>
     <li>Die Option <b>Nachrichten nach Unterhaltung gruppieren</b> fasst die Nachrichten einer Unterhaltung in einer Zeile zusammen. Diese Option ist standardmäßig aktiviert.</li>
     <li>Die Option <b>Bilder der Absender in der Nachrichtenliste anzeigen</b> zeigt im Spaltenlayout Markenlogos, Bilder aus dem Adressbuch oder Initialen. Diese Option ist standardmäßig aktiviert.</li>
-    <li>Die Option <b>Nachrichten auf dunklem Hintergrund anzeigen, wenn der Dunkelmodus des Systems aktiv ist</b> zeigt Nachrichten beim Lesen und Schreiben auf dunklem Hintergrund, wenn das System den Dunkelmodus verwendet. Diese Option ist standardmäßig aktiviert.</li>
+    <li>Die Option <b>Nachrichten auf dunklem Hintergrund anzeigen, wenn Inbox Classic den Dunkelmodus verwendet</b> zeigt Nachrichten beim Lesen und Schreiben auf dunklem Hintergrund, wenn Inbox Classic den Dunkelmodus verwendet. Diese Option ist standardmäßig aktiviert.</li>
     <li>Die Option <b>Anlagen in Nachrichten anzeigen</b> zeigt Bilder und die ersten Seiten von PDF-Dateien unter dem Text einer Nachricht. Die Option ist anfangs eingeschaltet. Wenn Sie nur PDF-Vorschauen ausblenden möchten, deaktivieren Sie <b>PDF-Dateien in Nachrichten anzeigen</b>. Siehe <a href="attachments.html">Anlagen</a>.</li>
     <li>Die Option <b>Bilder in allen Nachrichten herunterladen</b> lädt externe Bilder in allen Nachrichten außerhalb des Junk-Ordners automatisch herunter. In verschlüsselten Nachrichtenteilen müssen Sie das Laden externer Bilder weiterhin jedes Mal erlauben. Diese Option ist standardmäßig deaktiviert, da Absender so erfahren können, wann Sie ihre Nachrichten lesen. Siehe <a href="pictures-tracking.html">Bilder und Tracking</a>.</li>
     <li>Die Schaltfläche <b>Vertrauenswürdige Absender</b> öffnet die Liste der Absender, deren Bilder bei bestätigter Absenderdomäne automatisch heruntergeladen werden. Dort können Sie Absender aus der Liste entfernen. Für Junk-E-Mails und verschlüsselte Nachrichtenteile ist weiterhin eine gesonderte Erlaubnis nötig.</li>
-    <li>Die Option <b>In verschlüsselten Nachrichten suchen</b> ist standardmäßig aktiviert. Mit verfügbaren Schlüsseln versucht Inbox Classic, heruntergeladene Nachrichten im Hintergrund zu entschlüsseln. Dadurch wird ihr Text durchsuchbar, und die Liste kann eine Vorschau und den geschützten Betreff anzeigen. Der entschlüsselte Inhalt wird unverschlüsselt im lokalen Suchindex gespeichert. Wenn Sie die Option deaktivieren, werden die abgeleiteten Inhalte aus dem Index entfernt und wieder die äußeren Betreffe angezeigt. KI-Agenten können diesen Inhalt nicht durchsuchen.</li>
+    <li>Die Option <b>In verschlüsselten Nachrichten suchen</b> ist standardmäßig aktiviert. Mit verfügbaren Schlüsseln versucht Inbox Classic, heruntergeladene Nachrichten im Hintergrund zu entschlüsseln. Dadurch wird ihr Text durchsuchbar, und die Liste kann eine Vorschau und den geschützten Betreff anzeigen. Der entschlüsselte Text und geschützte Betreffe werden unverschlüsselt im lokalen Suchindex gespeichert. Wenn Sie die Option deaktivieren, werden die abgeleiteten Inhalte aus dem Index entfernt und wieder die äußeren Betreffe angezeigt. KI-Agenten können diesen Inhalt nicht durchsuchen.</li>
     <li>Die Option <b>Schlüssel auf keys.openpgp.org suchen</b> ist standardmäßig aktiviert. Bei der Suche nach einer E-Mail-Adresse wird zuerst ihre Domain abgefragt, danach bei Bedarf keys.openpgp.org. An den Schlüsselserver geht die gesuchte Adresse oder, bei einer Suche nach Fingerabdruck oder Schlüssel-ID, diese Kennung.</li>
 </ul>
 <h2><b>Herunterladen</b></h2>
@@ -130,8 +130,10 @@
     <li>Unter <b>Nachrichten vorab herunterladen</b> legen Sie fest, welche Nachrichten bereits vor dem Öffnen heruntergeladen werden. Standardmäßig sind es Nachrichten der letzten 30 Tage mit jeweils höchstens 1 MB. Siehe <a href="download-ahead.html">Nachrichten vorab herunterladen</a>.</li>
     <li><b>Maximaler Speicherplatz pro Konto</b> legt eine Grenze für zwischengespeicherte Nachrichtentexte fest, standardmäßig 1 GB je Konto. Entwürfe und seit dem Programmstart geöffnete Nachrichten sind ausgenommen. Das ist keine feste Grenze für alle lokalen Daten.</li>
 </ul>
+<h2><b>Synchronisierung</b></h2>
+<p>Wählen Sie, welche Arten von Konfigurationsdaten zwischen Computern synchronisiert werden sollen, etwa Konten und Einstellungen. Siehe <a href="sync.html">Ihre Computer synchronisieren</a>.</p>
 
-<p>Sie können die Sprache auch nur für Inbox Classic unter <i>Systemeinstellungen &gt; Allgemein &gt; Sprache &amp; Region</i> festlegen.</p>
+<p>Sie können die Sprache auch nur für Inbox Classic unter <i>Systemeinstellungen &gt; Allgemein &gt; Sprache &amp; Region &gt; Apps</i> festlegen.</p>
 <nav class="related"><a href="new-mail.html">Neue E-Mails abrufen</a> <a href="conversations.html">Unterhaltungen</a> <a href="sign-in-codes.html">Anmeldecodes</a></nav>
 </main></div>
 </body>

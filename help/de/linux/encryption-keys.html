@@ -79,7 +79,7 @@
 </ul>
 <h2>Problembehandlung</h2>
 <ul>
-<li><a href="password-not-accepted.html">Das Passwort wird nicht angenommen</a></li>
+<li><a href="password-not-accepted.html">Anmeldung und Postfachzugriff</a></li>
 <li><a href="certificate-errors.html">Zertifikatfehler</a></li>
 <li><a href="encryption-errors.html">Verschlüsselungsfehler</a></li>
 <li><a href="no-connection.html">Inbox Classic kann keine Verbindung herstellen</a></li>
@@ -111,14 +111,14 @@
 </ol>
 <aside class="warning">Bewahren Sie eine Sicherung Ihres privaten Schlüssels auf. Geht dieser Computer verloren oder wird er zurückgesetzt, können Sie den Schlüssel ohne Sicherung nicht wiederherstellen und ältere Nachrichten möglicherweise nicht mehr entschlüsseln.</aside>
 <h2>Schutz ohne tägliche Passphrase-Eingabe</h2>
-<p>Ihre privaten Schlüssel werden durch einen weiteren Schlüssel geschützt. Dieser liegt in dem Systemschlüsselbund. Beim Signieren und Entschlüsseln brauchen Sie deshalb keine Passphrase einzugeben. Eine Passphrase schützt nur die Sicherungsdatei. Ist der private Schlüssel gesperrt, prüfen Sie zuerst die Verfügbarkeit des Systemschlüsselbunds. Fehlt dort der Schutzschlüssel tatsächlich, klicken Sie auf <b>Importieren</b> und wählen Sie die Sicherung Ihres privaten Schlüssels.</p>
+<p>Ihre privaten Schlüssel werden durch einen weiteren Schlüssel geschützt. Dieser liegt in dem Systemschlüsselbund. Beim Signieren und Entschlüsseln brauchen Sie deshalb normalerweise keine Passphrase einzugeben. Passphrasen schützen Sicherungsdateien und können beim Importieren erforderlich sein. Ist der private Schlüssel gesperrt, prüfen Sie zuerst die Verfügbarkeit des Systemschlüsselbunds. Fehlt dort der Schutzschlüssel tatsächlich, klicken Sie auf <b>Importieren</b> und wählen Sie die Sicherung Ihres privaten Schlüssels.</p>
 <h2>Schlüssel hinzufügen</h2>
 <p>Über <b>Importieren</b> laden Sie Schlüssel aus Dateien, etwa den öffentlichen Schlüssel eines Kontakts oder Ihre eigene Sicherung. Bei geschützten privaten Schlüsseln geben Sie einmalig die Passphrase ein. Anschließend können Sie eigene Schlüssel Ihren Adressen zuordnen.</p>
 <p>Um einen als Text kopierten Schlüssel hinzuzufügen, klicken Sie auf <b>Aus der Zwischenablage importieren</b>. Für einen öffentlichen Schlüssel im Anhang einer Nachricht öffnen Sie das Menü des Anhangs und wählen <b>Schlüssel importieren</b>. Direkt aus E-Mails können nur öffentliche Schlüssel importiert werden. Um Ihren eigenen privaten Schlüssel wiederherzustellen, speichern Sie den Anhang und importieren Sie die Datei hier.</p>
 <p>Der importierte Schlüssel eines Kontakts wird für dessen Adresse verwendet. Ist dafür bereits ein Schlüssel hinterlegt, bleibt dieser aktiv. Den neuen wählen Sie bei Bedarf in den Kontakteigenschaften aus.</p>
 <p>Zum Weitergeben Ihres öffentlichen Schlüssels wählen Sie ihn aus und klicken auf <b>Exportieren</b>. Den Schlüssel für ein Konto wählen Sie in dessen Eigenschaften unter <b>Sicherheit</b>.</p>
 <h2>Schlüssel suchen</h2>
-<p>Wenn Sie die Verschlüsselung für einen Empfänger ohne Schlüssel einschalten, fragt Inbox Classic zuerst die Domain seiner Adresse ab und danach keys.openpgp.org, sofern diese Suche aktiviert ist. Um selbst nach einem fehlenden oder unbrauchbaren Schlüssel zu suchen, öffnen Sie den Kontakt im Adressbuch und klicken auf <b>Schlüssel suchen</b>. Das Adressbuch kennzeichnet Kontakte mit verwendbaren Schlüsseln und hebt überprüfte Schlüssel stärker hervor.</p>
+<p>Wenn Sie die Verschlüsselung für einen Empfänger ohne Schlüssel einschalten, fragt Inbox Classic zuerst die Domain seiner Adresse ab. Wird dort kein Schlüssel gefunden, fragt Inbox Classic keys.openpgp.org ab, sofern diese Suche aktiviert ist. Um selbst nach einem fehlenden oder nicht verwendbaren Schlüssel zu suchen, öffnen Sie den Kontakt im Adressbuch. Klicken Sie in der Zeile dieser Adresse auf <b>Schlüssel suchen</b>. Findet die Suche keinen Schlüssel, meldet Inbox Classic dies. Ist die Suche nicht verfügbar, prüfen Sie Ihre Internetverbindung und versuchen Sie es später erneut. Das Adressbuch kennzeichnet Kontakte mit verwendbaren Schlüsseln und hebt überprüfte Schlüssel stärker hervor.</p>
 <p>Bei einer Nachricht, die mit einem Ihnen nicht vorliegenden Schlüssel signiert wurde, zeigt der Hinweis an, dass der Schlüssel unbekannt ist. Klicken Sie neben dem Hinweis auf <b>Schlüssel suchen</b>, um auf keys.openpgp.org danach zu suchen. Dabei wird der Fingerabdruck oder die ID des Signaturschlüssels übertragen, keine E-Mail-Adresse. Wird ein Schlüssel gefunden, prüft Inbox Classic die Signatur erneut und aktualisiert den Hinweis. Das Finden eines Schlüssels bestätigt nicht, wem er gehört.</p>
 <p>Um die Schlüsselsuche auf keys.openpgp.org abzuschalten, deaktivieren Sie <b>Schlüssel auf keys.openpgp.org suchen</b> unter <b>Hauptmenü</b> &gt; <b>Einstellungen</b> &gt; <b>Lesen</b>. Die Suche in der Domain bleibt möglich.</p>
 <h2>Ihren Schlüssel veröffentlichen</h2>

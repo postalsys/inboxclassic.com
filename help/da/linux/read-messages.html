@@ -79,7 +79,7 @@
 </ul>
 <h2>Fejlfinding</h2>
 <ul>
-<li><a href="password-not-accepted.html">Adgangskoden godtages ikke</a></li>
+<li><a href="password-not-accepted.html">Login og adgang til postkassen</a></li>
 <li><a href="certificate-errors.html">Certifikatfejl</a></li>
 <li><a href="encryption-errors.html">Krypteringsfejl</a></li>
 <li><a href="no-connection.html">Inbox Classic kan ikke oprette forbindelse</a></li>
@@ -103,11 +103,16 @@
 <h1>Læs meddelelser</h1>
 <p class="summary">Læs en meddelelse i læseruden eller i sit eget vindue, og gå gennem din mail med tastaturet.</p>
 <p>Marker en meddelelse på listen for at se den i læseruden under afsender, dato, modtagere og emne. En meddelelse markeres som læst, når den har været vist i et sekund. Listen viser meddelelsens dato, dog højst modtagelsestidspunktet. Meddelelser med en dato i fremtiden bliver derfor ikke liggende øverst.</p>
-<p>Når du vender tilbage til en mappe, vælger Inbox Classic den meddelelse, du sidst havde åben, eller dens samtale, hvis den stadig er på listen. Ellers vælges den nyeste meddelelse eller dens samtale. Som standard viser en sammenfoldet samtale meddelelserne samlet, fra den ældste ulæste meddelelse, eller den nyeste, når alle er læst. Inbox Classic husker mappen og den sidst viste meddelelse også efter en genstart.</p>
+<p>Når du vender tilbage til en mappe, vælger Inbox Classic den meddelelse, du sidst havde åben, eller dens samtale, hvis den stadig er på listen. Ellers vælges den nyeste meddelelse eller dens samtale. En samtales række viser meddelelserne samlet, fra den ældste ulæste meddelelse, eller den nyeste, når alle er læst. Inbox Classic husker mappen og den sidst viste meddelelse også efter en genstart.</p>
 <ul>
     <li>Hvis du selv vil markere den, skal du vælge <b>Rediger</b> &gt; <b>Marker som læst</b> (<kbd>Ctrl</kbd>+<kbd>Q</kbd>) eller <b>Marker som ulæst</b>.</li>
     <li>Hvis du vil markere alle meddelelser i en mappe som læste, skal du vælge <b>Rediger</b> &gt; <b>Marker alle som læste</b> (<kbd>Ctrl</kbd>+<kbd>Skift</kbd>+<kbd>A</kbd>) eller højreklikke på mappen.</li>
 </ul>
+
+<h2>En meddelelses detaljer</h2>
+<p>Klik på linjen med modtagerne og datoen under afsenderens navn for at åbne meddelelsens detaljer. De viser afsenderen, de angivne modtagere, en eventuel særskilt svaradresse og meddelelsens dato uden forkortelser. Klik på <b>Skjul detaljer</b> for at skjule detaljerne igen.</p>
+<p><b>Levering</b> viser, om den modtagelsesforbindelse, din mailudbyder har registreret, var krypteret. Det beskriver ikke alle de forbindelser, meddelelsen har passeret. <b>Signeret af</b> viser de signerende domæner, der er knyttet til afsenderens adresse, og hvis signaturer din udbyder har accepteret. Det bekræfter ikke afsenderens identitet. Disse linjer vises kun, når Inbox Classic kan genkende de relevante oplysninger fra din udbyder.</p>
+
 <h2>Kun ulæste meddelelser</h2>
 <p>Hvis du kun vil se de meddelelser, du ikke har læst, skal du vælge <b>Vis</b> &gt; <b>Skjul læste meddelelser</b> eller klikke på filterknappen i titellinjen. Filteret gælder i alle mapper, indtil du slår det fra. En meddelelse, der markeres som læst, efter at du har åbnet den aktuelle liste, bliver stående, indtil du skifter liste.</p>
 <h2>En meddelelse i sit eget vindue</h2>
@@ -115,15 +120,16 @@
 <h2>Læs med tastaturet</h2>
 <ul>
     <li><b>Vis</b> &gt; <b>Næste meddelelse</b> (<kbd>Ctrl</kbd>+<kbd>.</kbd>) og <b>Forrige meddelelse</b> (<kbd>Ctrl</kbd>+<kbd>Skift</kbd>+<kbd>,</kbd>) går ned og op ad listen.</li>
-    <li><b>Vis</b> &gt; <b>Næste ulæste meddelelse</b>, eller <kbd>N</kbd> på meddelelseslisten, finder den næste ulæste meddelelse. Når mappen ikke har flere ulæste meddelelser, foreslår programmet den næste mappe med ulæst mail.</li>
+    <li><b>Vis</b> &gt; <b>Næste ulæste meddelelse</b>, eller <kbd>N</kbd> på meddelelseslisten, finder den næste ulæste meddelelse. Når den aktuelle mappe ikke har flere ulæste meddelelser, kan programmet foreslå en anden mappe med ulæst mail.</li>
     <li><b>Vis</b> &gt; <b>Gå til mappe</b> (<kbd>Ctrl</kbd>+<kbd>Y</kbd>) åbner en hvilken som helst mappe i en hvilken som helst konto. Skriv en del af navnet for at finde den.</li>
     <li><b>Rediger</b> &gt; <b>Søg i denne meddelelse</b> (<kbd>F3</kbd>) finder ord i den viste meddelelse.</li>
 </ul>
 <h2>Tidligere meddelelser i et svar</h2>
 <p>Et svar indeholder ofte citater fra tidligere meddelelser. Inbox Classic folder citaterne sammen og viser knappen ••• i stedet. Klik på knappen for at vise citaterne.</p>
 <p>Lige efter at du har tilføjet en konto, kan ruden vise, at en meddelelse stadig hentes. Se <a href="message-not-shown.html">En meddelelse vises ikke</a>.</p>
+<h2>Mørk tilstand</h2>
 
-<h2>Mørk tilstand</h2><p>Når dit skrivebord er i mørk tilstand, bruger de meddelelser, du læser og skriver, også en mørk baggrund. Meddelelser med deres egne baggrundsfarver, fx nyhedsbreve og kvitteringer, beholder deres oprindelige udseende, medmindre de har en mørk version. Udskrifter bruger altid lys tilstand. Hvis du vil beholde meddelelser i lys tilstand, skal du slå indstillingen »<b>Vis meddelelser på mørk baggrund, når systemet er i mørk tilstand</b>« fra under <b>Hovedmenu</b> &gt; <b>Indstillinger</b> &gt; <b>Læsning</b>.</p>
+<p>Når Inbox Classic er i mørk tilstand, bruger de meddelelser, du læser og skriver, som standard også en mørk baggrund. Meddelelser med deres egne baggrundsfarver, fx nyhedsbreve og kvitteringer, beholder disse farver, medmindre de har en mørk version. Udskrifter bruger altid lys tilstand. Hvis du vil beholde meddelelser i lys tilstand, skal du slå indstillingen »<b>Vis meddelelser på mørk baggrund, når Inbox Classic er i mørk tilstand</b>« fra under <b>Hovedmenu</b> &gt; <b>Indstillinger</b> &gt; <b>Læsning</b>.</p>
 <h2>Tekststørrelse</h2>
 <p>Hvis du vil vise meddelelser større eller mindre, skal du vælge <b>Vis</b> &gt; <b>Tekststørrelse</b> og vælge en størrelse. Det ændrer også visningsstørrelsen, mens du skriver en meddelelse, uden at ændre den formatering, modtagerne ser. Vælg <b>Mellem</b> for at vende tilbage til standardstørrelsen.</p>
 <nav class="related"><a href="conversations.html">Samtaler</a> <a href="organize-mail.html">Sæt flag på, arkiver og flyt meddelelser</a> <a href="message-not-shown.html">En meddelelse vises ikke</a></nav>

@@ -79,7 +79,7 @@
 </ul>
 <h2>Dépannage</h2>
 <ul>
-<li><a href="password-not-accepted.html">Le mot de passe n'est pas accepté</a></li>
+<li><a href="password-not-accepted.html">Connexion et accès à la boîte aux lettres</a></li>
 <li><a href="certificate-errors.html">Erreurs de certificat</a></li>
 <li><a href="encryption-errors.html">Erreurs de chiffrement</a></li>
 <li><a href="no-connection.html">Inbox Classic ne parvient pas à se connecter</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Paramètres</h1>
-<p class="summary">Choisissez la langue d’Inbox Classic, réglez l’affichage et les notifications et définissez quels messages télécharger à l’avance.</p>
-<p>Ouvrez Inbox Classic &gt; <b>Réglages</b>. Les paramètres sont répartis sur trois pages : <b>Général</b>, <b>Lecture</b> et <b>Téléchargement</b>. Les modifications s’appliquent immédiatement, sauf le changement de langue, qui nécessite un redémarrage.</p>
+<p class="summary">Choisissez la langue d’Inbox Classic, réglez l’affichage du courrier, les notifications et les téléchargements, et synchronisez votre configuration entre ordinateurs.</p>
+<p>Ouvrez Inbox Classic &gt; <b>Réglages</b>. Les paramètres sont répartis sur quatre pages : <b>Général</b>, <b>Lecture</b>, <b>Téléchargement</b> et <b>Synchronisation</b>. Les modifications s’appliquent immédiatement, sauf le changement de langue, qui nécessite un redémarrage.</p>
 <h2><b>Général</b></h2>
 <ul>
     <li><b>Langue</b> permet de choisir la langue des fenêtres et de cette aide. Sélectionnez la langue du système ou une autre langue de la liste. Inbox Classic cherche une langue prise en charge dans les préférences du système. S’il n’en trouve aucune, il utilise l’anglais.</li>
@@ -118,11 +118,11 @@
     <li><b>Disposition</b> permet de choisir la disposition classique, la disposition en colonnes ou l’adaptation automatique à la largeur de la fenêtre. Voir <a href="layouts.html">Dispositions</a>.</li>
     <li>L’option <b>Regrouper les messages par conversation</b> regroupe les messages d’une même conversation sur une seule ligne. Cette option est activée par défaut.</li>
     <li>L’option <b>Afficher les images des expéditeurs dans la liste des messages</b> affiche les logos de marque ou les photos du Carnet d’adresses dans la disposition en colonnes si le domaine de l’expéditeur est confirmé. À défaut d’image, ses initiales s’affichent. Cette option est activée par défaut.</li>
-    <li>L’option <b>Afficher les messages sur fond sombre lorsque le système est en mode sombre</b> affiche les messages sur fond sombre pendant la lecture et la rédaction lorsque le système est en mode sombre. Cette option est activée par défaut.</li>
+    <li>L’option <b>Afficher les messages sur fond sombre lorsqu’Inbox Classic est en mode sombre</b> affiche les messages sur fond sombre pendant la lecture et la rédaction lorsqu’Inbox Classic est en mode sombre. Cette option est activée par défaut.</li>
     <li>L’option <b>Afficher les pièces jointes dans les messages</b> affiche les images et les premières pages des fichiers PDF après le texte d’un message. L’option est activée par défaut. Désactivez <b>Afficher les fichiers PDF dans les messages</b> pour conserver les images sans afficher les PDF. Voir <a href="attachments.html">Pièces jointes</a>.</li>
     <li>L’option <b>Télécharger les images de tous les messages</b> télécharge automatiquement les images externes de tous les messages, sauf dans le dossier de courrier indésirable. Dans les parties chiffrées d’un message, vous devez autoriser le chargement des images externes à chaque ouverture. Cette option est désactivée par défaut, car les expéditeurs peuvent ainsi savoir quand vous lisez leurs messages. Voir <a href="pictures-tracking.html">Images et pistage</a>.</li>
     <li>Le bouton <b>Expéditeurs de confiance</b> ouvre la liste des expéditeurs dont les images sont téléchargées automatiquement lorsque leur domaine est confirmé. Vous pouvez aussi retirer des expéditeurs de cette liste. Le courrier indésirable et les parties chiffrées nécessitent toujours une autorisation distincte.</li>
-    <li>L’option <b>Rechercher dans les messages chiffrés</b> est activée par défaut. Si les clés nécessaires sont disponibles, Inbox Classic déchiffre les messages téléchargés en arrière-plan. Vous pouvez alors rechercher dans leur contenu, et la liste peut afficher un aperçu et l’objet protégé. Le contenu déchiffré est conservé en clair dans l’index local de recherche. Désactiver cette option le retire de l’index. Les agents d’IA n’ont pas accès à ce contenu.</li>
+    <li>L’option <b>Rechercher dans les messages chiffrés</b> est activée par défaut. Si les clés nécessaires sont disponibles, Inbox Classic déchiffre les messages téléchargés en arrière-plan. Vous pouvez alors rechercher dans leur contenu, et la liste peut afficher un aperçu et l’objet protégé. Le texte déchiffré et les objets protégés sont conservés en clair dans l’index local de recherche. Désactiver cette option les retire de l’index et rétablit les objets non chiffrés d’origine. Les recherches des agents d’IA ne portent pas sur le contenu déchiffré de cet index.</li>
     <li>L’option <b>Rechercher les clés sur keys.openpgp.org</b> est activée par défaut. Pour une recherche par adresse e-mail, Inbox Classic interroge d’abord le domaine de cette adresse, puis keys.openpgp.org si nécessaire. Le serveur de clés reçoit l’adresse recherchée ou, pour une recherche par empreinte ou identifiant de clé, cet identifiant.</li>
 </ul>
 <h2><b>Téléchargement</b></h2>
@@ -130,6 +130,8 @@
     <li><b>Télécharger les messages à l’avance</b> permet de choisir les messages à télécharger avant leur ouverture. Par défaut, ce sont ceux des 30 derniers jours dont la taille ne dépasse pas 1 Mo. Voir <a href="download-ahead.html">Télécharger les messages à l'avance</a>.</li>
     <li><b>Espace maximal par compte</b> limite l’espace des copies locales de contenu, à 1 Go par compte par défaut. Les brouillons et les messages ouverts depuis le lancement sont conservés même si cela dépasse la limite, qui ne s’applique pas à toute la base de données.</li>
 </ul>
+<h2><b>Synchronisation</b></h2>
+<p>Choisissez les types de données de configuration à synchroniser entre ordinateurs, comme les comptes et les paramètres. Voir <a href="sync.html">Synchroniser vos ordinateurs</a>.</p>
 
 <p>Vous pouvez aussi choisir une langue uniquement pour Inbox Classic dans <i>Réglages Système &gt; Général &gt; Langue et région &gt; Applications</i>.</p>
 <nav class="related"><a href="new-mail.html">Recevoir le nouveau courrier</a> <a href="conversations.html">Conversations</a> <a href="sign-in-codes.html">Codes de connexion</a></nav>

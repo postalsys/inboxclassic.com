@@ -79,7 +79,7 @@
 </ul>
 <h2>Feilsøking</h2>
 <ul>
-<li><a href="password-not-accepted.html">Passordet godtas ikke</a></li>
+<li><a href="password-not-accepted.html">Pålogging og tilgang til postkassen</a></li>
 <li><a href="certificate-errors.html">Sertifikatfeil</a></li>
 <li><a href="encryption-errors.html">Krypteringsfeil</a></li>
 <li><a href="no-connection.html">Inbox Classic får ikke kontakt</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Innstillinger</h1>
-<p class="summary">Velg språk i Inbox Classic og tilpass visning av meldinger, varsler og nedlasting på forhånd.</p>
-<p>Åpne Inbox Classic &gt; <b>Innstillinger</b>. Innstillingene er fordelt på tre sider: <b>Generelt</b>, <b>Lesing</b> og <b>Nedlasting</b>. Endringene lagres med en gang. De fleste trer også i kraft straks, men et nytt språk krever omstart.</p>
+<p class="summary">Velg språk i Inbox Classic, tilpass visning av e-post, varsler og nedlasting, og synkroniser oppsettet mellom datamaskiner.</p>
+<p>Åpne Inbox Classic &gt; <b>Innstillinger</b>. Innstillingene er fordelt på fire sider: <b>Generelt</b>, <b>Lesing</b>, <b>Nedlasting</b> og <b>Synkronisering</b>. Endringene lagres med en gang. De fleste trer også i kraft straks, men et nytt språk krever omstart.</p>
 <h2><b>Generelt</b></h2>
 <ul>
     <li>Med <b>Språk</b> velger du språket i vinduene og denne hjelpen. Du kan bruke systemspråket eller et annet språk fra listen. Inbox Classic prøver språkene systemet foretrekker, med tilgjengelige språkvarianter, før det faller tilbake til engelsk.</li>
@@ -118,11 +118,11 @@
     <li>Med <b>Oppsett</b> velger du klassisk oppsett, kolonneoppsett eller automatisk tilpasning til vinduets bredde. Se <a href="layouts.html">Oppsett</a>.</li>
     <li><b>Grupper meldinger etter samtale</b> samler meldingene i samme samtale på én rad. Denne innstillingen er på som standard.</li>
     <li><b>Vis bilder av avsendere i meldingslisten</b> viser merkelogoer, bilder fra Adressebok eller initialer i kolonneoppsettet. Denne innstillingen er på som standard.</li>
-    <li><b>Vis meldinger på mørk bakgrunn når systemet bruker mørk modus</b> viser meldingene du leser og skriver, på mørk bakgrunn når systemet bruker mørk modus. Denne innstillingen er på som standard.</li>
+    <li><b>Vis meldinger på mørk bakgrunn når Inbox Classic bruker mørk modus</b> viser meldingene du leser og skriver, på mørk bakgrunn når Inbox Classic bruker mørk modus. Denne innstillingen er på som standard.</li>
     <li><b>Vis vedlegg i meldinger</b> viser bilder og de første sidene av PDF-filer etter teksten i en melding. Dette er slått på som standard. Slår du av <b>Vis PDF-filer i meldinger</b>, utelates PDF-filer mens bilder fortsatt kan forhåndsvises. Se <a href="attachments.html">Vedlegg</a>.</li>
     <li><b>Last ned bilder i alle meldinger</b> laster automatisk ned eksterne bilder i meldinger, unntatt i søppelpostmappen. I krypterte meldingsdeler må du likevel tillate innlasting av eksterne bilder hver gang du åpner meldingen. Denne innstillingen er av som standard, fordi avsendere kan se når du leser meldingene deres. Se <a href="pictures-tracking.html">Bilder og sporing</a>.</li>
     <li>Knappen <b>Klarerte avsendere</b> åpner listen over avsendere du tillater bilder fra. Bildene lastes ned automatisk når avsenderdomenet er bekreftet. Du kan fjerne avsendere fra listen. I søppelpostmappen og krypterte meldingsdeler kreves fortsatt særskilt tillatelse.</li>
-    <li>Innstillingen <b>Søk i krypterte meldinger</b> er slått på som standard. Når de nødvendige private nøklene er tilgjengelige, kan Inbox Classic dekryptere nedlastede meldinger i bakgrunnen. Da kan du søke i teksten, og listen viser et tekstutdrag og eventuelt emnet fra den krypterte delen. Det dekrypterte innholdet lagres ukryptert i den lokale søkeindeksen. Slår du av innstillingen, fjernes det dekrypterte innholdet fra indeksen, og listen bruker de ytre emnene igjen. KI-agenter kan ikke søke i det dekrypterte innholdet.</li>
+    <li>Innstillingen <b>Søk i krypterte meldinger</b> er slått på som standard. Når de nødvendige private nøklene er tilgjengelige, kan Inbox Classic dekryptere nedlastede meldinger i bakgrunnen. Da kan du søke i teksten, og listen viser et tekstutdrag og eventuelt emnet fra den krypterte delen. Den dekrypterte teksten og de beskyttede emnene lagres ukryptert i den lokale søkeindeksen. Slår du av innstillingen, fjernes det dekrypterte innholdet fra indeksen, og listen bruker de ytre emnene igjen. KI-agenter kan ikke søke i det dekrypterte innholdet.</li>
     <li>Innstillingen <b>Søk etter nøkler på keys.openpgp.org</b> er slått på som standard. Når du søker etter en nøkkel med en e-postadresse, søkes det først på domenet til adressen og deretter, om nødvendig, på keys.openpgp.org. Adressen det søkes etter, sendes til nøkkelserveren. Søker du med et fingeravtrykk eller en nøkkel-ID, sendes denne identifikatoren i stedet for adressen.</li>
 </ul>
 <h2><b>Nedlasting</b></h2>
@@ -130,6 +130,8 @@
     <li>Med <b>Last ned meldinger på forhånd</b> velger du hvilke meldinger som lastes ned før du åpner dem. Som standard lastes meldinger fra de siste 30 dagene ned, med en størrelse på opptil 1 MB hver. Se <a href="download-ahead.html">Last ned meldinger på forhånd</a>.</li>
     <li><b>Lagringsgrense per konto</b> begrenser hurtigbufferen for meldingsinnhold per konto, ikke hele databasen. Utkast og meldinger åpnet siden appen ble startet er unntatt fra oppryddingen. Standardgrensen er 1 GB per konto.</li>
 </ul>
+<h2><b>Synkronisering</b></h2>
+<p>Velg hvilke typer oppsettsdata som skal synkroniseres mellom datamaskiner, for eksempel kontoer og innstillinger. Se <a href="sync.html">Synkroniser datamaskinene dine</a>.</p>
 
 <p>Du kan også velge språk bare for Inbox Classic i <i>Systeminnstillinger &gt; Generelt &gt; Språk og område &gt; Programmer</i>.</p>
 <nav class="related"><a href="new-mail.html">Hent ny e-post</a> <a href="conversations.html">Samtaler</a> <a href="sign-in-codes.html">Påloggingskoder</a></nav>

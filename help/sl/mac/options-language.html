@@ -79,7 +79,7 @@
 </ul>
 <h2>Odpravljanje težav</h2>
 <ul>
-<li><a href="password-not-accepted.html">Geslo ni sprejeto</a></li>
+<li><a href="password-not-accepted.html">Prijava in dostop do poštnega predala</a></li>
 <li><a href="certificate-errors.html">Napake potrdil</a></li>
 <li><a href="encryption-errors.html">Napake šifriranja</a></li>
 <li><a href="no-connection.html">Inbox Classic se ne more povezati</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Nastavitve</h1>
-<p class="summary">Izberite jezik programa Inbox Classic, način, kako prikazuje vašo pošto in vas o njej obvešča, ter kaj prenese vnaprej.</p>
-<p>Izberite Inbox Classic &gt; <b>Nastavitve</b>. Nastavitve so na treh straneh: <b>Splošno</b>, <b>Branje</b> in <b>Prenašanje</b>. Spremembe začnejo veljati takoj, razen jezika, ki se spremeni po ponovnem zagonu.</p>
+<p class="summary">Izberite jezik programa Inbox Classic, prikaz pošte, obvestila in prenose ter sinhronizirajte konfiguracijo med računalniki.</p>
+<p>Izberite Inbox Classic &gt; <b>Nastavitve</b>. Nastavitve so na štirih straneh: <b>Splošno</b>, <b>Branje</b>, <b>Prenašanje</b> in <b>Sinhronizacija</b>. Spremembe začnejo veljati takoj, razen jezika, ki se spremeni po ponovnem zagonu.</p>
 <h2><b>Splošno</b></h2>
 <ul>
     <li><b>Jezik</b> izbere jezik oken in te pomoči: jezik vašega sistema ali enega od jezikov na seznamu. Pri samodejni izbiri program preveri prednostne jezike sistema in podprte jezikovne različice. Če ne najde ustreznega jezika, uporabi angleščino.</li>
@@ -118,11 +118,11 @@
     <li><b>Postavitev</b> izbere postavitev: samodejno glede na širino okna, klasično ali s stolpci. Glejte <a href="layouts.html">Postavitve</a>.</li>
     <li><b>Združi sporočila po pogovorih</b> združi sporočila, ki odgovarjajo drugo na drugo, v eno vrstico. Privzeto je vklopljeno.</li>
     <li><b>Pokaži slike pošiljateljev na seznamu sporočil</b> v postavitvi s stolpci prikaže logotipe blagovnih znamk, slike stikov in začetnice. Privzeto je vklopljeno.</li>
-    <li><b>Pokaži sporočila na temnem ozadju, ko je sistem v temnem načinu</b> prikaže sporočila, ki jih berete in pišete, na temnem ozadju, ko je sistem v temnem načinu. Privzeto je vklopljeno.</li>
+    <li>Možnost »<b>Pokaži sporočila na temnem ozadju, ko Inbox Classic uporablja temni način</b>« prikaže sporočila, ki jih berete in pišete, na temnem ozadju, ko Inbox Classic uporablja temni način. Privzeto je vklopljena.</li>
     <li><b>Prikaži priponke v sporočilih</b> prikaže slike in prve strani datotek PDF za besedilom sporočila. Na začetku je vklopljeno. Če izklopite <b>Prikaži datoteke PDF v sporočilih</b>, se slike še prikazujejo, predogledi PDF pa ne. Glejte <a href="attachments.html">Priponke</a>.</li>
     <li><b>Prenašaj slike v vseh sporočilih</b> dovoli samodejni prenos zunanjih slik, razen v neželeni pošti in šifriranih delih. Privzeto je izklopljeno, ker lahko pošiljatelji tako ugotovijo, kdaj berete njihova sporočila. Glejte <a href="pictures-tracking.html">Slike in sledenje</a>.</li>
     <li>Gumb <b>Zaupanja vredni pošiljatelji</b> prikaže seznam pošiljateljev in domen, za katere je pod pogoji preverjanja izvora dovoljen samodejni prenos slik. Tu jih lahko odstranite. V neželeni pošti in šifriranih delih je še vedno potrebno ločeno dovoljenje.</li>
-    <li><b>Išči v šifriranih sporočilih</b> v tem računalniku dešifrira prenesena sporočila z dostopnimi zasebnimi ključi. Tako iskanje najde njihovo besedilo, seznam pa prikaže njihovo pravo zadevo. Privzeto je vklopljeno. Njihovo besedilo se hrani nešifrirano v iskalnem indeksu v tem računalniku; izklop ga odstrani. Agenti UI v njem nikoli ne iščejo.</li>
+    <li>Možnost »<b>Išči v šifriranih sporočilih</b>« indeksira prenesena šifrirana sporočila, če so na voljo uporabni ključi za dešifriranje. Tako lahko iščete po njihovem besedilu in zaščitenih zadevah. Privzeto je vklopljena. Besedilo in zaščitene zadeve se hranijo v nešifrirani obliki v lokalnem indeksu. Izklop odstrani dešifrirane podatke iz indeksa in znova prikaže zadeve iz zunanjih glav sporočil. Besedilna iskanja agentov UI teh dešifriranih podatkov ne vključujejo.</li>
     <li><b>Išči ključe na keys.openpgp.org</b> omogoči programu Inbox Classic, da za ključ naslova, za katerega šifrirate, po domeni naslova vpraša še keys.openpgp.org. Pri iskanju za prejemnika se pošlje njegov naslov. Pri iskanju ključa za preverjanje podpisa se lahko pošlje identifikator ključa. Vsebina sporočila se ne pošilja. Privzeto je vklopljeno.</li>
 </ul>
 <h2><b>Prenašanje</b></h2>
@@ -130,6 +130,8 @@
     <li><b>Vnaprej prenesi sporočila</b> izbere sporočila, ki se prenesejo, preden jih odprete: privzeto nedavna sporočila, vsako do 1 MB. Glejte <a href="download-ahead.html">Vnaprej prenesena sporočila</a>.</li>
     <li><b>Omejitev prostora na račun</b> določa okvirno mejo predpomnilnika vsebine na račun, privzeto 1 GB. Osnutki in sporočila, odprta od zadnjega zagona, so izvzeti iz čiščenja, zato se meja lahko preseže. Ne omejuje celotne zbirke podatkov.</li>
 </ul>
+<h2><b>Sinhronizacija</b></h2>
+<p>Izberite vrste konfiguracijskih podatkov za sinhronizacijo med računalniki, na primer račune in nastavitve. Glejte <a href="sync.html">Sinhronizacija računalnikov</a>.</p>
 
 <p>Jezik samo za Inbox Classic lahko izberete tudi v <i>Sistemske nastavitve &gt; Splošno &gt; Jezik in regija &gt; Aplikacije</i>.</p>
 <nav class="related"><a href="new-mail.html">Prejemanje nove pošte</a> <a href="conversations.html">Pogovori</a> <a href="sign-in-codes.html">Kode za prijavo</a></nav>

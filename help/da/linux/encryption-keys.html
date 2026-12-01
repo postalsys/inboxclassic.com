@@ -79,7 +79,7 @@
 </ul>
 <h2>Fejlfinding</h2>
 <ul>
-<li><a href="password-not-accepted.html">Adgangskoden godtages ikke</a></li>
+<li><a href="password-not-accepted.html">Login og adgang til postkassen</a></li>
 <li><a href="certificate-errors.html">Certifikatfejl</a></li>
 <li><a href="encryption-errors.html">Krypteringsfejl</a></li>
 <li><a href="no-connection.html">Inbox Classic kan ikke oprette forbindelse</a></li>
@@ -111,14 +111,14 @@
 </ol>
 <aside class="warning">Gem en sikkerhedskopi af din private nøgle. Hvis computeren bliver væk eller nulstilles, kan du ikke gendanne nøglen uden en sikkerhedskopi og kan måske ikke længere dekryptere ældre mail.</aside>
 <h2>Beskyttelse ved daglig brug</h2>
-<p>Dine private nøgler er beskyttet af en nøgle, der gemmes i systemets nøglering, så du ikke behøver indtaste en adgangsfrase ved daglig brug. Adgangsfrasen beskytter sikkerhedskopien. Hvis den private nøgle ikke kan bruges, skal du først kontrollere, at systemets lager er tilgængeligt og låst op. Hvis beskyttelsesnøglen er gået tabt, skal du klikke på <b>Importer</b>, og gendanne den private nøgle fra dens sikkerhedskopi. Fjerner du en nøgle, fjernes allerede dekrypteret indhold i søgeindekset ikke. Slå søgning i krypterede meddelelser fra for at fjerne dette indhold.</p>
+<p>Dine private nøgler er beskyttet af en nøgle, der gemmes i systemets nøglering, så du ikke behøver indtaste en adgangsfrase ved daglig brug. Adgangsfrasen beskytter sikkerhedskopien. Hvis den private nøgle ikke kan bruges, skal du først kontrollere, at systemets lager er tilgængeligt og låst op. Hvis beskyttelsesnøglen er gået tabt, skal du klikke på <b>Importer</b> og gendanne den private nøgle fra dens sikkerhedskopi. Fjerner du en nøgle, fjernes allerede dekrypteret indhold i søgeindekset ikke. Slå søgning i krypterede meddelelser fra for at fjerne dette indhold.</p>
 <h2>Tilføj nøgler</h2>
 <p>Klik på <b>Importer</b> for at tilføje en nøgle fra en fil, fx en, som en kontakt har sendt dig, eller en sikkerhedskopi af din egen. Når du importerer en privat nøgle beskyttet med en adgangsfrase, indtaster du frasen én gang. Programmet spørger derefter, om din importerede nøgle skal bruges til dine adresser.</p>
 <p>Klik på <b>Importer fra udklipsholder</b> for at tilføje en nøgle, du har kopieret som tekst. Hvis en offentlig nøgle er vedhæftet en meddelelse, kan du åbne den vedhæftede fils menu og vælge <b>Importer nøgle</b>. Kun offentlige nøgler kan importeres direkte fra mail. For at gendanne din egen private nøgle skal du gemme den vedhæftede fil og importere den her.</p>
 <p>En kontakts nøgle bruges derefter til kontaktens adresse. Hvis der senere dukker en anden nøgle op til samme adresse, bruges den nuværende fortsat, indtil du vælger den nye i kontaktens egenskaber.</p>
 <p>Hvis du vil dele din offentlige nøgle, skal du markere den og klikke på <b>Eksporter</b>. Du kan også vælge kontoens nøgle i dens egenskaber under fanen <b>Sikkerhed</b>.</p>
 <h2>Find nøgler</h2>
-<p>Når du slår kryptering til for en modtager uden nøgle, spørger Inbox Classic først domænet for modtagerens adresse og derefter keys.openpgp.org, hvis den søgning er slået til. Hvis du selv vil søge efter en manglende eller ubrugelig nøgle, skal du åbne kontakten i Adressekartoteket og klikke på <b>Find nøgle</b>. Adressekartoteket markerer kontakter med brugbare nøgler og viser en tydeligere markering for bekræftede nøgler.</p>
+<p>Når du slår kryptering til for en modtager uden nøgle, spørger Inbox Classic først domænet for modtagerens adresse. Hvis der ikke findes en nøgle dér, spørger programmet keys.openpgp.org, hvis den søgning er slået til. Hvis du selv vil søge efter en manglende eller ubrugelig nøgle, skal du åbne kontakten i Adressekartoteket og klikke på <b>Find nøgle</b> i adressens række. Hvis søgningen ikke finder en nøgle, fortæller Inbox Classic det. Hvis søgningen ikke kan gennemføres, skal du kontrollere internetforbindelsen og prøve igen senere. Adressekartoteket markerer kontakter med brugbare nøgler og viser en tydeligere markering for bekræftede nøgler.</p>
 <p>En meddelelse, der er signeret med en nøgle, du ikke har, viser, at nøglen er ukendt. Klik på <b>Find nøgle</b> ved siden af teksten for at søge efter nøglen på keys.openpgp.org. Søgningen sender signaturens nøglefingeraftryk eller nøgle-id, ikke en e-mailadresse. Hvis en nøgle bliver fundet, kontrollerer Inbox Classic signaturen igen og opdaterer teksten. At finde en nøgle bekræfter ikke, hvem den tilhører.</p>
 <p>Slå <b>Søg efter nøgler på keys.openpgp.org</b> fra under <b>Hovedmenu</b> &gt; <b>Indstillinger</b> &gt; <b>Læsning</b> for at deaktivere søgning efter nøgler på keys.openpgp.org. Du kan stadig søge efter nøgler via domænet.</p>
 <h2>Udgiv din nøgle</h2>

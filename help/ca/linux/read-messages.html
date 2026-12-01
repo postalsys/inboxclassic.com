@@ -79,7 +79,7 @@
 </ul>
 <h2>Resolució de problemes</h2>
 <ul>
-<li><a href="password-not-accepted.html">No s’accepta la contrasenya</a></li>
+<li><a href="password-not-accepted.html">Inici de sessió i accés a la bústia</a></li>
 <li><a href="certificate-errors.html">Errors de certificat</a></li>
 <li><a href="encryption-errors.html">Errors de xifratge</a></li>
 <li><a href="no-connection.html">Inbox Classic no es pot connectar</a></li>
@@ -103,11 +103,16 @@
 <h1>Llegir missatges</h1>
 <p class="summary">Llegiu un missatge a la subfinestra de lectura o en una finestra pròpia, i moveu-vos pel correu amb el teclat.</p>
 <p>Seleccioneu un missatge a la llista per veure’l a la subfinestra de lectura, sota el remitent, la data, els destinataris i l’assumpte. Un missatge es marca com a llegit després de mostrar-se durant un segon. La llista mostra la data de cada missatge, limitada a la data de recepció. Així, els missatges amb una data futura no queden al capdamunt de la llista.</p>
-<p>Quan torneu a una carpeta, Inbox Classic selecciona l’últim missatge que hi teníeu obert o la conversa a la qual pertany, si encara és a la llista. Si no, selecciona el missatge més recent o la conversa a la qual pertany. Per defecte, una conversa plegada mostra tota la conversa, a partir del missatge no llegit més antic, o del més recent si tots són llegits. Inbox Classic recorda la carpeta i l’últim missatge que hi teníeu obert entre reinicis.</p>
+<p>Quan torneu a una carpeta, Inbox Classic selecciona l’últim missatge que hi teníeu obert o la conversa a la qual pertany, si encara és a la llista. Si no, selecciona el missatge més recent o la conversa a la qual pertany. La fila d’una conversa n’obre els missatges junts, a partir del missatge no llegit més antic, o del més recent si tots són llegits. Inbox Classic recorda la carpeta i l’últim missatge que hi teníeu obert entre reinicis.</p>
 <ul>
     <li>Per canviar aquesta marca manualment, trieu <b>Edita</b> &gt; <b>Marca com a llegit</b> (<kbd>Ctrl</kbd>+<kbd>Q</kbd>) o <b>Marca com a no llegit</b>.</li>
     <li>Per marcar com a llegits tots els missatges d’una carpeta, trieu <b>Edita</b> &gt; <b>Marca-ho tot com a llegit</b> (<kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>A</kbd>), o feu clic amb el botó dret a la carpeta.</li>
 </ul>
+
+<h2>Els detalls d’un missatge</h2>
+<p>Feu clic a la línia dels destinataris i la data, sota el nom del remitent, per obrir els detalls del missatge. Hi veureu el remitent, els destinataris indicats, l’adreça de resposta si és diferent i la data del missatge, sense escurçar. Feu clic a <b>Amaga els detalls</b> per tornar a amagar els detalls.</p>
+<p><b>Lliurament</b> indica si la connexió de recepció registrada pel vostre proveïdor de correu era xifrada. No descriu totes les connexions per les quals ha passat el missatge. <b>Signat per</b> enumera els dominis de signatura relacionats amb l’adreça del remitent les signatures dels quals ha acceptat el vostre proveïdor. Això no verifica la identitat del remitent. Aquestes línies només apareixen quan Inbox Classic pot identificar els registres corresponents del vostre proveïdor.</p>
+
 <h2>Només els missatges no llegits</h2>
 <p>Per mostrar només els missatges que no heu llegit, trieu <b>Visualitza</b> &gt; <b>Amaga els missatges llegits</b>, o feu clic al botó de filtre de la barra de capçalera. Funciona a totes les carpetes i continua actiu fins que el desactiveu. Un missatge marcat com a llegit després d’entrar a la llista actual continua visible fins que canvieu de llista.</p>
 <h2>Un missatge en una finestra pròpia</h2>
@@ -115,15 +120,16 @@
 <h2>Llegir amb el teclat</h2>
 <ul>
     <li><b>Visualitza</b> &gt; <b>Missatge següent</b> (<kbd>Ctrl</kbd>+<kbd>.</kbd>) i <b>Missatge anterior</b> (<kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>,</kbd>) seleccionen el missatge següent o anterior de la llista.</li>
-    <li><b>Visualitza</b> &gt; <b>Missatge següent no llegit</b>, o <kbd>N</kbd> a la llista de missatges, troba el missatge no llegit següent. Si no queden missatges no llegits a la carpeta actual, us proposa anar a la següent carpeta que en tingui.</li>
+    <li><b>Visualitza</b> &gt; <b>Missatge següent no llegit</b>, o <kbd>N</kbd> a la llista de missatges, troba el missatge no llegit següent. Si no queden missatges no llegits a la carpeta actual, us pot proposar anar a una altra carpeta que en tingui.</li>
     <li><b>Visualitza</b> &gt; <b>Vés a la carpeta</b> (<kbd>Ctrl</kbd>+<kbd>Y</kbd>) obre qualsevol carpeta de qualsevol compte. Escriviu part del nom per trobar-la.</li>
     <li><b>Edita</b> &gt; <b>Cerca en aquest missatge</b> (<kbd>F3</kbd>) cerca paraules al missatge que es mostra.</li>
 </ul>
 <h2>Missatges anteriors en una resposta</h2>
 <p>Les respostes sovint inclouen el text de missatges anteriors. Inbox Classic el manté plegat sota un botó •••, després de la resposta del remitent. Feu clic al botó per desplegar-lo.</p>
 <p>Just després d’afegir un compte, la subfinestra pot indicar que un missatge encara s’està baixant. Vegeu <a href="message-not-shown.html">No es mostra un missatge</a>.</p>
+<h2>Mode fosc</h2>
 
-<h2>Mode fosc</h2><p>Quan l’escriptori és en mode fosc, els missatges que llegiu i escriviu també fan servir un fons fosc. Els missatges amb colors de fons propis, com ara butlletins i rebuts, conserven l’aspecte original tret que incloguin una versió fosca. La impressió sempre fa servir el mode clar. Per mantenir els missatges en mode clar, desactiveu <b>Mostra els missatges amb fons fosc quan el sistema és en mode fosc</b> a <b>Menú principal</b> &gt; <b>Preferències</b> &gt; <b>Lectura</b>.</p>
+<p>Quan Inbox Classic és en mode fosc, els missatges que llegiu i escriviu també fan servir un fons fosc per defecte. Els missatges amb colors de fons propis, com ara butlletins i rebuts, conserven aquests colors tret que incloguin una versió fosca. La impressió sempre fa servir el mode clar. Per mantenir els missatges en mode clar, desactiveu <b>Mostra els missatges amb fons fosc quan Inbox Classic és en mode fosc</b> a <b>Menú principal</b> &gt; <b>Preferències</b> &gt; <b>Lectura</b>.</p>
 <h2>Mida del text</h2>
 <p>Per augmentar o reduir la mida del text dels missatges, trieu <b>Visualitza</b> &gt; <b>Mida del text</b> i seleccioneu una mida. També canvia la mida de visualització mentre escriviu un missatge, sense canviar el format que veuen els destinataris. Trieu <b>Mitjana</b> per tornar a la mida de visualització predeterminada.</p>
 <nav class="related"><a href="conversations.html">Converses</a> <a href="organize-mail.html">Marcar amb bandera, arxivar i moure missatges</a> <a href="message-not-shown.html">No es mostra un missatge</a></nav>

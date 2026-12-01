@@ -79,7 +79,7 @@
 </ul>
 <h2>疑难解答</h2>
 <ul>
-<li><a href="password-not-accepted.html">密码未被接受</a></li>
+<li><a href="password-not-accepted.html">登录和邮箱访问</a></li>
 <li><a href="certificate-errors.html">证书错误</a></li>
 <li><a href="encryption-errors.html">加密错误</a></li>
 <li><a href="no-connection.html">Inbox Classic 无法连接</a></li>
@@ -118,7 +118,7 @@
 <p>此后，联系人的密钥将用于其地址。如果以后出现了同一地址的另一个密钥，在您于联系人属性中选择新密钥之前，仍会继续使用当前密钥。</p>
 <p>要分享您的公钥，请选择它并单击<b>导出</b>。您也可以在帐户属性的<b>安全</b>选项卡中选择帐户的密钥。</p>
 <h2>查找密钥</h2>
-<p>为没有密钥的收件人启用加密时，Inbox Classic 会先查询该地址所属的域；如果启用了相应查询，再查询 keys.openpgp.org。要自行查找联系人缺失或不可用的密钥，请在通讯簿中打开该联系人，然后单击<b>查找密钥</b>。通讯簿会标记有可用密钥的联系人，并用更醒目的标记表示密钥所有者已验证。</p>
+<p>为没有密钥的收件人启用加密时，Inbox Classic 会先查询该地址所属的域。如果未在该域找到密钥，且已启用 keys.openpgp.org 查询，才会查询该服务。要自行查找联系人缺失或不可用的密钥，请在通讯簿中打开该联系人，然后单击该地址所在行上的<b>查找密钥</b>。如果查找不到密钥，Inbox Classic 会给出提示。如果无法查询，请检查网络连接，稍后再试。通讯簿会标记有可用密钥的联系人，并用更醒目的标记表示密钥所有者已验证。</p>
 <p>如果邮件使用您尚未拥有的密钥签名，会显示密钥未知。单击该标签旁的<b>查找密钥</b>，即可在 keys.openpgp.org 上查找。这会发送签名中的密钥指纹或密钥 ID，而非电子邮件地址。找到密钥后，Inbox Classic 会重新检查签名并更新标签。找到密钥并不代表已验证其所有者。</p>
 <p>要停止在 keys.openpgp.org 查找密钥，请在Inbox Classic &gt; <b>设置</b> &gt; <b>阅读</b>下关闭<b>在 keys.openpgp.org 上查找密钥</b>。</p>
 <h2>发布您的密钥</h2>

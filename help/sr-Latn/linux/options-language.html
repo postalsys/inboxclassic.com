@@ -79,7 +79,7 @@
 </ul>
 <h2>Rešavanje problema</h2>
 <ul>
-<li><a href="password-not-accepted.html">Lozinka nije prihvaćena</a></li>
+<li><a href="password-not-accepted.html">Prijava i pristup poštanskom sandučetu</a></li>
 <li><a href="certificate-errors.html">Greške sertifikata</a></li>
 <li><a href="encryption-errors.html">Greške šifrovanja</a></li>
 <li><a href="no-connection.html">Inbox Classic ne može da se poveže</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Podešavanja</h1>
-<p class="summary">Izaberite jezik programa Inbox Classic i podesite prikaz poruka, obaveštenja i preuzimanje pošte unapred.</p>
-<p>Otvorite <b>Glavni meni</b> &gt; <b>Podešavanja</b>. Podešavanja su podeljena na tri stranice: <b>Opšte</b>, <b>Čitanje</b> i <b>Preuzimanje</b>. Promene se odmah čuvaju i većinom odmah primenjuju. Za promenu jezika potrebno je ponovno pokretanje.</p>
+<p class="summary">Izaberite jezik programa Inbox Classic, podesite prikaz pošte, obaveštenja i preuzimanje i sinhronizujte konfiguraciju između računara.</p>
+<p>Otvorite <b>Glavni meni</b> &gt; <b>Podešavanja</b>. Podešavanja su podeljena na četiri stranice: <b>Opšte</b>, <b>Čitanje</b>, <b>Preuzimanje</b> i <b>Sinhronizacija</b>. Promene se odmah čuvaju i većinom odmah primenjuju. Za promenu jezika potrebno je ponovno pokretanje.</p>
 <h2><b>Opšte</b></h2>
 <ul>
     <li>Pomoću opcije <b>Jezik</b> birate jezik prozora i ove pomoći. Možete da koristite jezik sistema ili neki drugi jezik sa liste. Pri automatskom izboru koristi se prvi podržani jezik sa liste željenih jezika sistema, a ako takvog nema, engleski.</li>
@@ -118,11 +118,11 @@
     <li>Pomoću opcije <b>Raspored</b> birate klasični raspored, raspored sa kolonama ili automatsko prilagođavanje širini prozora. Pogledajte <a href="layouts.html">Rasporedi</a>.</li>
     <li><b>Grupiši poruke po razgovoru</b> grupiše poruke istog razgovora u jedan red. Ova opcija je podrazumevano uključena.</li>
     <li><b>Prikazuj slike pošiljalaca na listi poruka</b> prikazuje logotipe brendova, slike iz Adresara ili inicijale u rasporedu sa kolonama. Ova opcija je podrazumevano uključena.</li>
-    <li><b>Prikazuj poruke na tamnoj pozadini kada je sistem u tamnom režimu</b> prikazuje poruke koje čitate i pišete na tamnoj pozadini kada je sistem u tamnom režimu. Ova opcija je podrazumevano uključena.</li>
+    <li>Opcija „<b>Prikazuj poruke na tamnoj pozadini kada Inbox Classic koristi tamni režim</b>“ prikazuje poruke koje čitate i pišete na tamnoj pozadini kada Inbox Classic koristi tamni režim. Ova opcija je podrazumevano uključena.</li>
     <li><b>Prikaži priloge u porukama</b> prikazuje slike i prve stranice PDF datoteka posle teksta poruke. Na početku je uključeno. Isključivanjem opcije <b>Prikaži PDF datoteke u porukama</b> izostavljate samo PDF datoteke. Pogledajte <a href="attachments.html">Prilozi</a>.</li>
     <li><b>Preuzimaj slike u svim porukama</b> automatski preuzima spoljne slike u porukama, osim u fascikli za neželjenu poštu. Za spoljne slike u šifrovanim delovima potrebna je posebna dozvola pri svakom otvaranju poruke. Ova opcija je podrazumevano isključena jer pošiljaoci mogu da saznaju kada čitate njihove poruke. Pogledajte <a href="pictures-tracking.html">Slike i praćenje</a>.</li>
     <li>Dugme <b>Pouzdani pošiljaoci</b> otvara listu pošiljalaca čije se slike automatski preuzimaju kada je njihov domen potvrđen. Pošiljaoce možete da uklonite sa te liste. U fascikli za neželjenu poštu i u šifrovanim delovima i dalje je potrebna posebna dozvola.</li>
-    <li>Opcija <b>Pretraži šifrovane poruke</b> podrazumevano je uključena. Ako su odgovarajući privatni ključevi dostupni, Inbox Classic može da dešifruje preuzete poruke u pozadini. Posle uspešnog indeksiranja možete da pretražujete tekst, a lista prikazuje njegov početak i temu iz šifrovanog dela, ako je tamo navedena. Dešifrovani sadržaj se čuva bez šifrovanja u lokalnom indeksu pretrage. Ako isključite ovu opciju, taj sadržaj se uklanja iz indeksa i ponovo se prikazuje tema iz spoljnog zaglavlja. AI agenti ne mogu da pretražuju dešifrovani sadržaj.</li>
+    <li>Opcija <b>Pretraži šifrovane poruke</b> podrazumevano je uključena. Ako su odgovarajući privatni ključevi dostupni, Inbox Classic može da dešifruje preuzete poruke u pozadini. Posle uspešnog indeksiranja možete da pretražujete tekst i zaštićene teme, a lista prikazuje početak teksta i temu iz šifrovanog dela, ako je tamo navedena. Dešifrovani tekst i zaštićene teme čuvaju se bez šifrovanja u lokalnom indeksu pretrage. Ako isključite ovu opciju, taj sadržaj se uklanja iz indeksa i ponovo se prikazuje tema iz spoljnog zaglavlja. AI agenti ne mogu da pretražuju dešifrovani sadržaj.</li>
     <li>Opcija <b>Traži ključeve na keys.openpgp.org</b> podrazumevano je uključena. Kada tražite ključ po adresi e-pošte, ključ se prvo traži na domenu te adrese, a zatim, ako je potrebno, na serveru keys.openpgp.org. Serveru ključeva šalje se tražena adresa. Ako tražite ključ po njegovom otisku ili ID-u, šalje se taj identifikator umesto adrese.</li>
 </ul>
 <h2><b>Preuzimanje</b></h2>
@@ -130,6 +130,8 @@
     <li>Pomoću opcije <b>Unapred preuzimaj poruke</b> birate koje se poruke preuzimaju pre nego što ih otvorite. Podrazumevano se preuzimaju poruke iz poslednjih 30 dana, veličine do 1 MB po poruci. Pogledajte <a href="download-ahead.html">Preuzimanje poruka unapred</a>.</li>
     <li><b>Ograničenje prostora po nalogu</b> ograničava keš preuzetog sadržaja poruka po nalogu, a ne celu lokalnu bazu. Radne verzije i sadržaj poruka otvorenih tokom tekućeg pokretanja programa izuzeti su iz čišćenja. Podrazumevano ograničenje je 1 GB po nalogu.</li>
 </ul>
+<h2><b>Sinhronizacija</b></h2>
+<p>Izaberite vrste konfiguracionih podataka za sinhronizaciju između računara, kao što su nalozi i podešavanja. Pogledajte <a href="sync.html">Sinhronizacija računara</a>.</p>
 
 
 <nav class="related"><a href="new-mail.html">Primanje nove pošte</a> <a href="conversations.html">Razgovori</a> <a href="sign-in-codes.html">Kodovi za prijavu</a></nav>

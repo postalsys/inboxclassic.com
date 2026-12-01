@@ -79,7 +79,7 @@
 </ul>
 <h2>Hibaelhárítás</h2>
 <ul>
-<li><a href="password-not-accepted.html">A kiszolgáló nem fogadja el a jelszót</a></li>
+<li><a href="password-not-accepted.html">Bejelentkezés és a postafiók elérése</a></li>
 <li><a href="certificate-errors.html">Tanúsítványhibák</a></li>
 <li><a href="encryption-errors.html">Titkosítási hibák</a></li>
 <li><a href="no-connection.html">Az Inbox Classic nem tud kapcsolódni</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Beállítások</h1>
-<p class="summary">Állítsa be az alkalmazás nyelvét, a levelek megjelenítését, az értesítéseket és az előzetes letöltést.</p>
-<p>Nyissa meg a beállításokat: Inbox Classic &gt; <b>Beállítások</b>. Három oldal közül választhat: <b>Általános</b>, <b>Olvasás</b> és <b>Letöltés</b>. A módosítások azonnal érvénybe lépnek, a nyelvváltáshoz azonban újra kell indítani az alkalmazást.</p>
+<p class="summary">Állítsa be az alkalmazás nyelvét, a levelek megjelenítését, az értesítéseket, a letöltést és a beállítások számítógépek közötti szinkronizálását.</p>
+<p>Nyissa meg a beállításokat: Inbox Classic &gt; <b>Beállítások</b>. Négy oldal közül választhat: <b>Általános</b>, <b>Olvasás</b>, <b>Letöltés</b> és <b>Szinkronizálás</b>. A módosítások azonnal érvénybe lépnek, a nyelvváltáshoz azonban újra kell indítani az alkalmazást.</p>
 <h2><b>Általános</b></h2>
 <ul>
     <li><b>Nyelv</b>: az ablakok és a súgó nyelve. Választhatja a rendszer nyelvi beállítását vagy a listán szereplő nyelvek egyikét. Ha egyik előnyben részesített nyelv sem érhető el, az alkalmazás angolul jelenik meg.</li>
@@ -116,13 +116,13 @@
 <h2><b>Olvasás</b></h2>
 <ul>
     <li><b>Elrendezés</b>: klasszikus, oszlopos vagy az ablak szélességéhez automatikusan igazodó elrendezés. Részletek: <a href="layouts.html">Elrendezések</a>.</li>
-    <li><b>Üzenetek csoportosítása beszélgetés szerint</b>: az összetartozó üzeneteket kibontható beszélgetésekbe csoportosítja. Alapértelmezés szerint be van kapcsolva.</li>
+    <li><b>Üzenetek csoportosítása beszélgetés szerint</b>: az összetartozó üzeneteket beszélgetésenként egy sorba csoportosítja. Alapértelmezés szerint be van kapcsolva.</li>
     <li><b>A feladók képének megjelenítése az üzenetlistában</b>: oszlopos elrendezésben márkalogókat, a névjegyek képeit és monogramokat jelenít meg. Alapértelmezés szerint be van kapcsolva.</li>
-    <li><b>Üzenetek sötét háttéren, ha a rendszer sötét módban van</b>: sötét háttérrel jeleníti meg az olvasott és szerkesztett üzeneteket, ha a rendszer sötét módot használ. Alapértelmezés szerint be van kapcsolva.</li>
+    <li><b>Üzenetek sötét háttéren, ha az Inbox Classic sötét módot használ</b>: sötét háttérrel jeleníti meg az olvasott és szerkesztett üzeneteket, ha az Inbox Classic sötét módot használ. Alapértelmezés szerint be van kapcsolva.</li>
     <li>A <b>Mellékletek megjelenítése az üzenetekben</b> beállítás az üzenetszöveg után megjeleníti a képeket és a PDF-fájlok első oldalait. Alapértelmezés szerint be van kapcsolva. A <b>PDF-fájlok megjelenítése az üzenetekben</b> kikapcsolásával a képek előnézete megmarad, a PDF-fájloké eltűnik. Részletek: <a href="attachments.html">Mellékletek</a>.</li>
     <li><b>Képek letöltése minden üzenetben</b>: automatikusan letölti az internetes képeket, a Levélszemét mappában lévő üzenetek kivételével. Alapértelmezés szerint ki van kapcsolva, mert a letöltésből a feladó következtethet az üzenet megtekintésére. Titkosított üzenetrészekben továbbra is külön kattintás szükséges. Részletek: <a href="pictures-tracking.html">Képek és követés</a>.</li>
     <li><b>Megbízható feladók</b>: azoknak a feladóknak a listája, akiknél engedélyezte a képek automatikus letöltését. Itt visszavonhatja az engedélyt. A letöltéshez a feladó tartományának ellenőrzése is szükséges. Titkosított üzenetrészekben és a Levélszemét mappában továbbra is külön engedély kell a képekhez.</li>
-    <li><b>Keresés a titkosított üzenetekben</b>: a hozzáférhető kulcsokkal megpróbálja visszafejteni a letöltött üzeneteket. Siker esetén a szövegük kereshető, és a listában megjelenhet a védett tárgyuk. Alapértelmezés szerint be van kapcsolva. A visszafejtett szöveg és védett tárgy titkosítatlanul kerül a helyi keresési indexbe. Kikapcsoláskor ezek törlődnek az indexből, és a listában ismét a külső tárgy jelenik meg. Az MI-ügynökök keresése nem használja ezt a tartalmat.</li>
+    <li>A <b>Keresés a titkosított üzenetekben</b> beállítás indexeli a letöltött titkosított üzeneteket, ha rendelkezésre állnak használható visszafejtési kulcsok. Így a szövegükben és védett tárgyukban is kereshet. Alapértelmezés szerint be van kapcsolva. A szöveg és a védett tárgy titkosítatlanul kerül a helyi indexbe. Kikapcsoláskor a visszafejtett adatok törlődnek az indexből, és a listában ismét a külső tárgy jelenik meg. Az MI-ügynökök szöveges keresése nem használja ezeket a visszafejtett adatokat.</li>
     <li><b>Kulcsok keresése a keys.openpgp.org oldalon</b>: engedélyezi a kulcskeresést a keys.openpgp.org kiszolgálón. Cím szerinti kereséskor előbb a cím tartományát kérdezi az alkalmazás; ismeretlen aláíró kulcsa ujjlenyomat vagy kulcsazonosító alapján is kereshető. A kereséshez az adott címet vagy kulcsazonosítót küldi el. Alapértelmezés szerint be van kapcsolva.</li>
 </ul>
 <h2><b>Letöltés</b></h2>
@@ -130,6 +130,8 @@
     <li><b>Üzenetek letöltése előre</b>: megadja, mely üzenetek töltődjenek le még a megnyitásuk előtt. Alapértelmezés szerint az utóbbi 30 nap legfeljebb 1 MB-os üzenetei töltődnek le. Részletek: <a href="download-ahead.html">Üzenetek előzetes letöltése</a>.</li>
     <li><b>Tárhelykorlát fiókonként</b>: a helyben megőrzött üzenettartalom méretkorlátja fiókonként, alapértelmezés szerint 1 GB. Nem a teljes levéladatbázist korlátozza. A piszkozatok és az adott futás során megnyitott üzenetek megmaradnak, ezért a tényleges méret nagyobb is lehet.</li>
 </ul>
+<h2><b>Szinkronizálás</b></h2>
+<p>Válassza ki, milyen típusú konfigurációs adatokat szeretne szinkronizálni a számítógépek között, például fiókokat és beállításokat. Részletek: <a href="sync.html">Számítógépek szinkronizálása</a>.</p>
 
 <p>A macOS beállításaiban is választhat külön nyelvet az Inbox Classichoz, az alkalmazások nyelvi beállításainál: <i>Rendszerbeállítások &gt; Általános &gt; Nyelv és régió</i>.</p>
 <nav class="related"><a href="new-mail.html">Új levelek fogadása</a> <a href="conversations.html">Beszélgetések</a> <a href="sign-in-codes.html">Bejelentkezési kódok</a></nav>

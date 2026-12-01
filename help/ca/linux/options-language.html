@@ -79,7 +79,7 @@
 </ul>
 <h2>Resolució de problemes</h2>
 <ul>
-<li><a href="password-not-accepted.html">No s’accepta la contrasenya</a></li>
+<li><a href="password-not-accepted.html">Inici de sessió i accés a la bústia</a></li>
 <li><a href="certificate-errors.html">Errors de certificat</a></li>
 <li><a href="encryption-errors.html">Errors de xifratge</a></li>
 <li><a href="no-connection.html">Inbox Classic no es pot connectar</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Configuració</h1>
-<p class="summary">Trieu la llengua d’Inbox Classic i configureu la visualització dels missatges, les notificacions i la baixada anticipada del correu.</p>
-<p>Obriu <b>Menú principal</b> &gt; <b>Preferències</b>. La configuració es divideix en tres pàgines: <b>General</b>, <b>Lectura</b> i <b>Baixada</b>. Els canvis s’apliquen immediatament, tret de la llengua, que requereix reiniciar l’aplicació.</p>
+<p class="summary">Trieu la llengua d’Inbox Classic, configureu la visualització del correu, les notificacions i les baixades, i sincronitzeu la configuració entre ordinadors.</p>
+<p>Obriu <b>Menú principal</b> &gt; <b>Preferències</b>. La configuració es divideix en quatre pàgines: <b>General</b>, <b>Lectura</b>, <b>Baixada</b> i <b>Sincronització</b>. Els canvis s’apliquen immediatament, tret de la llengua, que requereix reiniciar l’aplicació.</p>
 <h2><b>General</b></h2>
 <ul>
     <li>A <b>Llengua</b>, trieu la llengua de les finestres i d’aquesta ajuda. Podeu fer servir la llengua del sistema o una altra llengua de la llista. Inbox Classic cerca una llengua compatible entre les preferides del sistema. Si no en troba cap, fa servir l’anglès.</li>
@@ -118,11 +118,11 @@
     <li>A <b>Disposició</b>, trieu la disposició clàssica, la disposició en columnes o l’adaptació automàtica a l’amplada de la finestra. Vegeu <a href="layouts.html">Disposicions</a>.</li>
     <li>L’opció <b>Agrupa els missatges per conversa</b> agrupa els missatges de la mateixa conversa en una sola fila. Aquesta opció està activada per defecte.</li>
     <li>L’opció <b>Mostra les imatges dels remitents a la llista de missatges</b> mostra logotips o imatges de la Llibreta d’adreces a la disposició en columnes quan es confirma el domini del remitent, o inicials si no hi ha cap imatge. Aquesta opció està activada per defecte.</li>
-    <li>L’opció <b>Mostra els missatges amb fons fosc quan el sistema és en mode fosc</b> mostra amb fons fosc els missatges que llegiu i escriviu quan el sistema és en mode fosc. Aquesta opció està activada per defecte.</li>
+    <li>L’opció <b>Mostra els missatges amb fons fosc quan Inbox Classic és en mode fosc</b> mostra amb fons fosc els missatges que llegiu i escriviu quan Inbox Classic és en mode fosc. Aquesta opció està activada per defecte.</li>
     <li>L’opció <b>Mostra els fitxers adjunts als missatges</b> mostra les imatges i les primeres pàgines dels fitxers PDF després del text d’un missatge. Està activada per defecte. Desactiveu <b>Mostra els fitxers PDF als missatges</b> per mantenir les imatges sense mostrar els PDF. Vegeu <a href="attachments.html">Fitxers adjunts</a>.</li>
     <li>L’opció <b>Baixa les imatges de tots els missatges</b> baixa automàticament les imatges externes dels missatges, excepte a la carpeta de correu brossa. A les parts xifrades, cal autoritzar la càrrega d’imatges externes cada vegada que obriu el missatge. Aquesta opció està desactivada per defecte, perquè els remitents poden saber quan llegiu els seus missatges. Vegeu <a href="pictures-tracking.html">Imatges i rastreig</a>.</li>
     <li>El botó <b>Remitents de confiança</b> obre la llista de remitents dels quals es baixen les imatges automàticament quan se’n confirma el domini. Podeu treure remitents d’aquesta llista. El correu brossa i les parts xifrades continuen requerint una autorització separada.</li>
-    <li>L’opció <b>Cerca als missatges xifrats</b> està activada per defecte. Si les claus privades necessàries estan disponibles, Inbox Classic pot desxifrar en segon pla els missatges baixats. Així podeu cercar en el text i veure’n una vista prèvia a la llista, amb l’assumpte protegit si n’hi ha. El contingut desxifrat es desa sense xifrar a l’índex de cerca local. Si desactiveu l’opció, aquest contingut s’elimina de l’índex. Els agents d’IA no poden cercar en el contingut desxifrat.</li>
+    <li>L’opció <b>Cerca als missatges xifrats</b> està activada per defecte. Si les claus privades necessàries estan disponibles, Inbox Classic pot desxifrar en segon pla els missatges baixats. Així podeu cercar en el text i veure’n una vista prèvia a la llista, amb l’assumpte protegit si n’hi ha. El text desxifrat i els assumptes protegits es desen sense xifrar a l’índex de cerca local. Si desactiveu l’opció, aquestes dades s’eliminen de l’índex i es tornen a mostrar els assumptes externs. Els agents d’IA no poden cercar en el contingut desxifrat.</li>
     <li>L’opció <b>Cerca claus a keys.openpgp.org</b> està activada per defecte. Quan cerqueu una clau per adreça de correu, primer es consulta el domini de l’adreça i després, si cal, keys.openpgp.org. S’envia al servidor de claus l’adreça cercada. Si cerqueu per empremta digital o identificador de clau, s’envia aquest identificador en lloc de l’adreça.</li>
 </ul>
 <h2><b>Baixada</b></h2>
@@ -130,6 +130,8 @@
     <li>A <b>Baixa els missatges per avançat</b>, trieu quins missatges voleu baixar abans d’obrir-los. Per defecte, es baixen els missatges dels últims 30 dies de fins a 1 MB cadascun. Vegeu <a href="download-ahead.html">Missatges baixats per endavant</a>.</li>
     <li>L’opció <b>Límit d’emmagatzematge per compte</b> limita les còpies locals del contingut, no tota la base de dades. El valor predeterminat és d’1 GB per compte. Els esborranys i els missatges oberts des de l’inici de l’aplicació es conserven encara que se superi el límit.</li>
 </ul>
+<h2><b>Sincronització</b></h2>
+<p>Trieu els tipus de dades de configuració que voleu sincronitzar entre ordinadors, com ara els comptes i els paràmetres. Vegeu <a href="sync.html">Sincronitzar els ordinadors</a>.</p>
 
 
 <nav class="related"><a href="new-mail.html">Rebre correu nou</a> <a href="conversations.html">Converses</a> <a href="sign-in-codes.html">Codis d’inici de sessió</a></nav>

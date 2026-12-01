@@ -79,7 +79,7 @@
 </ul>
 <h2>Depanare</h2>
 <ul>
-<li><a href="password-not-accepted.html">Parola nu este acceptată</a></li>
+<li><a href="password-not-accepted.html">Autentificare și acces la căsuța poștală</a></li>
 <li><a href="certificate-errors.html">Erori de certificat</a></li>
 <li><a href="encryption-errors.html">Erori de criptare</a></li>
 <li><a href="no-connection.html">Inbox Classic nu se poate conecta</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Setări</h1>
-<p class="summary">Alegeți limba aplicației, modul de afișare a mesajelor, notificările și ce se descarcă în avans.</p>
-<p>Alegeți <b>Meniu principal</b> &gt; <b>Preferințe</b>. Setările sunt pe trei pagini: <b>General</b>, <b>Citire</b> și <b>Descărcare</b>. Fiecare modificare se aplică imediat, cu excepția limbii, care se schimbă la repornirea Inbox Classic.</p>
+<p class="summary">Alegeți limba aplicației Inbox Classic, afișarea poștei, notificările și descărcările și sincronizați configurația între computere.</p>
+<p>Alegeți <b>Meniu principal</b> &gt; <b>Preferințe</b>. Setările sunt pe patru pagini: <b>General</b>, <b>Citire</b>, <b>Descărcare</b> și <b>Sincronizare</b>. Fiecare modificare se aplică imediat, cu excepția limbii, care se schimbă la repornirea Inbox Classic.</p>
 <h2><b>General</b></h2>
 <ul>
     <li><b>Limbă</b> stabilește limba interfeței și a paginilor de ajutor: limba sistemului sau una dintre limbile din listă. Pentru limba sistemului, Inbox Classic caută o limbă disponibilă în ordinea preferințelor sistemului și folosește engleza dacă nu găsește niciuna.</li>
@@ -118,11 +118,11 @@
     <li><b>Aspect</b> alege aspectul: automat după lățimea ferestrei, clasic sau pe coloane. Consultați <a href="layouts.html">Aspecte</a>.</li>
     <li><b>Grupare mesaje după conversație</b> grupează pe un singur rând mesajele din aceeași conversație. Implicit este activată.</li>
     <li><b>Afișare imagini ale expeditorilor în lista de mesaje</b> afișează siglele mărcilor, imaginile contactelor și inițialele în aspectul pe coloane. Implicit este activată.</li>
-    <li><b>Afișare mesaje pe fundal întunecat când sistemul este în modul întunecat</b> afișează mesajele pe care le citiți și le scrieți pe un fundal întunecat cât timp sistemul este în modul întunecat. Implicit este activată.</li>
+    <li>Opțiunea „<b>Afișare mesaje pe fundal întunecat când Inbox Classic folosește modul întunecat</b>” afișează mesajele pe care le citiți și le scrieți pe un fundal întunecat când Inbox Classic folosește modul întunecat. Implicit este activată.</li>
     <li><b>Afișare atașări în mesaje</b> afișează imaginile și primele pagini ale fișierelor PDF după textul unui mesaj. Implicit este activată. Dezactivați <b>Afișare fișiere PDF în mesaje</b> pentru a afișa imaginile, dar nu și fișierele PDF. Consultați <a href="attachments.html">Atașări</a>.</li>
     <li><b>Descărcare imagini în toate mesajele</b> descarcă automat imaginile din mesajele care nu se află în E-mail nedorit, cu excepția părților criptate, pentru care trebuie să permiteți descărcarea de fiecare dată. Implicit este dezactivată, deoarece expeditorii pot afla atunci când le citiți mesajele. Consultați <a href="pictures-tracking.html">Imagini și urmărire</a>.</li>
     <li>Butonul <b>Expeditori de încredere</b> deschide lista expeditorilor ale căror imagini se pot descărca automat când furnizorul confirmă domeniul de origine. Mesajele din E-mail nedorit și părțile criptate cer în continuare acordul explicit la fiecare afișare. Din această listă puteți elimina expeditori.</li>
-    <li><b>Căutare în mesajele criptate</b> decriptează mesajele pe acest computer după descărcare, dacă sunt disponibile cheile necesare, pentru a permite căutarea în textul lor și afișarea subiectului original în listă. Implicit este activată. Textul lor este păstrat necriptat în indexul de căutare de pe acest computer; dezactivarea acestei opțiuni îl elimină din index. Agenții IA nu caută niciodată în textul decriptat.</li>
+    <li>Opțiunea <b>Căutare în mesajele criptate</b> indexează mesajele criptate descărcate dacă sunt disponibile chei de decriptare utilizabile. Astfel, puteți căuta în textul și subiectele lor protejate. Implicit este activată. Textul și subiectele protejate sunt păstrate necriptate în indexul local. Dezactivarea opțiunii elimină datele decriptate din index și restabilește subiectele exterioare. Căutările de text ale agenților IA nu includ aceste date decriptate.</li>
     <li><b>Căutare chei pe keys.openpgp.org</b> permite căutarea cheii unui destinatar pe keys.openpgp.org, după căutarea la domeniul adresei sale. Căutarea după adresă transmite acea adresă; o căutare manuală după amprentă sau identificator transmite acel identificator. Implicit este activată.</li>
 </ul>
 <h2><b>Descărcare</b></h2>
@@ -130,6 +130,8 @@
     <li><b>Descărcare mesaje în avans</b> alege mesajele descărcate înainte să le deschideți: implicit, mesajele recente de până la 1 MB fiecare. Consultați <a href="download-ahead.html">Mesaje descărcate în avans</a>.</li>
     <li><b>Limită de stocare pe cont</b> stabilește o limită orientativă pentru conținutul mesajelor păstrat local în fiecare cont, nu pentru întreaga bază de date. Schițele și mesajele deschise în sesiunea curentă pot duce la depășirea ei. Implicit este de 1 GB.</li>
 </ul>
+<h2><b>Sincronizare</b></h2>
+<p>Alegeți tipurile de date de configurare de sincronizat între computere, cum ar fi conturile și setările. Consultați <a href="sync.html">Sincronizarea computerelor</a>.</p>
 
 
 <nav class="related"><a href="new-mail.html">Primirea e-mailurilor noi</a> <a href="conversations.html">Conversații</a> <a href="sign-in-codes.html">Coduri de conectare</a></nav>

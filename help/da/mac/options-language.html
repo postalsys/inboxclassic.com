@@ -79,7 +79,7 @@
 </ul>
 <h2>Fejlfinding</h2>
 <ul>
-<li><a href="password-not-accepted.html">Adgangskoden godtages ikke</a></li>
+<li><a href="password-not-accepted.html">Login og adgang til postkassen</a></li>
 <li><a href="certificate-errors.html">Certifikatfejl</a></li>
 <li><a href="encryption-errors.html">Krypteringsfejl</a></li>
 <li><a href="no-connection.html">Inbox Classic kan ikke oprette forbindelse</a></li>
@@ -101,8 +101,8 @@
 </nav>
 </nav><main>
 <h1>Indstillinger</h1>
-<p class="summary">Tilpas sproget, visningen af mail, notifikationerne og hentning af meddelelser i Inbox Classic.</p>
-<p>Vælg Inbox Classic &gt; <b>Indstillinger</b>. Indstillingerne er fordelt på tre sider: <b>Generelt</b>, <b>Læsning</b> og <b>Hentning</b>. Ændringer træder i kraft med det samme, bortset fra valg af sprog.</p>
+<p class="summary">Vælg sprog i Inbox Classic, tilpas visningen af mail, notifikationer og hentning, og synkroniser din opsætning mellem computere.</p>
+<p>Vælg Inbox Classic &gt; <b>Indstillinger</b>. Indstillingerne er fordelt på fire sider: <b>Generelt</b>, <b>Læsning</b>, <b>Hentning</b> og <b>Synkronisering</b>. Ændringer træder i kraft med det samme, bortset fra valg af sprog.</p>
 <h2><b>Generelt</b></h2>
 <ul>
     <li>Med <b>Sprog</b> vælger du sproget i vinduerne og i denne hjælp. Du kan bruge systemets sprog eller vælge et andet fra listen. Ved systemvalg bruges det første understøttede sprog på systemets liste over foretrukne sprog, ellers engelsk.</li>
@@ -116,13 +116,13 @@
 <h2><b>Læsning</b></h2>
 <ul>
     <li>Med <b>Layout</b> vælger du klassisk layout, kolonnelayout eller automatisk valg efter vinduets bredde. Se <a href="layouts.html">Layout</a>.</li>
-    <li><b>Grupper meddelelser efter samtale</b> samler en meddelelse og svarene på den i en samtale. Når samtalen er foldet sammen, fylder den én række på listen. Indstillingen er slået til som standard.</li>
+    <li><b>Grupper meddelelser efter samtale</b> samler en meddelelse og svarene på den i en samtale på én række på listen. Indstillingen er slået til som standard.</li>
     <li><b>Vis afsendernes billeder på meddelelseslisten</b> viser logoer eller billeder fra adressekartoteket i kolonnelayoutet, når afsenderens domæne er bekræftet. Er der ikke et billede, vises initialer. Indstillingen er slået til som standard.</li>
-    <li><b>Vis meddelelser på mørk baggrund, når systemet er i mørk tilstand</b> viser de meddelelser, du læser og skriver, på mørk baggrund, når systemet er i mørk tilstand. Indstillingen er slået til som standard.</li>
+    <li><b>Vis meddelelser på mørk baggrund, når Inbox Classic er i mørk tilstand</b> viser de meddelelser, du læser og skriver, på mørk baggrund, når Inbox Classic er i mørk tilstand. Indstillingen er slået til som standard.</li>
     <li><b>Vis vedhæftede filer i meddelelser</b> viser billeder og de første sider af PDF-filer efter teksten i en meddelelse. Indstillingen er slået til som standard. Slår du <b>Vis PDF-filer i meddelelser</b> fra, skjules kun PDF-forhåndsvisningerne; billeder vises stadig. Se <a href="attachments.html">Vedhæftede filer</a>.</li>
     <li><b>Hent billeder i alle meddelelser</b> henter automatisk billeder fra internettet i meddelelser uden for mappen Uønsket mail. Indstillingen er slået fra som standard, fordi hentningen kan afsløre for afsenderen, hvornår du åbner en meddelelse. Billeder fra internettet i krypterede dele kræver din udtrykkelige tilladelse, hver gang du åbner meddelelsen. Se <a href="pictures-tracking.html">Billeder og sporing</a>.</li>
     <li>Knappen <b>Betroede afsendere</b> viser de afsendere og domæner, du har tilladt automatisk hentning af billeder fra. Du kan fjerne dem fra listen. Automatisk hentning kræver, at afsenderens domæne er bekræftet. Billeder i Uønsket mail og i krypterede dele kræver stadig særskilt tilladelse.</li>
-    <li>Indstillingen <b>Søg i krypterede meddelelser</b> er slået til som standard. Hvis de nødvendige private nøgler er tilgængelige, kan Inbox Classic dekryptere hentede meddelelser i baggrunden. Du kan så søge i teksten, og listen viser et tekstuddrag og eventuelt emnet fra den krypterede del. Det dekrypterede indhold gemmes ukrypteret i det lokale søgeindeks. Slår du indstillingen fra, fjernes dette indhold fra indekset. AI-agenter kan ikke søge i det dekrypterede indhold.</li>
+    <li>Indstillingen <b>Søg i krypterede meddelelser</b> er slået til som standard. Hvis de nødvendige private nøgler er tilgængelige, kan Inbox Classic dekryptere hentede meddelelser i baggrunden. Du kan så søge i teksten, og listen viser et tekstuddrag og eventuelt emnet fra den krypterede del. Den dekrypterede tekst og de beskyttede emner gemmes ukrypteret i det lokale søgeindeks. Slår du indstillingen fra, fjernes disse data fra indekset, og emnerne fra den ukrypterede del vises igen. AI-agenter kan ikke søge i det dekrypterede indhold.</li>
     <li>Indstillingen <b>Søg efter nøgler på keys.openpgp.org</b> er slået til som standard. Når du søger efter en nøgle med en e-mailadresse, søges der først på adressens domæne og derefter, om nødvendigt, på keys.openpgp.org. Adressen, der søges efter, sendes til nøgleserveren. Søger du med et fingeraftryk eller et nøgle-id, sendes denne identifikator i stedet for adressen.</li>
 </ul>
 <h2><b>Hentning</b></h2>
@@ -130,6 +130,8 @@
     <li>Med <b>Hent meddelelser på forhånd</b> vælger du, hvilke meddelelser der skal hentes, før du åbner dem. Som standard hentes meddelelser fra de seneste 30 dage på højst 1 MB hver. Se <a href="download-ahead.html">Meddelelser hentet på forhånd</a>.</li>
     <li><b>Lagergrænse pr. konto</b> angiver en vejledende grænse for lokalt gemt meddelelsestekst pr. konto, ikke for hele databasen. Kladder og meddelelser, du har åbnet siden programstart, beholdes. Grænsen er som standard 1 GB pr. konto.</li>
 </ul>
+<h2><b>Synkronisering</b></h2>
+<p>Vælg, hvilke typer opsætningsdata der skal synkroniseres mellem computere, fx konti og indstillinger. Se <a href="sync.html">Synkroniser dine computere</a>.</p>
 
 <p>Du kan også vælge sproget for Inbox Classic alene under <i>Systemindstillinger &gt; Generelt &gt; Sprog og område &gt; Programmer</i>.</p>
 <nav class="related"><a href="new-mail.html">Modtag ny mail</a> <a href="conversations.html">Samtaler</a> <a href="sign-in-codes.html">Loginkoder</a></nav>
