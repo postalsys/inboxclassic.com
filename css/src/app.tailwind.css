@@ -215,9 +215,10 @@ a.linux-choice:focus-visible {
         clip-path: polygon(0 0, 100% 0, 100% 78%, 0 100%);
     }
 
-    /* An app screenshot. The captures are always light, whatever the page
-     * theme, so the frame keeps a fixed light surface and a soft shadow that
-     * reads on both page backgrounds. */
+    /* An app screenshot. Most captures are light, whatever the page theme, so
+     * the frame keeps a fixed light surface and a soft shadow that reads on
+     * both page backgrounds; the main window at the top is dark while the
+     * page is (js/site.js), and its frame with it. */
     .app-shot {
         display: block;
         width: 100%;
@@ -226,6 +227,10 @@ a.linux-choice:focus-visible {
         border: 1px solid rgba(0, 0, 0, 0.14);
         background: #f0f0f0;
         box-shadow: 0 18px 40px -16px rgba(15, 18, 58, 0.45);
+    }
+    .app-shot-dark {
+        border-color: rgba(255, 255, 255, 0.14);
+        background: #202020;
     }
 
     /* Commands to type in a terminal (the Linux apt card): a bar with the
