@@ -111,19 +111,27 @@
     <li>Přihlaste se na stránce poskytovatele a pak se vraťte do aplikace Inbox Classic. Účet se přidá a jeho pošta se začne stahovat.</li>
 </ol>
 <p>Zašedlé tlačítko je v tomto počítači vypnuté. Důvod zjistíte kliknutím na <b>Proč?</b> pod ním.</p>
-<h2>Jakýkoli jiný účet</h2>
+<h2>Další účty IMAP a SMTP</h2>
 <p>Přidání účtu pomocí hesla:</p>
 <ol>
     <li>Do pole <b>Zobrazované jméno</b> zadejte své jméno tak, jak ho mají vidět ostatní.</li>
     <li>Do pole <b>E-mailová adresa</b> zadejte svou adresu.</li>
-    <li>Klikněte na <b>Další</b>. Inbox Classic vyhledá nastavení vašeho poskytovatele, což trvá několik sekund. Tlačítkem <b>Zrušit</b> ve Windows a Linuxu hledání přeskočíte; v macOS tím přidávání účtu ukončíte.</li>
+    <li>Klikněte na <b>Další</b>. Inbox Classic vyhledá nastavení vašeho poskytovatele, což může trvat několik sekund. Tlačítkem <b>Zrušit</b> ve Windows a Linuxu hledání přeskočíte; v macOS tím přidávání účtu ukončíte.</li>
     <li>Do pole <b>Heslo</b> zadejte heslo.</li>
     <li>Zkontrolujte nastavení serverů a klikněte na <b>Dokončit</b>. Inbox Classic se přihlásí a stáhne vaše složky.</li>
 </ol>
-<p>Pokud je zapnutá možnost přihlášení u poskytovatele a poskytovatel vyžaduje heslo aplikace, Inbox Classic vás na to upozorní a nabídne otevření pokynů poskytovatele.</p>
-<aside class="note">Když se žádné nastavení nenajde, pole mohou zůstat prázdná nebo obsahovat odhadované názvy, například <code>imap.</code> a <code>smtp.</code> s vaší doménou za tečkou. Porovnejte je s údaji od poskytovatele.</aside>
+<p>U poskytovatelů, o kterých ví, že vyžadují heslo aplikace, Inbox Classic zobrazí vysvětlení a nabídne otevření jejich pokynů.</p>
+<aside class="note">Názvy serverů mohou být odhadnuté: <code>imap.</code> a <code>smtp.</code> s vaší doménou za tečkou. Pokud hledání selže nebo ho zrušíte, pole mohou zůstat prázdná. Než budete pokračovat, ověřte nastavení u poskytovatele.</aside>
 <p><b>Název účtu</b> je název účtu v seznamu složek, například <i>Práce</i>. Nový účet se pojmenuje podle poskytovatele nebo domény. Kdykoli ho můžete změnit ve vlastnostech účtu.</p>
 <p>Chcete-li použít vlastní přihlašovací aplikaci, klikněte na první stránce na <b>Další možnosti přihlášení</b> a zvolte ji.</p>
+<h2>Během stahování pošty</h2>
+<p>Inbox Classic nejprve zobrazí složky účtu a potom postupně naplňuje seznam zpráv v každé složce, od nejnovějších zpráv. U velké poštovní schránky to může chvíli trvat. Mezitím můžete číst a psát poštu.</p>
+<ul>
+    <li>Složka, která se právě stahuje, má v seznamu složek malou značku. Najetím ukazatele na složku zobrazíte průběh stahování nebo zprávu o čekání.</li>
+    <li>Pruh nad seznamem zpráv ukazuje průběh stahování, například „Stahování zpráv: 1 240 z 35 227“, nebo informuje o čekání. Pokud je seznam prázdný, zobrazí se místo pruhu uprostřed seznamu zpráva o stahování nebo čekání.</li>
+    <li>Stavový řádek shrnuje průběh stahování složek, které ještě nejsou dokončené. Dokončené složky se už do celkového počtu nezapočítávají.</li>
+</ul>
+<p>Značka každé složky zmizí, jakmile se dokončí její první stažení. Pokud aplikaci Inbox Classic ukončíte dříve, stahování bude pokračovat při příštím spuštění.</p>
 <nav class="related"><a href="gmail-outlook.html">Gmail a Outlook.com</a> <a href="manage-accounts.html">Úpravy, pořadí a odebrání účtů</a> <a href="account-security.html">Nastavení zabezpečení účtu</a></nav>
 </main></div>
 </body>

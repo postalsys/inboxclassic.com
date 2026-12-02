@@ -3,6 +3,34 @@
     <channel>
         <title>Inbox Classic</title>
         <item>
+            <title>0.26.0</title>
+            <pubDate>Wed, 02 Dec 2026 20:16:23 +0200</pubDate>
+            <sparkle:version>0.26.0</sparkle:version>
+            <sparkle:shortVersionString>0.26.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## [0.26.0](https://github.com/postalsys/inbox-classic/compare/v0.25.0...v0.26.0) (2026-12-02)
+
+### Adding a large account
+
+* A new account shows its folders within seconds, and its Inbox appears in All Inboxes straight away.
+* While an account's messages download for the first time, the list says how far it is ("Downloading messages: 1,240 of 35,227", newest first, usable at once), the folder being downloaded is marked in the folder list, and the status bar shows the account's progress. Removing an account stops its download at once.
+
+### Settings sync
+
+* The order of your accounts in All Inboxes and the order of your rules now carry over to your other computers. Moves made on two computers are both kept.
+
+### Fixes
+
+* Windows: the reading pane no longer goes blank when you open the details of a message that is filed in another folder, such as your own reply in Sent Items. The same fix applies on the Mac and Linux.
+* Windows: Options no longer goes blank when the mouse moves over it, in light and dark mode.
+* Windows: a message's text no longer draws over the status bar, and it comes to rest in place after scrolling.
+* Windows: the empty gray band under the message list is gone.
+* Linux: the selected message stays in view after the list reloads.
+]]></description>
+            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.26.0/InboxClassic.dmg" length="31941716" type="application/octet-stream" sparkle:edSignature="L6mOWCjqzev4dUdnNZL43aKRbmSkl5Y9lqpbC48LraO/xPekVWtelCwyYeY2DElleFf5/Meb2/bRHx4QAkqoBQ=="/>
+        </item>
+        <item>
             <title>0.25.0</title>
             <pubDate>Tue, 01 Dec 2026 08:38:04 +0200</pubDate>
             <sparkle:version>0.25.0</sparkle:version>
@@ -66,22 +94,6 @@
 * **mac:** Reply, Reply All, Forward and More stand at the right edge of each message in the reading pane again, not after its date ([3b59681](https://github.com/postalsys/inbox-classic/commit/3b59681d6f127a64be7b59309d2215b4ecd4489e))
 ]]></description>
             <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.23.2/InboxClassic.dmg" length="31235016" type="application/octet-stream" sparkle:edSignature="FvUoXpHyCCyco8mG/jENqhZgcNAvAl0BnzmVr5EJU64QoBj3tZ8UWH4siUWTKATe1jmNeqUVeo9F/gWQaRAmAA=="/>
-        </item>
-        <item>
-            <title>0.23.1</title>
-            <pubDate>Sun, 29 Nov 2026 07:35:05 +0200</pubDate>
-            <sparkle:version>0.23.1</sparkle:version>
-            <sparkle:shortVersionString>0.23.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## [0.23.1](https://github.com/postalsys/inbox-classic/compare/v0.23.0...v0.23.1) (2026-11-29)
-
-
-### Bug Fixes
-
-* **windows:** the "1 file" button in the reading pane no longer shows a stray line when the pictures bar appears ([62cb3e4](https://github.com/postalsys/inbox-classic/commit/62cb3e4b2b01dbdb9cfeb99f290cbdfaf0304d4b))
-]]></description>
-            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.23.1/InboxClassic.dmg" length="31242885" type="application/octet-stream" sparkle:edSignature="2kV83HETpvIMt3x7HWL3M7aqx+ju+vOUlSGcjQwwr5it3yGwLc/cEYPK6rqlRKCrmXCLTz3IRwOnleZv2DtaAA=="/>
         </item>
     </channel>
 </rss>

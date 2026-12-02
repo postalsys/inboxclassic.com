@@ -111,7 +111,7 @@
     <li>Logg på der, og gå så tilbake til Inbox Classic. Kontoen legges til, og Inbox Classic begynner å hente e-posten din.</li>
 </ol>
 <p>En nedtonet knapp er slått av på denne datamaskinen. Klikk <b>Hvorfor?</b> under den for å se årsaken.</p>
-<h2>Alle andre kontoer</h2>
+<h2>Andre IMAP- og SMTP-kontoer</h2>
 <p>Slik legger du til kontoen med passordet:</p>
 <ol>
     <li>Skriv navnet ditt slik andre skal se det, i <b>Visningsnavn</b>.</li>
@@ -120,10 +120,18 @@
     <li>Skriv passordet ditt i <b>Passord</b>.</li>
     <li>Kontroller serverinnstillingene, og klikk så <b>Fullfør</b>. Inbox Classic logger på og laster ned mappene dine.</li>
 </ol>
-<p>Hvis leverandøren din vil ha et app-passord i stedet for det vanlige passordet, sier Inbox Classic fra og tilbyr å åpne veiledningen fra leverandøren.</p>
-<aside class="note">Hvis ingen innstillinger blir funnet, kan serverfeltene være tomme. Eventuelle foreslåtte servernavn er bare gjetninger: <code>imap.</code> og <code>smtp.</code> etterfulgt av domenet ditt. Sammenlign dem med det leverandøren din oppgir.</aside>
+<p>Hvis Inbox Classic vet at leverandøren din krever et app-passord, sier programmet fra og tilbyr å åpne veiledningen fra leverandøren.</p>
+<aside class="note">Servernavnene kan være gjetninger: <code>imap.</code> og <code>smtp.</code> etterfulgt av domenet ditt. Hvis oppslaget mislykkes eller du avbryter det, kan feltene være tomme. Kontroller innstillingene med leverandøren din før du fortsetter.</aside>
 <p><b>Kontonavn</b> er navnet som vises i mappelisten, for eksempel <i>Jobb</i>. En ny konto får først navnet til leverandøren eller domenet sitt. Du kan endre det når som helst i egenskapene til kontoen.</p>
 <p>Vil du logge på med en egen påloggingsapp, klikker du <b>Flere påloggingsvalg</b> på den første siden og velger den.</p>
+<h2>Mens e-posten din lastes ned</h2>
+<p>Inbox Classic viser først mappene til kontoen og fyller deretter hver meldingsliste, med de nyeste meldingene først. I en stor postkasse kan dette ta en stund. Du kan lese og skrive e-post i mellomtiden.</p>
+<ul>
+    <li>En mappe som laster ned meldinger, har et lite merke i mappelisten. Pek på mappen for å se fremdriften eller en melding om at nedlastingen venter.</li>
+    <li>En linje over meldingslisten viser fremdriften, for eksempel «Laster ned meldinger: 1 240 av 35 227», eller at nedlastingen venter. Hvis listen er tom, vises det i stedet en tekst i midten om at nedlastingen pågår eller venter.</li>
+    <li>Statuslinjen summerer fremdriften for mappene som ikke er ferdig nedlastet. Ferdige mapper regnes ikke lenger med i totalen.</li>
+</ul>
+<p>Merket til hver mappe forsvinner når den første nedlastingen av mappen er ferdig. Hvis du avslutter Inbox Classic før det, fortsetter nedlastingen neste gang programmet starter.</p>
 <nav class="related"><a href="gmail-outlook.html">Gmail og Outlook.com</a> <a href="manage-accounts.html">Endre, ordne og fjern kontoer</a> <a href="account-security.html">Sikkerhetsinnstillinger for kontoer</a></nav>
 </main></div>
 </body>

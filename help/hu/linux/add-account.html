@@ -111,19 +111,27 @@
     <li>Jelentkezzen be ott, majd térjen vissza az Inbox Classicba. Az alkalmazás hozzáadja a fiókot, és elkezdi letölteni a leveleit.</li>
 </ol>
 <p>A halvány gomb ezen a számítógépen nem használható. Az ok megtekintéséhez kattintson az alatta lévő <b>Miért?</b> hivatkozásra.</p>
-<h2>Más levelezőfiókok</h2>
+<h2>Más IMAP- és SMTP-fiókok</h2>
 <p>A fiók hozzáadása a jelszavával:</p>
 <ol>
     <li>A <b>Megjelenített név</b> mezőbe írja be azt a nevet, amelyet feladóként szeretne megjeleníteni.</li>
     <li>Az <b>E-mail-cím</b> mezőbe írja be az e-mail-címét.</li>
-    <li>Kattintson a <b>Tovább &gt;</b> gombra. Az Inbox Classic megkeresi a szolgáltató beállításait, ez néhány másodpercig tart. A <b>Mégse</b> gomb Windows és Linux alatt megszakítja a keresést, és lehetővé teszi a beállítások kézi megadását. Macen ezzel a fiók hozzáadását szakítja meg.</li>
+    <li>Kattintson a <b>Tovább &gt;</b> gombra. Az Inbox Classic megkeresi a szolgáltató beállításait, ez eltarthat néhány másodpercig. A <b>Mégse</b> gomb Windows és Linux alatt megszakítja a keresést, és lehetővé teszi a beállítások kézi megadását. Macen ezzel a fiók hozzáadását szakítja meg.</li>
     <li>A <b>Jelszó</b> mezőbe írja be a jelszavát.</li>
     <li>Ellenőrizze a kiszolgálóbeállításokat, majd kattintson a <b>Befejezés</b> gombra. Az Inbox Classic bejelentkezik, és letölti a mappáit.</li>
 </ol>
-<p>Ha a szolgáltató a szokásos jelszó helyett alkalmazásjelszót kér, az Inbox Classic jelzi ezt, és felajánlja, hogy megnyitja a szolgáltató útmutatóját.</p>
-<aside class="note">Ha nem talál beállításokat, az alkalmazás esetenként a tartománynév elé tett <code>imap.</code> és <code>smtp.</code> előtaggal javasol kiszolgálóneveket. Ellenőrizze ezeket a szolgáltató útmutatója alapján.</aside>
+<p>Ha az Inbox Classic felismeri, hogy a szolgáltató alkalmazásjelszót igényel, ezt jelzi, és felajánlja a szolgáltató útmutatójának megnyitását.</p>
+<aside class="note">A kiszolgálónevek lehetnek feltételezett nevek, a tartománynév elé tett <code>imap.</code> és <code>smtp.</code> előtaggal. Ha a keresés sikertelen, vagy megszakítja, a mezők üresen maradhatnak. Mielőtt továbblépne, ellenőrizze a beállításokat a szolgáltatónál.</aside>
 <p>A <b>Fiók neve</b> mezőben megadott név jelenik meg a mappalistában, például <i>Munka</i>. Alapértelmezés szerint ez a szolgáltató neve vagy a tartománynév. A fiók tulajdonságaiban bármikor módosíthatja.</p>
 <p>Saját bejelentkezési alkalmazását az első oldalon, a <b>További bejelentkezési lehetőségek</b> alatt választhatja ki.</p>
+<h2>Amíg a levelek letöltődnek</h2>
+<p>Az Inbox Classic először a fiók mappáit jeleníti meg, majd fokozatosan feltölti az egyes mappák üzenetlistáját, a legújabb üzenetekkel kezdve. Nagy postafióknál ez eltarthat egy ideig. Közben olvashat és írhat leveleket.</p>
+<ul>
+    <li>Az éppen letöltés alatt álló mappát kis jel mutatja a mappalistában. Mutasson a mappára a letöltés előrehaladásának vagy a várakozásról szóló üzenetnek a megtekintéséhez.</li>
+    <li>Az üzenetlista feletti sáv mutatja a letöltés előrehaladását, például „Üzenetek letöltése: 1 240 / 35 227”, vagy jelzi a várakozást. Ha a lista üres, a sáv helyett a lista közepén jelenik meg a letöltésről vagy várakozásról szóló üzenet.</li>
+    <li>Az állapotsor azoknak a mappáknak az előrehaladását összesíti, amelyek letöltése még nem fejeződött be. Az elkészült mappák már nem számítanak bele az összesítésbe.</li>
+</ul>
+<p>Minden mappa jele eltűnik, amikor az első letöltése befejeződik. Ha előbb kilép az Inbox Classicból, a letöltés a következő indításkor folytatódik.</p>
 <nav class="related"><a href="gmail-outlook.html">Gmail és Outlook.com</a> <a href="manage-accounts.html">Fiókok módosítása, átrendezése és eltávolítása</a> <a href="account-security.html">A fiók biztonsági beállításai</a></nav>
 </main></div>
 </body>

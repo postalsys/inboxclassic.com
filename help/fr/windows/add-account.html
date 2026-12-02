@@ -103,7 +103,7 @@
 <h1>Ajouter un compte de messagerie</h1>
 <p class="summary">Ajoutez votre premier compte, ou un autre, en vous connectant via votre navigateur ou avec votre adresse et votre mot de passe.</p>
 <p>Au premier démarrage, Inbox Classic ouvre la fenêtre <b>Ajouter un compte de messagerie</b>. Pour ajouter un autre compte plus tard, choisissez <b>Fichier</b> &gt; <b>Nouveau compte</b>.</p>
-<img class="picture" src="pictures/account-1-form.png" alt="La fenêtre Ajouter un compte de messagerie, avec les boutons de connexion Google et Microsoft au-dessus des champs du nom et de l'adresse">
+<img class="picture" src="pictures/account-1-form.png" alt="La fenêtre Ajouter un compte de messagerie, avec les boutons de connexion Google et Microsoft au-dessus des champs du nom et de l’adresse">
 <h2>Gmail, Google Workspace, Outlook.com ou Microsoft 365</h2>
 <p>Pour ajouter le compte via votre navigateur :</p>
 <ol>
@@ -111,7 +111,7 @@
     <li>Connectez-vous sur cette page, puis revenez dans Inbox Classic. Le compte est ajouté et son courrier commence à arriver.</li>
 </ol>
 <p>Un bouton grisé est désactivé sur cet ordinateur. Cliquez sur <b>Pourquoi ?</b> en dessous pour en connaître la raison.</p>
-<h2>Tout autre compte</h2>
+<h2>Autres comptes IMAP et SMTP</h2>
 <p>Pour ajouter le compte avec son mot de passe :</p>
 <ol>
     <li>Tapez votre nom, tel que les autres doivent le voir, dans <b>Nom affiché</b>.</li>
@@ -120,10 +120,18 @@
     <li>Tapez votre mot de passe dans <b>Mot de passe</b>.</li>
     <li>Vérifiez les paramètres des serveurs, puis cliquez sur <b>Terminer</b>. Inbox Classic se connecte et télécharge vos dossiers.</li>
 </ol>
-<p>Si votre fournisseur demande un mot de passe d'application au lieu de votre mot de passe habituel, Inbox Classic vous le signale et propose d'ouvrir les instructions du fournisseur.</p>
-<aside class="note">Si aucun paramètre n’est trouvé, les champs peuvent rester vides ou proposer des noms comme <code>imap.</code> et <code>smtp.</code> suivis de votre domaine. Renseignez-les ou comparez-les avec ce que vous indique votre fournisseur.</aside>
-<p><b>Nom du compte</b> est le nom du compte dans la liste des dossiers, par exemple <i>Travail</i>. Un nouveau compte prend d'abord le nom de son fournisseur ou son domaine. Vous pouvez le changer à tout moment dans les propriétés du compte.</p>
+<p>Si Inbox Classic sait que votre fournisseur exige un mot de passe d’application, il vous le signale et propose d’ouvrir les instructions du fournisseur.</p>
+<aside class="note">Les noms des serveurs peuvent être des suppositions : <code>imap.</code> et <code>smtp.</code> suivis de votre domaine. Si la recherche échoue ou si vous l’annulez, les champs peuvent rester vides. Vérifiez les paramètres auprès de votre fournisseur avant de continuer.</aside>
+<p><b>Nom du compte</b> est le nom du compte dans la liste des dossiers, par exemple <i>Travail</i>. Un nouveau compte prend d’abord le nom de son fournisseur ou son domaine. Vous pouvez le changer à tout moment dans les propriétés du compte.</p>
 <p>Pour vous connecter avec votre propre application de connexion, cliquez sur <b>Autres options de connexion</b> sur la première page et choisissez-la.</p>
+<h2>Pendant le téléchargement de votre courrier</h2>
+<p>Inbox Classic affiche d’abord les dossiers du compte, puis remplit chaque liste de messages, en commençant par les plus récents. Dans une grande boîte aux lettres, cela peut prendre un certain temps. Vous pouvez lire et écrire des messages pendant ce temps.</p>
+<ul>
+    <li>Un dossier dont le téléchargement est en cours porte une petite marque dans la liste des dossiers. Pointez sur le dossier pour voir la progression ou un message indiquant que le téléchargement est en attente.</li>
+    <li>Une barre au-dessus de la liste des messages indique la progression, par exemple « Téléchargement des messages : 1 240 sur 35 227 », ou que le téléchargement est en attente. Si la liste est vide, un texte au centre indique à la place si le téléchargement est en cours ou en attente.</li>
+    <li>La barre d’état regroupe la progression des dossiers dont le téléchargement n’est pas terminé. Les dossiers terminés ne comptent plus dans ce total.</li>
+</ul>
+<p>La marque de chaque dossier disparaît lorsque son premier téléchargement est terminé. Si vous quittez Inbox Classic avant, le téléchargement se poursuit au prochain démarrage.</p>
 <nav class="related"><a href="gmail-outlook.html">Gmail et Outlook.com</a> <a href="manage-accounts.html">Modifier, ordonner et supprimer des comptes</a> <a href="account-security.html">Paramètres de sécurité d'un compte</a></nav>
 </main></div>
 </body>
