@@ -3,6 +3,23 @@
     <channel>
         <title>Inbox Classic</title>
         <item>
+            <title>0.27.1</title>
+            <pubDate>Sun, 06 Dec 2026 18:57:41 +0200</pubDate>
+            <sparkle:version>0.27.1</sparkle:version>
+            <sparkle:shortVersionString>0.27.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## [0.27.1](https://github.com/postalsys/inbox-classic/compare/v0.27.0...v0.27.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* **i18n:** the Appearance group in Options (Windows) and Preferences (Linux) is headed Light and Dark Mode, so the heading no longer repeats the Appearance field below it ([1783e77](https://github.com/postalsys/inbox-classic/commit/1783e77b53fcbade186433c853ce7ebd13c424e8))
+
+]]></description>
+            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.27.1/InboxClassic.dmg" length="31955113" type="application/octet-stream" sparkle:edSignature="fad3ECEmOTWZlaFcw6Rtj+8UXunhmrhsgOg6u9oO5LKONU1scIyLpp052LjU9E/1PmuMk7Eo6zFBenc8EPSZBQ=="/>
+        </item>
+        <item>
             <title>0.27.0</title>
             <pubDate>Sun, 06 Dec 2026 14:23:25 +0200</pubDate>
             <sparkle:version>0.27.0</sparkle:version>
@@ -55,55 +72,6 @@
 * Linux: the selected message stays in view after the list reloads.
 ]]></description>
             <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.26.0/InboxClassic.dmg" length="31941716" type="application/octet-stream" sparkle:edSignature="L6mOWCjqzev4dUdnNZL43aKRbmSkl5Y9lqpbC48LraO/xPekVWtelCwyYeY2DElleFf5/Meb2/bRHx4QAkqoBQ=="/>
-        </item>
-        <item>
-            <title>0.25.0</title>
-            <pubDate>Tue, 01 Dec 2026 08:38:04 +0200</pubDate>
-            <sparkle:version>0.25.0</sparkle:version>
-            <sparkle:shortVersionString>0.25.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## [0.25.0](https://github.com/postalsys/inbox-classic/compare/v0.23.2...v0.25.0) (2026-12-01)
-
-0.24.0 was never published, so this release brings everything since 0.23.2.
-
-### Windows looks like Windows 11
-
-* Inbox Classic on Windows is now a Windows 11 app: a slim command bar, a folder pane like File Explorer's, compact message rows, conversations shown as cards with sender pictures, and Segoe UI throughout. The Outlook Express style look is gone.
-* Dark mode: when Windows is set to dark, the whole app follows, including menus, dialogs, the reading pane, the editor and the help. It switches as soon as you change the setting. Newsletters with their own colors keep them, and Options > Reading can keep messages on a light background.
-* The unread count on the taskbar button is a smooth rounded square that stays sharp at every display scale.
-
-### Conversations and message details
-
-* A conversation is one row in the message list, and the reading pane shows the whole conversation. Rows no longer expand.
-* Click the line under the sender's name to see the message's details: everyone it was sent to, Reply-To, whether it arrived over an encrypted connection, and which domain signed it.
-
-### Address Book and encryption keys
-
-* Add Sender to Address Book opens the contact, new or existing, so you can see it was added and fix the name. A sender's whole name is kept as the display name.
-* A contact with several addresses shows a key row for each address, with its own Verify, Find Key and choice when a newer key arrives.
-* Find Key says plainly when no key was found instead of showing a network error, and publishing your key explains a failure in plain words.
-
-### Sign-in
-
-* Microsoft's temporary "User is authenticated but not connected" answer no longer leaves an Outlook account stuck with only a Help link. It is treated as a connection problem and retried with a fresh token, and Try Again and Sign In Again are always available.
-* The account's last error is shown in its tooltip, under the account bar and in Properties. A log without passwords or tokens is kept next to the mail store.
-* Settings sync shares a sign-in only after you sign in again, not every time the provider renews a token, so synced computers no longer replace each other's sign-ins.
-* A connection that succeeded just before a sign-in was refused no longer hides the refusal.
-
-### Fixes
-
-* Grouped searches open up to 30 times faster in large mailboxes.
-* Windows: Enter opens the selected message, also right after moving with the arrow keys.
-* Windows: confirming a key updates the open message's OpenPGP bar right away.
-* Windows: a click anywhere on a row selects it when the reading pane is beside the list.
-* Linux: the messages of a conversation always show their text when it opens.
-* Linux: a message's More menu says Open instead of "&Open".
-* Mac: a newly shown message starts at its top.
-* Open All downloads a conversation from its first message.
-* Every language reviewed for the new texts and help.
-]]></description>
-            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.25.0/InboxClassic.dmg" length="31842518" type="application/octet-stream" sparkle:edSignature="FbT1K1UHWoQkMhOS9EsChEioFZ7A7rdHzPpH/7MrBjFrsFVIYTOJBY4upK12i0YlCdWkI7Q3lGgq5TGuqzZ6Bg=="/>
         </item>
     </channel>
 </rss>
