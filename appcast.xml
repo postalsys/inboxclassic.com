@@ -3,6 +3,32 @@
     <channel>
         <title>Inbox Classic</title>
         <item>
+            <title>0.27.0</title>
+            <pubDate>Sun, 06 Dec 2026 14:23:25 +0200</pubDate>
+            <sparkle:version>0.27.0</sparkle:version>
+            <sparkle:shortVersionString>0.27.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## [0.27.0](https://github.com/postalsys/inbox-classic/compare/v0.26.0...v0.27.0) (2026-12-06)
+
+
+### Features
+
+* choose light, dark or the system's appearance in Settings: Options (Windows), Settings (Mac) and Preferences (Linux) each have an Appearance choice that overrides the system's mode, applied at once ([632f363](https://github.com/postalsys/inbox-classic/commit/632f363c17aeffb7782b950c83582a849eb7869b))
+
+
+### Bug Fixes
+
+* **core:** a message unread only leaves out takes no other row ([40dbf31](https://github.com/postalsys/inbox-classic/commit/40dbf314eab197fda8e6e43d679d004aae06fe7d))
+* **i18n:** review appearance settings and help in all languages ([d8868ce](https://github.com/postalsys/inbox-classic/commit/d8868cedaa43ec5e872ff12c13959f764c0df2cb))
+* **windows:** a reused message body shows its WebView2 again ([3029050](https://github.com/postalsys/inbox-classic/commit/3029050918d687c5e26665f8c7b6f434182464c4))
+* **windows:** one WebView2 environment for every web view ([3b4fd73](https://github.com/postalsys/inbox-classic/commit/3b4fd73713c475b2e5256fb7c16dcbf2f8ad8098))
+* **windows:** show and hide the stack's WebView2s after the stack changed, so the app no longer crashes when it reuses a message body ([8f03e5c](https://github.com/postalsys/inbox-classic/commit/8f03e5c67e3f5b44e42068ce290c58d37f5f101c))
+
+]]></description>
+            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.27.0/InboxClassic.dmg" length="31955448" type="application/octet-stream" sparkle:edSignature="bOuxE023ukJl1NqkalRzZr0yDYTz6HEtzjegt2mPaQNn0hawI4fCpw1zfE7y3MqB2PtuYqSDT6sY6eNKKhR/Aw=="/>
+        </item>
+        <item>
             <title>0.26.0</title>
             <pubDate>Wed, 02 Dec 2026 20:16:23 +0200</pubDate>
             <sparkle:version>0.26.0</sparkle:version>
@@ -78,22 +104,6 @@
 * Every language reviewed for the new texts and help.
 ]]></description>
             <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.25.0/InboxClassic.dmg" length="31842518" type="application/octet-stream" sparkle:edSignature="FbT1K1UHWoQkMhOS9EsChEioFZ7A7rdHzPpH/7MrBjFrsFVIYTOJBY4upK12i0YlCdWkI7Q3lGgq5TGuqzZ6Bg=="/>
-        </item>
-        <item>
-            <title>0.23.2</title>
-            <pubDate>Sun, 29 Nov 2026 12:20:59 +0200</pubDate>
-            <sparkle:version>0.23.2</sparkle:version>
-            <sparkle:shortVersionString>0.23.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## [0.23.2](https://github.com/postalsys/inbox-classic/compare/v0.23.1...v0.23.2) (2026-11-29)
-
-
-### Bug Fixes
-
-* **mac:** Reply, Reply All, Forward and More stand at the right edge of each message in the reading pane again, not after its date ([3b59681](https://github.com/postalsys/inbox-classic/commit/3b59681d6f127a64be7b59309d2215b4ecd4489e))
-]]></description>
-            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.23.2/InboxClassic.dmg" length="31235016" type="application/octet-stream" sparkle:edSignature="FvUoXpHyCCyco8mG/jENqhZgcNAvAl0BnzmVr5EJU64QoBj3tZ8UWH4siUWTKATe1jmNeqUVeo9F/gWQaRAmAA=="/>
         </item>
     </channel>
 </rss>
