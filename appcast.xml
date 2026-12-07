@@ -3,6 +3,36 @@
     <channel>
         <title>Inbox Classic</title>
         <item>
+            <title>0.28.0</title>
+            <pubDate>Mon, 07 Dec 2026 08:06:56 +0200</pubDate>
+            <sparkle:version>0.28.0</sparkle:version>
+            <sparkle:shortVersionString>0.28.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## [0.28.0](https://github.com/postalsys/inbox-classic/compare/v0.27.1...v0.28.0) (2026-12-06)
+
+
+### Features
+
+* **linux:** follow the Omarchy theme ([91a7558](https://github.com/postalsys/inbox-classic/commit/91a755869a192e8f1bee8071b00fccd233f5a830))
+* **linux:** follow the Omarchy theme ([70a6cc0](https://github.com/postalsys/inbox-classic/commit/70a6cc022938ee4230ca07f0beb822367a976e69))
+* **linux:** Omarchy's mail keys open Inbox Classic ([c985ed5](https://github.com/postalsys/inbox-classic/commit/c985ed58b1513b578f30b3845f6934d522cd4bd8))
+* **linux:** Omarchy's mail keys open Inbox Classic ([33ebac9](https://github.com/postalsys/inbox-classic/commit/33ebac9e90aad67640303277a0273bf0fbee94f8))
+* **net:** reach only public addresses for pictures ([afb6d96](https://github.com/postalsys/inbox-classic/commit/afb6d963b525c01109bf13132a1396c7b32cc426))
+* **net:** reach only public addresses for pictures ([9a86595](https://github.com/postalsys/inbox-classic/commit/9a86595067b703b912b57aeb4717f0288aa92c98))
+* remote pictures through the core on all three ([8feb1c1](https://github.com/postalsys/inbox-classic/commit/8feb1c18b5b09f30aefa090247198bdb0d1def4f))
+* remote pictures through the core on all three ([778cf42](https://github.com/postalsys/inbox-classic/commit/778cf42897ad60d066cd99cd7e42d99b4e4ecc77))
+
+
+### Bug Fixes
+
+* **i18n:** review Omarchy controls and picture help in all languages ([29e4b1e](https://github.com/postalsys/inbox-classic/commit/29e4b1efd454944a59d26733bfefe8711c4644c3))
+* **net:** a host name's check as one expression, as clippy 1.100 asks ([d98482a](https://github.com/postalsys/inbox-classic/commit/d98482ab67529ea1dd7b38607669cd15f121cad6))
+* **net:** the review's findings on picture addresses and proxies ([35b492c](https://github.com/postalsys/inbox-classic/commit/35b492cc699539cb0437338089a5e080248d6490))
+]]></description>
+            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.28.0/InboxClassic.dmg" length="32036228" type="application/octet-stream" sparkle:edSignature="A79l3k0I3q5j6zORsG9EDqUyoIZy40bcMlrLqUF8YRiBnNbN83aVGnAvnx3kcuwMCNJtMZ6fFvUx+F4vLtgWAg=="/>
+        </item>
+        <item>
             <title>0.27.1</title>
             <pubDate>Sun, 06 Dec 2026 18:57:41 +0200</pubDate>
             <sparkle:version>0.27.1</sparkle:version>
@@ -44,34 +74,6 @@
 
 ]]></description>
             <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.27.0/InboxClassic.dmg" length="31955448" type="application/octet-stream" sparkle:edSignature="bOuxE023ukJl1NqkalRzZr0yDYTz6HEtzjegt2mPaQNn0hawI4fCpw1zfE7y3MqB2PtuYqSDT6sY6eNKKhR/Aw=="/>
-        </item>
-        <item>
-            <title>0.26.0</title>
-            <pubDate>Wed, 02 Dec 2026 20:16:23 +0200</pubDate>
-            <sparkle:version>0.26.0</sparkle:version>
-            <sparkle:shortVersionString>0.26.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## [0.26.0](https://github.com/postalsys/inbox-classic/compare/v0.25.0...v0.26.0) (2026-12-02)
-
-### Adding a large account
-
-* A new account shows its folders within seconds, and its Inbox appears in All Inboxes straight away.
-* While an account's messages download for the first time, the list says how far it is ("Downloading messages: 1,240 of 35,227", newest first, usable at once), the folder being downloaded is marked in the folder list, and the status bar shows the account's progress. Removing an account stops its download at once.
-
-### Settings sync
-
-* The order of your accounts in All Inboxes and the order of your rules now carry over to your other computers. Moves made on two computers are both kept.
-
-### Fixes
-
-* Windows: the reading pane no longer goes blank when you open the details of a message that is filed in another folder, such as your own reply in Sent Items. The same fix applies on the Mac and Linux.
-* Windows: Options no longer goes blank when the mouse moves over it, in light and dark mode.
-* Windows: a message's text no longer draws over the status bar, and it comes to rest in place after scrolling.
-* Windows: the empty gray band under the message list is gone.
-* Linux: the selected message stays in view after the list reloads.
-]]></description>
-            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.26.0/InboxClassic.dmg" length="31941716" type="application/octet-stream" sparkle:edSignature="L6mOWCjqzev4dUdnNZL43aKRbmSkl5Y9lqpbC48LraO/xPekVWtelCwyYeY2DElleFf5/Meb2/bRHx4QAkqoBQ=="/>
         </item>
     </channel>
 </rss>

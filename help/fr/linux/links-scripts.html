@@ -105,13 +105,13 @@
 <ul>
     <li><b>Les scripts</b> des messages ne s'exécutent jamais. Inbox Classic nettoie chaque message avant de l'afficher, sans exécuter le code provenant du message.</li>
     <li><b>Les liens</b> vers des pages web s’ouvrent dans votre navigateur. Les liens de messagerie peuvent ouvrir un nouveau message dans Inbox Classic. Un message ne peut pas ouvrir une page ou une fenêtre de lui-même.</li>
-    <li><b>Les pièces jointes</b> peuvent être enregistrées ou ouvertes, à votre demande, dans une application externe. Inbox Classic retire de leurs noms les caractères dangereux ou trompeurs avant l’enregistrement.</li>
+    <li><b>Les pièces jointes</b> peuvent être enregistrées ou ouvertes, à votre demande, dans une application externe. Inbox Classic enregistre d’abord une copie temporaire et bloque l’ouverture des formats exécutables reconnus. Il retire les caractères dangereux ou trompeurs des noms avant l’enregistrement.</li>
     <li><b>Le désabonnement</b> vous demande d'abord confirmation, et indique ce qu'il va faire.</li>
 </ul>
 <aside class="warning">Avant de taper un mot de passe sur une page atteinte depuis un message, vérifiez l'adresse dans votre navigateur. Un message peut afficher une adresse et mener vers une autre.</aside>
 <p>Quand vous écrivez un message, la barre d'état indique où mène le lien sous le curseur, pour que vous puissiez le vérifier avant l'envoi.</p>
 <p>Un code de connexion n’est proposé que si votre fournisseur de messagerie confirme une signature du domaine associé au code ou d’un domaine parent. Cela ne prouve ni l’identité d’une personne ni la fiabilité du contenu. Voir <a href="sign-in-codes.html">Codes de connexion</a>.</p>
-<p>Inbox Classic convertit les images incorporées en images statiques avant de les transmettre au composant d’affichage. Il n’utilise pas les polices jointes aux messages. Les images distantes que vous autorisez sont affichées par la vue web.</p>
+<p>Les images incorporées à un message et les images distantes que vous autorisez sont converties en images statiques avant leur affichage. Les polices fournies par le message ne sont pas utilisées.</p>
 <nav class="related"><a href="pictures-tracking.html">Images et pistage</a> <a href="attachments.html">Pièces jointes</a> <a href="data-storage.html">Où sont conservés votre courrier et vos mots de passe</a></nav>
 </main></div>
 </body>
