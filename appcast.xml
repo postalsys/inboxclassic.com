@@ -3,6 +3,22 @@
     <channel>
         <title>Inbox Classic</title>
         <item>
+            <title>0.28.1</title>
+            <pubDate>Mon, 07 Dec 2026 15:00:19 +0200</pubDate>
+            <sparkle:version>0.28.1</sparkle:version>
+            <sparkle:shortVersionString>0.28.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## [0.28.1](https://github.com/postalsys/inbox-classic/compare/v0.28.0...v0.28.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **html:** a blocked picture is a quiet box with its alt text, not a broken one ([f9696ba](https://github.com/postalsys/inbox-classic/commit/f9696bae793c1e23adbb3bca9863c7fac9f89825))
+]]></description>
+            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.28.1/InboxClassic.dmg" length="32045197" type="application/octet-stream" sparkle:edSignature="IZgpW/KTZuN4Y9Dq6rUnynjc1WUXK5d8V5GjlLmqEEX8y/lYCU1mVSm+EycfocS7doF86JTd35UVgaVXHv/ZCQ=="/>
+        </item>
+        <item>
             <title>0.28.0</title>
             <pubDate>Mon, 07 Dec 2026 08:06:56 +0200</pubDate>
             <sparkle:version>0.28.0</sparkle:version>
@@ -48,32 +64,6 @@
 
 ]]></description>
             <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.27.1/InboxClassic.dmg" length="31955113" type="application/octet-stream" sparkle:edSignature="fad3ECEmOTWZlaFcw6Rtj+8UXunhmrhsgOg6u9oO5LKONU1scIyLpp052LjU9E/1PmuMk7Eo6zFBenc8EPSZBQ=="/>
-        </item>
-        <item>
-            <title>0.27.0</title>
-            <pubDate>Sun, 06 Dec 2026 14:23:25 +0200</pubDate>
-            <sparkle:version>0.27.0</sparkle:version>
-            <sparkle:shortVersionString>0.27.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## [0.27.0](https://github.com/postalsys/inbox-classic/compare/v0.26.0...v0.27.0) (2026-12-06)
-
-
-### Features
-
-* choose light, dark or the system's appearance in Settings: Options (Windows), Settings (Mac) and Preferences (Linux) each have an Appearance choice that overrides the system's mode, applied at once ([632f363](https://github.com/postalsys/inbox-classic/commit/632f363c17aeffb7782b950c83582a849eb7869b))
-
-
-### Bug Fixes
-
-* **core:** a message unread only leaves out takes no other row ([40dbf31](https://github.com/postalsys/inbox-classic/commit/40dbf314eab197fda8e6e43d679d004aae06fe7d))
-* **i18n:** review appearance settings and help in all languages ([d8868ce](https://github.com/postalsys/inbox-classic/commit/d8868cedaa43ec5e872ff12c13959f764c0df2cb))
-* **windows:** a reused message body shows its WebView2 again ([3029050](https://github.com/postalsys/inbox-classic/commit/3029050918d687c5e26665f8c7b6f434182464c4))
-* **windows:** one WebView2 environment for every web view ([3b4fd73](https://github.com/postalsys/inbox-classic/commit/3b4fd73713c475b2e5256fb7c16dcbf2f8ad8098))
-* **windows:** show and hide the stack's WebView2s after the stack changed, so the app no longer crashes when it reuses a message body ([8f03e5c](https://github.com/postalsys/inbox-classic/commit/8f03e5c67e3f5b44e42068ce290c58d37f5f101c))
-
-]]></description>
-            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.27.0/InboxClassic.dmg" length="31955448" type="application/octet-stream" sparkle:edSignature="bOuxE023ukJl1NqkalRzZr0yDYTz6HEtzjegt2mPaQNn0hawI4fCpw1zfE7y3MqB2PtuYqSDT6sY6eNKKhR/Aw=="/>
         </item>
     </channel>
 </rss>
