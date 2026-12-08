@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Исследование частей сообщения</title>
+<style>body{margin:16px 24px;line-height:1.5}body>:not(.web),main{max-width:42em}h1{font-size:1.6em;margin:0 0 4px}h2{font-size:1.2em;margin:1.4em 0 .4em}p.summary{font-size:1.05em;opacity:.8;margin-top:0}ol,ul{padding-left:1.6em}li{margin:.3em 0}table{border-collapse:collapse;margin:.6em 0}th,td{text-align:left;padding:4px 12px 4px 0;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);vertical-align:top}kbd{font-size:.9em;border:1px solid color-mix(in srgb,currentColor 35%,transparent);border-bottom-width:2px;border-radius:4px;padding:0 4px;white-space:nowrap}aside{padding:8px 12px;margin:.8em 0}.side a[aria-current]{font-weight:700;text-decoration:none}aside.warning{border-left:4px solid #c60}img.picture{max-width:100%;height:auto;margin:.6em 0;border:1px solid color-mix(in srgb,currentColor 18%,transparent)}nav.related{margin-top:1.6em;padding-top:.6em;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}nav.related a{margin-right:1.2em}p.home{margin:0 0 1em;font-size:.9em}header.bar{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;max-width:none;padding:0 0 12px;margin:0 0 20px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent)}header.bar .brand{font-weight:700;text-decoration:none;margin-right:auto}header.bar a,header.bar b{margin-right:10px}.web{display:flex;gap:32px}.web .side{flex:0 0 240px;font-size:.92em}.web .side ul{padding-left:1.1em}.web main{flex:1;min-width:0}@media(max-width:700px){.web{display:block}.web .side{display:none}}:root{color-scheme:light dark}body{font:10pt Tahoma,Arial,sans-serif;color:#000;background:#fff}h1,h2{color:#036}h2{border-bottom:1px solid #9ab}a{color:#03c}aside.note,aside.warning{background:#ffffe1;border:1px solid #c9c9a0}kbd{background:#f4f4f4;border-color:#999}@media(prefers-color-scheme:dark){body{color:#e3e3e6;background:#1e1f22}h1,h2{color:#a8c7fa}h2{border-bottom-color:#45464b}a{color:#8ab4f8}aside.note,aside.warning{background:#2a2b2f;border-color:#45464b}kbd{background:#2a2b2f;border-color:#77787d}}body.windows,body.mac,body.linux{font:16px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;margin:0;background:#f7f7fb;color:#1f2330}header.bar{max-width:1180px;margin:0 auto;padding:14px 24px;border-bottom:1px solid #e3e3ee}header.bar .brand{color:#3d4aa8;font-size:1.1em}header.bar a{color:#3d4aa8}.web{max-width:1180px;margin:0 auto;padding:24px}.web main{background:#fff;border-radius:12px;padding:28px 36px;box-shadow:0 1px 3px rgba(20,20,60,.08)}.web .side{position:sticky;top:16px;align-self:flex-start;max-height:calc(100vh - 32px);overflow:auto}.web .side a{color:#30395e;text-decoration:none}.web .side a:hover,.web main a{color:#3d4aa8}h1,h2{color:#1f2330}h2{border-bottom:none}aside.note,aside.warning{background:#f1f2fb;border:1px solid #e0e2f5;border-radius:10px}@media(prefers-color-scheme:dark){body.windows,body.mac,body.linux{background:#14151c;color:#e6e7ef}.web main{background:#1d1f29;box-shadow:none}header.bar{border-color:#2c2f3d}.web .side a{color:#c5c9e6}h1,h2{color:#e6e7ef}aside.note,aside.warning{background:#232637;border-color:#30344a}header.bar a,header.bar .brand,.web main a,.web .side a:hover{color:#9aa6ff}}</style>
+</head>
+<body class="windows">
+<header class="bar"><a class="brand" href="/">Inbox Classic</a><span class="platforms"><b>Windows</b> <a href="../mac/inspect-message.html">Mac</a> <a href="../linux/inspect-message.html">Linux</a></span><span class="languages"><a href="../../en/windows/inspect-message.html" hreflang="en">English</a> <a href="../../id/windows/inspect-message.html" hreflang="id">Bahasa Indonesia</a> <a href="../../ca/windows/inspect-message.html" hreflang="ca">Català</a> <a href="../../cs/windows/inspect-message.html" hreflang="cs">Čeština</a> <a href="../../da/windows/inspect-message.html" hreflang="da">Dansk</a> <a href="../../de/windows/inspect-message.html" hreflang="de">Deutsch</a> <a href="../../et/windows/inspect-message.html" hreflang="et">Eesti</a> <a href="../../es/windows/inspect-message.html" hreflang="es">Español</a> <a href="../../fr/windows/inspect-message.html" hreflang="fr">Français</a> <a href="../../hr/windows/inspect-message.html" hreflang="hr">Hrvatski</a> <a href="../../it/windows/inspect-message.html" hreflang="it">Italiano</a> <a href="../../lv/windows/inspect-message.html" hreflang="lv">Latviešu</a> <a href="../../lt/windows/inspect-message.html" hreflang="lt">Lietuvių</a> <a href="../../hu/windows/inspect-message.html" hreflang="hu">Magyar</a> <a href="../../nl/windows/inspect-message.html" hreflang="nl">Nederlands</a> <a href="../../nb/windows/inspect-message.html" hreflang="nb">Norsk bokmål</a> <a href="../../pl/windows/inspect-message.html" hreflang="pl">Polski</a> <a href="../../pt-BR/windows/inspect-message.html" hreflang="pt-BR">Português (Brasil)</a> <a href="../../pt/windows/inspect-message.html" hreflang="pt">Português (Portugal)</a> <a href="../../ro/windows/inspect-message.html" hreflang="ro">Română</a> <a href="../../sk/windows/inspect-message.html" hreflang="sk">Slovenčina</a> <a href="../../sl/windows/inspect-message.html" hreflang="sl">Slovenščina</a> <a href="../../sr-Latn/windows/inspect-message.html" hreflang="sr-Latn">Srpski</a> <a href="../../fi/windows/inspect-message.html" hreflang="fi">Suomi</a> <a href="../../sv/windows/inspect-message.html" hreflang="sv">Svenska</a> <a href="../../vi/windows/inspect-message.html" hreflang="vi">Tiếng Việt</a> <a href="../../tr/windows/inspect-message.html" hreflang="tr">Türkçe</a> <a href="../../el/windows/inspect-message.html" hreflang="el">Ελληνικά</a> <a href="../../bg/windows/inspect-message.html" hreflang="bg">Български</a> <b>Русский</b> <a href="../../uk/windows/inspect-message.html" hreflang="uk">Українська</a> <a href="../../ja/windows/inspect-message.html" hreflang="ja">日本語</a> <a href="../../zh-Hans/windows/inspect-message.html" hreflang="zh-Hans">简体中文</a> <a href="../../zh-Hant/windows/inspect-message.html" hreflang="zh-Hant">繁體中文</a> <a href="../../ko/windows/inspect-message.html" hreflang="ko">한국어</a></span></header>
+<div class="web"><nav class="side"><nav class="contents">
+<h2>Начало работы</h2>
+<ul>
+<li><a href="add-account.html">Добавление учетной записи почты</a></li>
+<li><a href="gmail-outlook.html">Gmail и Outlook.com</a></li>
+<li><a href="main-window.html">Главное окно</a></li>
+<li><a href="layouts.html">Макеты</a></li>
+</ul>
+<h2>Повседневные задачи</h2>
+<ul>
+<li><a href="read-messages.html">Чтение сообщений</a></li>
+<li><a href="find-messages.html">Поиск сообщений</a></li>
+<li><a href="conversations.html">Беседы</a></li>
+<li><a href="organize-mail.html">Флажки, архив и перемещение сообщений</a></li>
+<li><a href="message-rules.html">Сортировка новой почты с помощью правил</a></li>
+<li><a href="delete-and-undo.html">Удаление сообщений и отмена</a></li>
+<li><a href="folders.html">Работа с папками</a></li>
+<li><a href="write-message.html">Создание сообщения</a></li>
+<li><a href="reply-forward.html">Ответ и пересылка</a></li>
+<li><a href="attachments.html">Вложения</a></li>
+<li><a href="drafts-outbox.html">Черновики и папка «Исходящие»</a></li>
+<li><a href="signatures.html">Текстовые подписи</a></li>
+<li><a href="address-book.html">Адресная книга</a></li>
+<li><a href="save-print-import.html">Сохранение, печать и импорт сообщений</a></li>
+<li><a href="new-mail.html">Получение новой почты</a></li>
+</ul>
+<h2>Работа с несколькими учетными записями</h2>
+<ul>
+<li><a href="all-inboxes.html">Все входящие</a></li>
+<li><a href="manage-accounts.html">Настройка, порядок и удаление учетных записей</a></li>
+<li><a href="sync.html">Синхронизация компьютеров</a></li>
+<li><a href="move-computer.html">Перенос на другой компьютер</a></li>
+</ul>
+<h2>Особенности сообщений</h2>
+<ul>
+<li><a href="sign-in-codes.html">Коды для входа</a></li>
+<li><a href="reactions.html">Реакции эмодзи</a></li>
+<li><a href="delivery-problems.html">Недоставленные сообщения</a></li>
+<li><a href="invitations.html">Приглашения на события</a></li>
+<li><a href="unsubscribe.html">Отписка от рассылки</a></li>
+<li><a href="brand-logos.html">Логотипы брендов</a></li>
+</ul>
+<h2>Зашифрованная и подписанная почта</h2>
+<ul>
+<li><a href="encrypted-and-signed-mail.html">Зашифрованная и подписанная почта</a></li>
+<li><a href="sign-and-encrypt.html">Подпись и шифрование сообщения</a></li>
+<li><a href="encryption-keys.html">Ключи шифрования</a></li>
+<li><a href="verify-a-key.html">Проверка ключа контакта</a></li>
+</ul>
+<h2>Параметры</h2>
+<ul>
+<li><a href="options-language.html">Настройки</a></li>
+<li><a href="download-ahead.html">Предварительная загрузка сообщений</a></li>
+<li><a href="account-security.html">Параметры безопасности учетной записи</a></li>
+<li><a href="default-mail-program.html">Inbox Classic как почтовая программа по умолчанию</a></li>
+<li><a href="updates.html">Обновление Inbox Classic</a></li>
+</ul>
+<h2>ИИ-агенты</h2>
+<ul>
+<li><a href="agents-connect.html">Подключение ИИ-агента</a></li>
+<li><a href="agents-permissions.html">Что разрешено агенту</a></li>
+<li><a href="agents-sending.html">Когда агент отправляет почту</a></li>
+</ul>
+<h2>Справочник</h2>
+<ul>
+<li><a href="keyboard-shortcuts.html">Сочетания клавиш</a></li>
+<li><a href="search-words.html">Поисковые операторы</a></li>
+</ul>
+<h2>Устранение неполадок</h2>
+<ul>
+<li><a href="password-not-accepted.html">Вход и доступ к почтовому ящику</a></li>
+<li><a href="certificate-errors.html">Ошибки сертификата</a></li>
+<li><a href="encryption-errors.html">Ошибки шифрования</a></li>
+<li><a href="no-connection.html">Inbox Classic не может подключиться</a></li>
+<li><a href="message-not-shown.html">Сообщение не показывается</a></li>
+</ul>
+<h2>Конфиденциальность и безопасность</h2>
+<ul>
+<li><a href="pictures-tracking.html">Изображения и отслеживание</a></li>
+<li><a href="links-scripts.html">Ссылки, скрипты и вложения</a></li>
+<li><a href="data-storage.html">Где хранятся почта и пароли</a></li>
+<li><a href="connections.html">Подключения Inbox Classic</a></li>
+<li><a href="removing.html">Удаление Inbox Classic</a></li>
+</ul>
+<h2>Дополнительно</h2>
+<ul>
+<li><a href="inspect-message.html" aria-current="page">Исследование частей сообщения</a></li>
+<li><a href="sign-in-apps.html">Приложения для входа</a></li>
+<li><a href="command-line.html">Параметры командной строки</a></li>
+</ul>
+</nav>
+</nav><main>
+<h1>Исследование частей сообщения</h1>
+<p class="summary">Изучите части сообщения, заголовки, исходный текст и структуру с сервера, чтобы найти возможные проблемы.</p>
+<p>Чтобы исследовать выделенное сообщение, выберите <b>Сообщение</b> &gt; <b>Дополнительно</b> &gt; <b>Исследовать сообщение</b> (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>I</kbd>). Это же подменю есть в контекстном меню сообщения. Откроется окно «Инспектор сообщений» с тремя вкладками:</p>
+<ul>
+    <li><b>Структура</b>: все части в виде дерева, с номером части в IMAP, типом, кодировкой, размером, именем файла и Content-ID. <b>Дерево</b> показывает части копии на этом компьютере; вложенные сообщения без кодирования передачи тоже можно раскрыть. Режим <b>С сервера</b> показывает собственный BODYSTRUCTURE сервера, по одной части в строке. Параметр <b>Подсказки</b> добавляет названия полей; кнопка <b>Копировать BODYSTRUCTURE</b> копирует структуру без этих названий.</li>
+    <li><b>Заголовки</b>: заголовки выбранной части, у каждого номер его строки в сообщении.</li>
+    <li><b>Исходный текст</b>: исходный текст сообщения, до 4 МиБ; видимые строки выбранной части выделены. Команда <b>Вид</b> &gt; <b>Исходный текст сообщения</b> открывает эту вкладку.</li>
+</ul>
+<p>Часть, выбранная на любой вкладке, выбирается и на остальных. Под вкладками можно скопировать IMAP-имена выбранной части и готовую команду <code>UID FETCH</code>. Режим <b>Как есть</b> показывает ее содержимое в отправленном виде, режим <b>Декодировано</b> в декодированном: текст в его кодировке, все остальное в шестнадцатеричном виде. Ничего не отображается как веб-страница. Кнопка <b>Сохранить часть как</b> сохраняет часть целиком в файл, при необходимости снимая кодирование передачи.</p>
+<h2>Проблемы</h2>
+<p>Часть с проблемой отмечена в дереве, а кнопка проблем над ним перечисляет их все. Инспектор сообщений находит строки длиннее 998 байт, отсутствующие разделители (boundary), данные 8-bit с пометкой 7bit, ссылки <code>cid:</code>, которым не соответствует ни одна часть, и части, в которых BODYSTRUCTURE сервера расходится с копией на этом компьютере. Замечание содержит полезную информацию, но не означает ошибку.</p>
+<h2>Другие дополнительные команды</h2>
+<table>
+    <tr><th>Команда</th><th>Действие</th></tr>
+    <tr><td><b>Копировать BODYSTRUCTURE</b></td><td>Копирует BODYSTRUCTURE сообщения с сервера одной строкой</td></tr>
+    <tr><td><b>Копировать расположение сообщения</b></td><td>Копирует расположение сообщения на сервере в виде IMAP URL (RFC 5092)</td></tr>
+    <tr><td><b>Загрузить сообщение заново</b></td><td>Удаляет локальную копию и запрашивает повторную загрузку с сервера</td></tr>
+</table>
+<nav class="related"><a href="save-print-import.html">Сохранение, печать и импорт сообщений</a> <a href="message-not-shown.html">Сообщение не показывается</a> <a href="data-storage.html">Где хранятся почта и пароли</a></nav>
+</main></div>
+</body>
+</html>

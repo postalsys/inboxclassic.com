@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>메시지 부분 검사</title>
+<style>body{margin:16px 24px;line-height:1.5}body>:not(.web),main{max-width:42em}h1{font-size:1.6em;margin:0 0 4px}h2{font-size:1.2em;margin:1.4em 0 .4em}p.summary{font-size:1.05em;opacity:.8;margin-top:0}ol,ul{padding-left:1.6em}li{margin:.3em 0}table{border-collapse:collapse;margin:.6em 0}th,td{text-align:left;padding:4px 12px 4px 0;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);vertical-align:top}kbd{font-size:.9em;border:1px solid color-mix(in srgb,currentColor 35%,transparent);border-bottom-width:2px;border-radius:4px;padding:0 4px;white-space:nowrap}aside{padding:8px 12px;margin:.8em 0}.side a[aria-current]{font-weight:700;text-decoration:none}aside.warning{border-left:4px solid #c60}img.picture{max-width:100%;height:auto;margin:.6em 0;border:1px solid color-mix(in srgb,currentColor 18%,transparent)}nav.related{margin-top:1.6em;padding-top:.6em;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}nav.related a{margin-right:1.2em}p.home{margin:0 0 1em;font-size:.9em}header.bar{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;max-width:none;padding:0 0 12px;margin:0 0 20px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent)}header.bar .brand{font-weight:700;text-decoration:none;margin-right:auto}header.bar a,header.bar b{margin-right:10px}.web{display:flex;gap:32px}.web .side{flex:0 0 240px;font-size:.92em}.web .side ul{padding-left:1.1em}.web main{flex:1;min-width:0}@media(max-width:700px){.web{display:block}.web .side{display:none}}:root{color-scheme:light dark}body{font:13px -apple-system,BlinkMacSystemFont,sans-serif;color:CanvasText;background:Canvas}a{color:LinkText}aside.note,aside.warning{background:color-mix(in srgb,CanvasText 6%,Canvas);border-radius:8px}kbd{font-family:-apple-system,sans-serif}body.windows,body.mac,body.linux{font:16px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;margin:0;background:#f7f7fb;color:#1f2330}header.bar{max-width:1180px;margin:0 auto;padding:14px 24px;border-bottom:1px solid #e3e3ee}header.bar .brand{color:#3d4aa8;font-size:1.1em}header.bar a{color:#3d4aa8}.web{max-width:1180px;margin:0 auto;padding:24px}.web main{background:#fff;border-radius:12px;padding:28px 36px;box-shadow:0 1px 3px rgba(20,20,60,.08)}.web .side{position:sticky;top:16px;align-self:flex-start;max-height:calc(100vh - 32px);overflow:auto}.web .side a{color:#30395e;text-decoration:none}.web .side a:hover,.web main a{color:#3d4aa8}h1,h2{color:#1f2330}h2{border-bottom:none}aside.note,aside.warning{background:#f1f2fb;border:1px solid #e0e2f5;border-radius:10px}@media(prefers-color-scheme:dark){body.windows,body.mac,body.linux{background:#14151c;color:#e6e7ef}.web main{background:#1d1f29;box-shadow:none}header.bar{border-color:#2c2f3d}.web .side a{color:#c5c9e6}h1,h2{color:#e6e7ef}aside.note,aside.warning{background:#232637;border-color:#30344a}header.bar a,header.bar .brand,.web main a,.web .side a:hover{color:#9aa6ff}}</style>
+</head>
+<body class="mac">
+<header class="bar"><a class="brand" href="/">Inbox Classic</a><span class="platforms"><a href="../windows/inspect-message.html">Windows</a> <b>Mac</b> <a href="../linux/inspect-message.html">Linux</a></span><span class="languages"><a href="../../en/mac/inspect-message.html" hreflang="en">English</a> <a href="../../id/mac/inspect-message.html" hreflang="id">Bahasa Indonesia</a> <a href="../../ca/mac/inspect-message.html" hreflang="ca">Català</a> <a href="../../cs/mac/inspect-message.html" hreflang="cs">Čeština</a> <a href="../../da/mac/inspect-message.html" hreflang="da">Dansk</a> <a href="../../de/mac/inspect-message.html" hreflang="de">Deutsch</a> <a href="../../et/mac/inspect-message.html" hreflang="et">Eesti</a> <a href="../../es/mac/inspect-message.html" hreflang="es">Español</a> <a href="../../fr/mac/inspect-message.html" hreflang="fr">Français</a> <a href="../../hr/mac/inspect-message.html" hreflang="hr">Hrvatski</a> <a href="../../it/mac/inspect-message.html" hreflang="it">Italiano</a> <a href="../../lv/mac/inspect-message.html" hreflang="lv">Latviešu</a> <a href="../../lt/mac/inspect-message.html" hreflang="lt">Lietuvių</a> <a href="../../hu/mac/inspect-message.html" hreflang="hu">Magyar</a> <a href="../../nl/mac/inspect-message.html" hreflang="nl">Nederlands</a> <a href="../../nb/mac/inspect-message.html" hreflang="nb">Norsk bokmål</a> <a href="../../pl/mac/inspect-message.html" hreflang="pl">Polski</a> <a href="../../pt-BR/mac/inspect-message.html" hreflang="pt-BR">Português (Brasil)</a> <a href="../../pt/mac/inspect-message.html" hreflang="pt">Português (Portugal)</a> <a href="../../ro/mac/inspect-message.html" hreflang="ro">Română</a> <a href="../../sk/mac/inspect-message.html" hreflang="sk">Slovenčina</a> <a href="../../sl/mac/inspect-message.html" hreflang="sl">Slovenščina</a> <a href="../../sr-Latn/mac/inspect-message.html" hreflang="sr-Latn">Srpski</a> <a href="../../fi/mac/inspect-message.html" hreflang="fi">Suomi</a> <a href="../../sv/mac/inspect-message.html" hreflang="sv">Svenska</a> <a href="../../vi/mac/inspect-message.html" hreflang="vi">Tiếng Việt</a> <a href="../../tr/mac/inspect-message.html" hreflang="tr">Türkçe</a> <a href="../../el/mac/inspect-message.html" hreflang="el">Ελληνικά</a> <a href="../../bg/mac/inspect-message.html" hreflang="bg">Български</a> <a href="../../ru/mac/inspect-message.html" hreflang="ru">Русский</a> <a href="../../uk/mac/inspect-message.html" hreflang="uk">Українська</a> <a href="../../ja/mac/inspect-message.html" hreflang="ja">日本語</a> <a href="../../zh-Hans/mac/inspect-message.html" hreflang="zh-Hans">简体中文</a> <a href="../../zh-Hant/mac/inspect-message.html" hreflang="zh-Hant">繁體中文</a> <b>한국어</b></span></header>
+<div class="web"><nav class="side"><nav class="contents">
+<h2>시작하기</h2>
+<ul>
+<li><a href="add-account.html">메일 계정 추가</a></li>
+<li><a href="gmail-outlook.html">Gmail 및 Outlook.com</a></li>
+<li><a href="main-window.html">기본 창</a></li>
+<li><a href="layouts.html">레이아웃</a></li>
+</ul>
+<h2>일상 작업</h2>
+<ul>
+<li><a href="read-messages.html">메시지 읽기</a></li>
+<li><a href="find-messages.html">메시지 찾기</a></li>
+<li><a href="conversations.html">대화</a></li>
+<li><a href="organize-mail.html">메시지에 플래그 지정, 보관 및 이동</a></li>
+<li><a href="message-rules.html">규칙으로 새 메일 정리</a></li>
+<li><a href="delete-and-undo.html">메시지 삭제 및 실행 취소</a></li>
+<li><a href="folders.html">폴더 작업</a></li>
+<li><a href="write-message.html">메시지 작성</a></li>
+<li><a href="reply-forward.html">회신 및 전달</a></li>
+<li><a href="attachments.html">첨부 파일</a></li>
+<li><a href="drafts-outbox.html">임시 보관함 및 보낼 편지함</a></li>
+<li><a href="signatures.html">서명</a></li>
+<li><a href="address-book.html">주소록</a></li>
+<li><a href="save-print-import.html">메시지 저장, 인쇄 및 가져오기</a></li>
+<li><a href="new-mail.html">새 메일 받기</a></li>
+</ul>
+<h2>여러 계정</h2>
+<ul>
+<li><a href="all-inboxes.html">모든 받은 편지함</a></li>
+<li><a href="manage-accounts.html">계정 변경, 정렬 및 제거</a></li>
+<li><a href="sync.html">컴퓨터 간 동기화</a></li>
+<li><a href="move-computer.html">다른 컴퓨터로 옮기기</a></li>
+</ul>
+<h2>메시지 기능</h2>
+<ul>
+<li><a href="sign-in-codes.html">로그인 코드</a></li>
+<li><a href="reactions.html">이모지 반응</a></li>
+<li><a href="delivery-problems.html">배달되지 않은 메시지</a></li>
+<li><a href="invitations.html">일정 초대</a></li>
+<li><a href="unsubscribe.html">메일링 리스트 구독 취소</a></li>
+<li><a href="brand-logos.html">브랜드 로고</a></li>
+</ul>
+<h2>암호화 및 서명된 메일</h2>
+<ul>
+<li><a href="encrypted-and-signed-mail.html">암호화 및 서명된 메일</a></li>
+<li><a href="sign-and-encrypt.html">메시지 서명 및 암호화</a></li>
+<li><a href="encryption-keys.html">암호화 키</a></li>
+<li><a href="verify-a-key.html">연락처의 키 소유자 확인</a></li>
+</ul>
+<h2>설정</h2>
+<ul>
+<li><a href="options-language.html">설정</a></li>
+<li><a href="download-ahead.html">미리 다운로드한 메시지</a></li>
+<li><a href="account-security.html">계정 보안 설정</a></li>
+<li><a href="default-mail-program.html">Inbox Classic을 메일 앱으로 사용</a></li>
+<li><a href="updates.html">Inbox Classic 업데이트</a></li>
+</ul>
+<h2>AI 에이전트</h2>
+<ul>
+<li><a href="agents-connect.html">AI 에이전트 연결</a></li>
+<li><a href="agents-permissions.html">에이전트에 허용하는 작업</a></li>
+<li><a href="agents-sending.html">에이전트가 메일을 보낼 때</a></li>
+</ul>
+<h2>참조 정보</h2>
+<ul>
+<li><a href="keyboard-shortcuts.html">바로 가기 키</a></li>
+<li><a href="search-words.html">검색어</a></li>
+</ul>
+<h2>문제 해결</h2>
+<ul>
+<li><a href="password-not-accepted.html">로그인 및 사서함 액세스</a></li>
+<li><a href="certificate-errors.html">인증서 오류</a></li>
+<li><a href="encryption-errors.html">암호화 오류</a></li>
+<li><a href="no-connection.html">Inbox Classic이 연결할 수 없음</a></li>
+<li><a href="message-not-shown.html">메시지가 표시되지 않음</a></li>
+</ul>
+<h2>개인 정보 및 보안</h2>
+<ul>
+<li><a href="pictures-tracking.html">그림과 추적</a></li>
+<li><a href="links-scripts.html">링크, 스크립트 및 첨부 파일</a></li>
+<li><a href="data-storage.html">메일과 암호가 저장되는 위치</a></li>
+<li><a href="connections.html">Inbox Classic이 만드는 연결</a></li>
+<li><a href="removing.html">Inbox Classic 제거</a></li>
+</ul>
+<h2>고급</h2>
+<ul>
+<li><a href="inspect-message.html" aria-current="page">메시지 부분 검사</a></li>
+<li><a href="sign-in-apps.html">로그인 앱</a></li>
+<li><a href="command-line.html">명령줄 옵션</a></li>
+</ul>
+</nav>
+</nav><main>
+<h1>메시지 부분 검사</h1>
+<p class="summary">메시지의 부분, 머리글, 원본, 서버 구조를 살펴보고 문제를 확인합니다.</p>
+<p>선택한 메시지를 검사하려면 <b>메시지</b> &gt; <b>고급</b> &gt; <b>메시지 검사</b>를 선택합니다(<kbd>⌥⌘I</kbd>). 메시지를 마우스 오른쪽 단추로 클릭할 때 나타나는 메뉴에도 같은 하위 메뉴가 있습니다. 메시지 검사기가 열리고 탭 세 개가 표시됩니다.</p>
+<ul>
+    <li><b>구조</b>: 모든 부분을 트리로 표시하고, 각 부분의 IMAP 부분 번호, 형식, 인코딩, 크기, 파일 이름, Content-ID를 보여 줍니다. <b>개요</b>는 이 컴퓨터에 있는 사본의 부분을 표시하며, 인코딩되지 않은 첨부 메시지도 펼쳐서 볼 수 있습니다. <b>서버</b>는 서버 자체의 BODYSTRUCTURE를 한 줄에 한 부분씩 표시합니다. <b>힌트</b>는 각 필드의 이름을 표시하고, <b>BODYSTRUCTURE 복사</b>는 이름 없이 복사합니다.</li>
+    <li><b>머리글</b>: 선택한 부분의 머리글을 메시지 안에서의 줄 번호와 함께 표시합니다.</li>
+    <li><b>원본</b>: 메시지 원본을 4MiB까지 표시하고, 선택한 부분 중 표시 범위 안의 줄을 강조 표시합니다. <b>보기</b> &gt; <b>메시지 원본</b>을 선택하면 이 탭이 열립니다.</li>
+</ul>
+<p>어느 탭에서든 부분을 선택하면 모든 탭에서 그 부분이 선택됩니다. 탭 아래에서는 선택한 부분의 IMAP 이름과 바로 쓸 수 있는 <code>UID FETCH</code> 명령을 복사할 수 있습니다. <b>원시</b>는 내용을 보낸 그대로 표시하고, <b>디코딩됨</b>은 디코딩하여 표시합니다. 텍스트는 해당 문자 집합으로, 그 밖의 내용은 16진수로 표시합니다. 어떤 내용도 웹 페이지로 표시되지 않습니다. <b>부분을 다른 이름으로 저장</b>은 부분 전체를 파일로 저장하며, 필요한 경우 전송 인코딩을 디코딩합니다.</p>
+<h2>문제</h2>
+<p>문제가 있는 부분은 개요에 표시되고, 그 위의 문제 단추를 누르면 모든 문제가 나열됩니다. 메시지 검사기는 998바이트 제한을 초과하는 줄, 누락된 경계, 7bit로 표시된 8-bit 데이터, 어느 부분과도 연결되지 않는 <code>cid:</code> 링크, 서버의 BODYSTRUCTURE가 이 컴퓨터의 사본과 다른 부분을 알려 줍니다. 참고 사항은 알아 두면 좋은 정보이며 오류는 아닙니다.</p>
+<h2>기타 고급 명령</h2>
+<table>
+    <tr><th>명령</th><th>기능</th></tr>
+    <tr><td><b>BODYSTRUCTURE 복사</b></td><td>서버에 있는 메시지의 BODYSTRUCTURE를 한 줄로 복사합니다</td></tr>
+    <tr><td><b>메시지 위치 복사</b></td><td>서버에서 메시지가 있는 위치를 IMAP URL(RFC 5092)로 복사합니다</td></tr>
+    <tr><td><b>메시지 다시 다운로드</b></td><td>로컬 사본을 버리고 서버에 다시 다운로드를 요청합니다</td></tr>
+</table>
+<nav class="related"><a href="save-print-import.html">메시지 저장, 인쇄 및 가져오기</a> <a href="message-not-shown.html">메시지가 표시되지 않음</a> <a href="data-storage.html">메일과 암호가 저장되는 위치</a></nav>
+</main></div>
+</body>
+</html>

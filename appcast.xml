@@ -3,6 +3,34 @@
     <channel>
         <title>Inbox Classic</title>
         <item>
+            <title>0.29.0</title>
+            <pubDate>Tue, 08 Dec 2026 12:28:11 +0200</pubDate>
+            <sparkle:version>0.29.0</sparkle:version>
+            <sparkle:shortVersionString>0.29.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## [0.29.0](https://github.com/postalsys/inbox-classic/compare/v0.28.1...v0.29.0) (2026-12-08)
+
+
+### Features
+
+* **Message > Advanced**, also on a message's right-click menu: Inspect Message (Ctrl+Alt+I, ⌥⌘I on the Mac), Copy BODYSTRUCTURE, Copy Message Location (an IMAP URL) and Download Message Again, on Windows, the Mac and Linux.
+* **Message Inspector**: every part of a message as a tree with its IMAP part number, type, encoding, size and file name, attached messages opened; the server's own BODYSTRUCTURE (Wire); the selected part's headers and its lines highlighted in the source; its content as sent or decoded, a ready UID FETCH command and Save Part As. Problems are marked on their parts: lines longer than mail allows, a missing boundary, 8-bit data marked 7bit, cid: links no part answers, and where the server's BODYSTRUCTURE disagrees with the downloaded copy. View > Message Source opens it on its Source tab.
+* **Message Properties** has a General tab again (sender, folder, size, files, signed or encrypted, sent and received) beside Details.
+
+
+### Performance Improvements
+
+* Show unread messages in a list grouped by conversation is fast on large folders again (about 1 second down to 0.15 seconds on 200,000 messages).
+
+
+### Bug Fixes
+
+* The homepage's Mac screenshots are sharp again.
+]]></description>
+            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.29.0/InboxClassic.dmg" length="32476282" type="application/octet-stream" sparkle:edSignature="dcW9wGkwgmM+kbnn4DnwGBBnBW5H2rQ32a2MYrVRO68zlbhQgcZjELcx+ixLCPA4nhtjZ/3vzRWzBHpWSVeVDw=="/>
+        </item>
+        <item>
             <title>0.28.1</title>
             <pubDate>Mon, 07 Dec 2026 15:00:19 +0200</pubDate>
             <sparkle:version>0.28.1</sparkle:version>
@@ -47,23 +75,6 @@
 * **net:** the review's findings on picture addresses and proxies ([35b492c](https://github.com/postalsys/inbox-classic/commit/35b492cc699539cb0437338089a5e080248d6490))
 ]]></description>
             <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.28.0/InboxClassic.dmg" length="32036228" type="application/octet-stream" sparkle:edSignature="A79l3k0I3q5j6zORsG9EDqUyoIZy40bcMlrLqUF8YRiBnNbN83aVGnAvnx3kcuwMCNJtMZ6fFvUx+F4vLtgWAg=="/>
-        </item>
-        <item>
-            <title>0.27.1</title>
-            <pubDate>Sun, 06 Dec 2026 18:57:41 +0200</pubDate>
-            <sparkle:version>0.27.1</sparkle:version>
-            <sparkle:shortVersionString>0.27.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## [0.27.1](https://github.com/postalsys/inbox-classic/compare/v0.27.0...v0.27.1) (2026-12-06)
-
-
-### Bug Fixes
-
-* **i18n:** the Appearance group in Options (Windows) and Preferences (Linux) is headed Light and Dark Mode, so the heading no longer repeats the Appearance field below it ([1783e77](https://github.com/postalsys/inbox-classic/commit/1783e77b53fcbade186433c853ce7ebd13c424e8))
-
-]]></description>
-            <enclosure url="https://github.com/postalsys/inbox-classic/releases/download/v0.27.1/InboxClassic.dmg" length="31955113" type="application/octet-stream" sparkle:edSignature="fad3ECEmOTWZlaFcw6Rtj+8UXunhmrhsgOg6u9oO5LKONU1scIyLpp052LjU9E/1PmuMk7Eo6zFBenc8EPSZBQ=="/>
         </item>
     </channel>
 </rss>

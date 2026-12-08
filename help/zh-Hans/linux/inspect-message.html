@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>检查邮件的各个部分</title>
+<style>body{margin:16px 24px;line-height:1.5}body>:not(.web),main{max-width:42em}h1{font-size:1.6em;margin:0 0 4px}h2{font-size:1.2em;margin:1.4em 0 .4em}p.summary{font-size:1.05em;opacity:.8;margin-top:0}ol,ul{padding-left:1.6em}li{margin:.3em 0}table{border-collapse:collapse;margin:.6em 0}th,td{text-align:left;padding:4px 12px 4px 0;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);vertical-align:top}kbd{font-size:.9em;border:1px solid color-mix(in srgb,currentColor 35%,transparent);border-bottom-width:2px;border-radius:4px;padding:0 4px;white-space:nowrap}aside{padding:8px 12px;margin:.8em 0}.side a[aria-current]{font-weight:700;text-decoration:none}aside.warning{border-left:4px solid #c60}img.picture{max-width:100%;height:auto;margin:.6em 0;border:1px solid color-mix(in srgb,currentColor 18%,transparent)}nav.related{margin-top:1.6em;padding-top:.6em;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}nav.related a{margin-right:1.2em}p.home{margin:0 0 1em;font-size:.9em}header.bar{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;max-width:none;padding:0 0 12px;margin:0 0 20px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent)}header.bar .brand{font-weight:700;text-decoration:none;margin-right:auto}header.bar a,header.bar b{margin-right:10px}.web{display:flex;gap:32px}.web .side{flex:0 0 240px;font-size:.92em}.web .side ul{padding-left:1.1em}.web main{flex:1;min-width:0}@media(max-width:700px){.web{display:block}.web .side{display:none}}:root{color-scheme:light dark}body{font:11pt system-ui,'Adwaita Sans',Cantarell,sans-serif;color:CanvasText;background:Canvas}a{color:#1c71d8}@media(prefers-color-scheme:dark){a{color:#78aeed}}aside.note,aside.warning{background:color-mix(in srgb,CanvasText 6%,Canvas);border-radius:12px}body.windows,body.mac,body.linux{font:16px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;margin:0;background:#f7f7fb;color:#1f2330}header.bar{max-width:1180px;margin:0 auto;padding:14px 24px;border-bottom:1px solid #e3e3ee}header.bar .brand{color:#3d4aa8;font-size:1.1em}header.bar a{color:#3d4aa8}.web{max-width:1180px;margin:0 auto;padding:24px}.web main{background:#fff;border-radius:12px;padding:28px 36px;box-shadow:0 1px 3px rgba(20,20,60,.08)}.web .side{position:sticky;top:16px;align-self:flex-start;max-height:calc(100vh - 32px);overflow:auto}.web .side a{color:#30395e;text-decoration:none}.web .side a:hover,.web main a{color:#3d4aa8}h1,h2{color:#1f2330}h2{border-bottom:none}aside.note,aside.warning{background:#f1f2fb;border:1px solid #e0e2f5;border-radius:10px}@media(prefers-color-scheme:dark){body.windows,body.mac,body.linux{background:#14151c;color:#e6e7ef}.web main{background:#1d1f29;box-shadow:none}header.bar{border-color:#2c2f3d}.web .side a{color:#c5c9e6}h1,h2{color:#e6e7ef}aside.note,aside.warning{background:#232637;border-color:#30344a}header.bar a,header.bar .brand,.web main a,.web .side a:hover{color:#9aa6ff}}</style>
+</head>
+<body class="linux">
+<header class="bar"><a class="brand" href="/">Inbox Classic</a><span class="platforms"><a href="../windows/inspect-message.html">Windows</a> <a href="../mac/inspect-message.html">Mac</a> <b>Linux</b></span><span class="languages"><a href="../../en/linux/inspect-message.html" hreflang="en">English</a> <a href="../../id/linux/inspect-message.html" hreflang="id">Bahasa Indonesia</a> <a href="../../ca/linux/inspect-message.html" hreflang="ca">Català</a> <a href="../../cs/linux/inspect-message.html" hreflang="cs">Čeština</a> <a href="../../da/linux/inspect-message.html" hreflang="da">Dansk</a> <a href="../../de/linux/inspect-message.html" hreflang="de">Deutsch</a> <a href="../../et/linux/inspect-message.html" hreflang="et">Eesti</a> <a href="../../es/linux/inspect-message.html" hreflang="es">Español</a> <a href="../../fr/linux/inspect-message.html" hreflang="fr">Français</a> <a href="../../hr/linux/inspect-message.html" hreflang="hr">Hrvatski</a> <a href="../../it/linux/inspect-message.html" hreflang="it">Italiano</a> <a href="../../lv/linux/inspect-message.html" hreflang="lv">Latviešu</a> <a href="../../lt/linux/inspect-message.html" hreflang="lt">Lietuvių</a> <a href="../../hu/linux/inspect-message.html" hreflang="hu">Magyar</a> <a href="../../nl/linux/inspect-message.html" hreflang="nl">Nederlands</a> <a href="../../nb/linux/inspect-message.html" hreflang="nb">Norsk bokmål</a> <a href="../../pl/linux/inspect-message.html" hreflang="pl">Polski</a> <a href="../../pt-BR/linux/inspect-message.html" hreflang="pt-BR">Português (Brasil)</a> <a href="../../pt/linux/inspect-message.html" hreflang="pt">Português (Portugal)</a> <a href="../../ro/linux/inspect-message.html" hreflang="ro">Română</a> <a href="../../sk/linux/inspect-message.html" hreflang="sk">Slovenčina</a> <a href="../../sl/linux/inspect-message.html" hreflang="sl">Slovenščina</a> <a href="../../sr-Latn/linux/inspect-message.html" hreflang="sr-Latn">Srpski</a> <a href="../../fi/linux/inspect-message.html" hreflang="fi">Suomi</a> <a href="../../sv/linux/inspect-message.html" hreflang="sv">Svenska</a> <a href="../../vi/linux/inspect-message.html" hreflang="vi">Tiếng Việt</a> <a href="../../tr/linux/inspect-message.html" hreflang="tr">Türkçe</a> <a href="../../el/linux/inspect-message.html" hreflang="el">Ελληνικά</a> <a href="../../bg/linux/inspect-message.html" hreflang="bg">Български</a> <a href="../../ru/linux/inspect-message.html" hreflang="ru">Русский</a> <a href="../../uk/linux/inspect-message.html" hreflang="uk">Українська</a> <a href="../../ja/linux/inspect-message.html" hreflang="ja">日本語</a> <b>简体中文</b> <a href="../../zh-Hant/linux/inspect-message.html" hreflang="zh-Hant">繁體中文</a> <a href="../../ko/linux/inspect-message.html" hreflang="ko">한국어</a></span></header>
+<div class="web"><nav class="side"><nav class="contents">
+<h2>入门</h2>
+<ul>
+<li><a href="add-account.html">添加邮件帐户</a></li>
+<li><a href="gmail-outlook.html">Gmail 和 Outlook.com</a></li>
+<li><a href="main-window.html">主窗口</a></li>
+<li><a href="layouts.html">布局</a></li>
+</ul>
+<h2>日常任务</h2>
+<ul>
+<li><a href="read-messages.html">阅读邮件</a></li>
+<li><a href="find-messages.html">查找邮件</a></li>
+<li><a href="conversations.html">对话</a></li>
+<li><a href="organize-mail.html">为邮件加标志、存档和移动邮件</a></li>
+<li><a href="message-rules.html">用规则整理新邮件</a></li>
+<li><a href="delete-and-undo.html">删除邮件和撤消</a></li>
+<li><a href="folders.html">使用文件夹</a></li>
+<li><a href="write-message.html">撰写邮件</a></li>
+<li><a href="reply-forward.html">答复和转发</a></li>
+<li><a href="attachments.html">附件</a></li>
+<li><a href="drafts-outbox.html">草稿和发件箱</a></li>
+<li><a href="signatures.html">签名</a></li>
+<li><a href="address-book.html">通讯簿</a></li>
+<li><a href="save-print-import.html">保存、打印和导入邮件</a></li>
+<li><a href="new-mail.html">接收新邮件</a></li>
+</ul>
+<h2>多个帐户</h2>
+<ul>
+<li><a href="all-inboxes.html">所有收件箱</a></li>
+<li><a href="manage-accounts.html">更改、排列和删除帐户</a></li>
+<li><a href="sync.html">同步您的计算机</a></li>
+<li><a href="move-computer.html">迁移到另一台计算机</a></li>
+</ul>
+<h2>邮件功能</h2>
+<ul>
+<li><a href="sign-in-codes.html">验证码</a></li>
+<li><a href="reactions.html">表情回应</a></li>
+<li><a href="delivery-problems.html">未投递的邮件</a></li>
+<li><a href="invitations.html">日历邀请</a></li>
+<li><a href="unsubscribe.html">退订邮件列表</a></li>
+<li><a href="brand-logos.html">品牌徽标</a></li>
+</ul>
+<h2>加密和签名邮件</h2>
+<ul>
+<li><a href="encrypted-and-signed-mail.html">加密邮件和签名邮件</a></li>
+<li><a href="sign-and-encrypt.html">对邮件签名和加密</a></li>
+<li><a href="encryption-keys.html">加密密钥</a></li>
+<li><a href="verify-a-key.html">验证联系人的密钥</a></li>
+</ul>
+<h2>设置</h2>
+<ul>
+<li><a href="options-language.html">设置</a></li>
+<li><a href="download-ahead.html">提前下载的邮件</a></li>
+<li><a href="account-security.html">帐户安全设置</a></li>
+<li><a href="default-mail-program.html">将 Inbox Classic 设为邮件应用</a></li>
+<li><a href="updates.html">更新 Inbox Classic</a></li>
+</ul>
+<h2>AI 代理</h2>
+<ul>
+<li><a href="agents-connect.html">连接 AI 代理</a></li>
+<li><a href="agents-permissions.html">代理可以做什么</a></li>
+<li><a href="agents-sending.html">AI 代理发送邮件时</a></li>
+</ul>
+<h2>参考</h2>
+<ul>
+<li><a href="keyboard-shortcuts.html">键盘快捷键</a></li>
+<li><a href="search-words.html">搜索词</a></li>
+</ul>
+<h2>疑难解答</h2>
+<ul>
+<li><a href="password-not-accepted.html">登录和邮箱访问</a></li>
+<li><a href="certificate-errors.html">证书错误</a></li>
+<li><a href="encryption-errors.html">加密错误</a></li>
+<li><a href="no-connection.html">Inbox Classic 无法连接</a></li>
+<li><a href="message-not-shown.html">邮件未显示</a></li>
+</ul>
+<h2>隐私和安全</h2>
+<ul>
+<li><a href="pictures-tracking.html">图片和跟踪</a></li>
+<li><a href="links-scripts.html">链接、脚本和附件</a></li>
+<li><a href="data-storage.html">邮件和密码的保存位置</a></li>
+<li><a href="connections.html">Inbox Classic 建立的连接</a></li>
+<li><a href="removing.html">删除 Inbox Classic</a></li>
+</ul>
+<h2>高级</h2>
+<ul>
+<li><a href="inspect-message.html" aria-current="page">检查邮件的各个部分</a></li>
+<li><a href="sign-in-apps.html">登录应用</a></li>
+<li><a href="command-line.html">命令行选项</a></li>
+</ul>
+</nav>
+</nav><main>
+<h1>检查邮件的各个部分</h1>
+<p class="summary">检查邮件的各个部分、标头、源文件和服务器结构，并查看是否存在问题。</p>
+<p>要检查所选邮件，请选择<b>邮件</b> &gt; <b>高级</b> &gt; <b>检查邮件</b>（<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>I</kbd>）。邮件的右键菜单中也有同一子菜单。邮件检查器打开后有三个选项卡：</p>
+<ul>
+    <li><b>结构</b>：以树形显示每个部分，包括其 IMAP 部分编号、类型、编码、大小、文件名和 Content-ID。<b>大纲</b>显示这台计算机上副本的各个部分，未经传输编码的附加邮件也可以展开。<b>服务器</b>显示服务器自己的 BODYSTRUCTURE，每行一个部分。<b>提示</b>标出每个字段的名称；<b>复制 BODYSTRUCTURE</b>复制时不带这些名称。</li>
+    <li><b>标头</b>：所选部分的标头，每个标头都附有它在邮件中的行号。</li>
+    <li><b>源文件</b>：邮件源文件，最多显示 4 MiB，所选部分中可见的行会突出显示。<b>查看</b> &gt; <b>邮件源文件</b>会打开此选项卡。</li>
+</ul>
+<p>在任一选项卡中选择一个部分，所有选项卡都会选中它。在选项卡下方，可以复制所选部分的 IMAP 名称和一条现成的 <code>UID FETCH</code> 命令。<b>原始</b>按发送时的原样显示其内容，<b>已解码</b>显示解码后的内容：文本按其字符集显示，其他内容以十六进制显示。任何内容都不会以网页形式显示。<b>将部分另存为</b>将整个部分保存为文件，并在适用时解码其传输编码。</p>
+<h2>问题</h2>
+<p>有问题的部分会在大纲中标出，大纲上方的问题按钮会列出所有问题。邮件检查器会报告超过 998 字节限制的行、缺少的边界、标记为 7bit 的 8-bit 数据、没有任何部分对应的 <code>cid:</code> 链接，以及服务器的 BODYSTRUCTURE 与这台计算机上的副本不一致的部分。提示值得了解，但并不是错误。</p>
+<h2>其他高级命令</h2>
+<table>
+    <tr><th>命令</th><th>作用</th></tr>
+    <tr><td><b>复制 BODYSTRUCTURE</b></td><td>以一行复制服务器上该邮件的 BODYSTRUCTURE</td></tr>
+    <tr><td><b>复制邮件位置</b></td><td>以 IMAP URL（RFC 5092）复制邮件在其服务器上的位置</td></tr>
+    <tr><td><b>重新下载邮件</b></td><td>删除本地副本，并请求从服务器重新下载</td></tr>
+</table>
+<nav class="related"><a href="save-print-import.html">保存、打印和导入邮件</a> <a href="message-not-shown.html">邮件未显示</a> <a href="data-storage.html">邮件和密码的保存位置</a></nav>
+</main></div>
+</body>
+</html>

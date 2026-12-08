@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Inspeccionar les parts d’un missatge</title>
+<style>body{margin:16px 24px;line-height:1.5}body>:not(.web),main{max-width:42em}h1{font-size:1.6em;margin:0 0 4px}h2{font-size:1.2em;margin:1.4em 0 .4em}p.summary{font-size:1.05em;opacity:.8;margin-top:0}ol,ul{padding-left:1.6em}li{margin:.3em 0}table{border-collapse:collapse;margin:.6em 0}th,td{text-align:left;padding:4px 12px 4px 0;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);vertical-align:top}kbd{font-size:.9em;border:1px solid color-mix(in srgb,currentColor 35%,transparent);border-bottom-width:2px;border-radius:4px;padding:0 4px;white-space:nowrap}aside{padding:8px 12px;margin:.8em 0}.side a[aria-current]{font-weight:700;text-decoration:none}aside.warning{border-left:4px solid #c60}img.picture{max-width:100%;height:auto;margin:.6em 0;border:1px solid color-mix(in srgb,currentColor 18%,transparent)}nav.related{margin-top:1.6em;padding-top:.6em;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}nav.related a{margin-right:1.2em}p.home{margin:0 0 1em;font-size:.9em}header.bar{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;max-width:none;padding:0 0 12px;margin:0 0 20px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent)}header.bar .brand{font-weight:700;text-decoration:none;margin-right:auto}header.bar a,header.bar b{margin-right:10px}.web{display:flex;gap:32px}.web .side{flex:0 0 240px;font-size:.92em}.web .side ul{padding-left:1.1em}.web main{flex:1;min-width:0}@media(max-width:700px){.web{display:block}.web .side{display:none}}:root{color-scheme:light dark}body{font:10pt Tahoma,Arial,sans-serif;color:#000;background:#fff}h1,h2{color:#036}h2{border-bottom:1px solid #9ab}a{color:#03c}aside.note,aside.warning{background:#ffffe1;border:1px solid #c9c9a0}kbd{background:#f4f4f4;border-color:#999}@media(prefers-color-scheme:dark){body{color:#e3e3e6;background:#1e1f22}h1,h2{color:#a8c7fa}h2{border-bottom-color:#45464b}a{color:#8ab4f8}aside.note,aside.warning{background:#2a2b2f;border-color:#45464b}kbd{background:#2a2b2f;border-color:#77787d}}body.windows,body.mac,body.linux{font:16px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;margin:0;background:#f7f7fb;color:#1f2330}header.bar{max-width:1180px;margin:0 auto;padding:14px 24px;border-bottom:1px solid #e3e3ee}header.bar .brand{color:#3d4aa8;font-size:1.1em}header.bar a{color:#3d4aa8}.web{max-width:1180px;margin:0 auto;padding:24px}.web main{background:#fff;border-radius:12px;padding:28px 36px;box-shadow:0 1px 3px rgba(20,20,60,.08)}.web .side{position:sticky;top:16px;align-self:flex-start;max-height:calc(100vh - 32px);overflow:auto}.web .side a{color:#30395e;text-decoration:none}.web .side a:hover,.web main a{color:#3d4aa8}h1,h2{color:#1f2330}h2{border-bottom:none}aside.note,aside.warning{background:#f1f2fb;border:1px solid #e0e2f5;border-radius:10px}@media(prefers-color-scheme:dark){body.windows,body.mac,body.linux{background:#14151c;color:#e6e7ef}.web main{background:#1d1f29;box-shadow:none}header.bar{border-color:#2c2f3d}.web .side a{color:#c5c9e6}h1,h2{color:#e6e7ef}aside.note,aside.warning{background:#232637;border-color:#30344a}header.bar a,header.bar .brand,.web main a,.web .side a:hover{color:#9aa6ff}}</style>
+</head>
+<body class="windows">
+<header class="bar"><a class="brand" href="/">Inbox Classic</a><span class="platforms"><b>Windows</b> <a href="../mac/inspect-message.html">Mac</a> <a href="../linux/inspect-message.html">Linux</a></span><span class="languages"><a href="../../en/windows/inspect-message.html" hreflang="en">English</a> <a href="../../id/windows/inspect-message.html" hreflang="id">Bahasa Indonesia</a> <b>Català</b> <a href="../../cs/windows/inspect-message.html" hreflang="cs">Čeština</a> <a href="../../da/windows/inspect-message.html" hreflang="da">Dansk</a> <a href="../../de/windows/inspect-message.html" hreflang="de">Deutsch</a> <a href="../../et/windows/inspect-message.html" hreflang="et">Eesti</a> <a href="../../es/windows/inspect-message.html" hreflang="es">Español</a> <a href="../../fr/windows/inspect-message.html" hreflang="fr">Français</a> <a href="../../hr/windows/inspect-message.html" hreflang="hr">Hrvatski</a> <a href="../../it/windows/inspect-message.html" hreflang="it">Italiano</a> <a href="../../lv/windows/inspect-message.html" hreflang="lv">Latviešu</a> <a href="../../lt/windows/inspect-message.html" hreflang="lt">Lietuvių</a> <a href="../../hu/windows/inspect-message.html" hreflang="hu">Magyar</a> <a href="../../nl/windows/inspect-message.html" hreflang="nl">Nederlands</a> <a href="../../nb/windows/inspect-message.html" hreflang="nb">Norsk bokmål</a> <a href="../../pl/windows/inspect-message.html" hreflang="pl">Polski</a> <a href="../../pt-BR/windows/inspect-message.html" hreflang="pt-BR">Português (Brasil)</a> <a href="../../pt/windows/inspect-message.html" hreflang="pt">Português (Portugal)</a> <a href="../../ro/windows/inspect-message.html" hreflang="ro">Română</a> <a href="../../sk/windows/inspect-message.html" hreflang="sk">Slovenčina</a> <a href="../../sl/windows/inspect-message.html" hreflang="sl">Slovenščina</a> <a href="../../sr-Latn/windows/inspect-message.html" hreflang="sr-Latn">Srpski</a> <a href="../../fi/windows/inspect-message.html" hreflang="fi">Suomi</a> <a href="../../sv/windows/inspect-message.html" hreflang="sv">Svenska</a> <a href="../../vi/windows/inspect-message.html" hreflang="vi">Tiếng Việt</a> <a href="../../tr/windows/inspect-message.html" hreflang="tr">Türkçe</a> <a href="../../el/windows/inspect-message.html" hreflang="el">Ελληνικά</a> <a href="../../bg/windows/inspect-message.html" hreflang="bg">Български</a> <a href="../../ru/windows/inspect-message.html" hreflang="ru">Русский</a> <a href="../../uk/windows/inspect-message.html" hreflang="uk">Українська</a> <a href="../../ja/windows/inspect-message.html" hreflang="ja">日本語</a> <a href="../../zh-Hans/windows/inspect-message.html" hreflang="zh-Hans">简体中文</a> <a href="../../zh-Hant/windows/inspect-message.html" hreflang="zh-Hant">繁體中文</a> <a href="../../ko/windows/inspect-message.html" hreflang="ko">한국어</a></span></header>
+<div class="web"><nav class="side"><nav class="contents">
+<h2>Primers passos</h2>
+<ul>
+<li><a href="add-account.html">Afegir un compte de correu</a></li>
+<li><a href="gmail-outlook.html">Gmail i Outlook.com</a></li>
+<li><a href="main-window.html">La finestra principal</a></li>
+<li><a href="layouts.html">Disposicions</a></li>
+</ul>
+<h2>Tasques habituals</h2>
+<ul>
+<li><a href="read-messages.html">Llegir missatges</a></li>
+<li><a href="find-messages.html">Cercar missatges</a></li>
+<li><a href="conversations.html">Converses</a></li>
+<li><a href="organize-mail.html">Marcar amb bandera, arxivar i moure missatges</a></li>
+<li><a href="message-rules.html">Organitzar el correu nou amb regles</a></li>
+<li><a href="delete-and-undo.html">Suprimir missatges i desfer</a></li>
+<li><a href="folders.html">Treballar amb carpetes</a></li>
+<li><a href="write-message.html">Escriure un missatge</a></li>
+<li><a href="reply-forward.html">Respondre i reenviar</a></li>
+<li><a href="attachments.html">Fitxers adjunts</a></li>
+<li><a href="drafts-outbox.html">Esborranys i la Safata de sortida</a></li>
+<li><a href="signatures.html">Signatures</a></li>
+<li><a href="address-book.html">La Llibreta d’adreces</a></li>
+<li><a href="save-print-import.html">Desar, imprimir i importar missatges</a></li>
+<li><a href="new-mail.html">Rebre correu nou</a></li>
+</ul>
+<h2>Diversos comptes</h2>
+<ul>
+<li><a href="all-inboxes.html">Totes les safates d’entrada</a></li>
+<li><a href="manage-accounts.html">Canviar, ordenar i suprimir comptes</a></li>
+<li><a href="sync.html">Sincronitzar els ordinadors</a></li>
+<li><a href="move-computer.html">Passar a un altre ordinador</a></li>
+</ul>
+<h2>Funcions dels missatges</h2>
+<ul>
+<li><a href="sign-in-codes.html">Codis d’inici de sessió</a></li>
+<li><a href="reactions.html">Reaccions amb emoji</a></li>
+<li><a href="delivery-problems.html">Missatges que no s’han lliurat</a></li>
+<li><a href="invitations.html">Invitacions de calendari</a></li>
+<li><a href="unsubscribe.html">Sortir d’una llista de correu</a></li>
+<li><a href="brand-logos.html">Logotips de marca</a></li>
+</ul>
+<h2>Correu xifrat i signat</h2>
+<ul>
+<li><a href="encrypted-and-signed-mail.html">Correu xifrat i signat</a></li>
+<li><a href="sign-and-encrypt.html">Signar i xifrar un missatge</a></li>
+<li><a href="encryption-keys.html">Claus de xifratge</a></li>
+<li><a href="verify-a-key.html">Verificar la clau d’un contacte</a></li>
+</ul>
+<h2>Configuració</h2>
+<ul>
+<li><a href="options-language.html">Configuració</a></li>
+<li><a href="download-ahead.html">Missatges baixats per endavant</a></li>
+<li><a href="account-security.html">Configuració de seguretat del compte</a></li>
+<li><a href="default-mail-program.html">Definir Inbox Classic com a aplicació de correu predeterminada</a></li>
+<li><a href="updates.html">Actualitzar Inbox Classic</a></li>
+</ul>
+<h2>Agents d’IA</h2>
+<ul>
+<li><a href="agents-connect.html">Connectar un agent d’IA</a></li>
+<li><a href="agents-permissions.html">Què pot fer un agent</a></li>
+<li><a href="agents-sending.html">Quan un agent envia correu</a></li>
+</ul>
+<h2>Referència</h2>
+<ul>
+<li><a href="keyboard-shortcuts.html">Dreceres de teclat</a></li>
+<li><a href="search-words.html">Operadors de cerca</a></li>
+</ul>
+<h2>Resolució de problemes</h2>
+<ul>
+<li><a href="password-not-accepted.html">Inici de sessió i accés a la bústia</a></li>
+<li><a href="certificate-errors.html">Errors de certificat</a></li>
+<li><a href="encryption-errors.html">Errors de xifratge</a></li>
+<li><a href="no-connection.html">Inbox Classic no es pot connectar</a></li>
+<li><a href="message-not-shown.html">No es mostra un missatge</a></li>
+</ul>
+<h2>Privadesa i seguretat</h2>
+<ul>
+<li><a href="pictures-tracking.html">Imatges i rastreig</a></li>
+<li><a href="links-scripts.html">Enllaços, scripts i fitxers adjunts</a></li>
+<li><a href="data-storage.html">On es guarden el correu i les contrasenyes</a></li>
+<li><a href="connections.html">Les connexions que fa Inbox Classic</a></li>
+<li><a href="removing.html">Desinstal·lar Inbox Classic</a></li>
+</ul>
+<h2>Avançat</h2>
+<ul>
+<li><a href="inspect-message.html" aria-current="page">Inspeccionar les parts d’un missatge</a></li>
+<li><a href="sign-in-apps.html">Aplicacions d’inici de sessió</a></li>
+<li><a href="command-line.html">Opcions de la línia d’ordres</a></li>
+</ul>
+</nav>
+</nav><main>
+<h1>Inspeccionar les parts d’un missatge</h1>
+<p class="summary">Examineu les parts, les capçaleres, el codi font i l’estructura del servidor d’un missatge, i comproveu si hi ha problemes.</p>
+<p>Per inspeccionar el missatge seleccionat, trieu <b>Missatge</b> &gt; <b>Opcions avançades</b> &gt; <b>Inspecciona el missatge</b> (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>I</kbd>). El mateix submenú és al menú del botó dret del missatge. L’Inspector de missatges s’obre amb tres pestanyes:</p>
+<ul>
+    <li><b>Estructura</b>: totes les parts en forma d’arbre, amb el número de part IMAP, el tipus, la codificació, la mida, el nom del fitxer i el Content-ID. <b>Esquema</b> mostra les parts de la còpia d’aquest ordinador; també es poden desplegar els missatges adjunts sense codificació de transferència. <b>Servidor</b> mostra la BODYSTRUCTURE del mateix servidor, una part per línia. <b>Anotacions</b> posa nom a cada camp; <b>Copia la BODYSTRUCTURE</b> la copia sense els noms.</li>
+    <li><b>Capçaleres</b>: les capçaleres de la part seleccionada, cadascuna amb el seu número de línia dins del missatge.</li>
+    <li><b>Codi font</b>: el codi font del missatge, fins a 4 MiB, amb les línies visibles de la part seleccionada ressaltades. <b>Visualitza</b> &gt; <b>Codi font del missatge</b> obre aquesta pestanya.</li>
+</ul>
+<p>Si trieu una part en qualsevol pestanya, queda seleccionada a totes. Sota les pestanyes podeu copiar els noms IMAP de la part seleccionada i una ordre <code>UID FETCH</code> a punt per fer servir. <b>En brut</b> en mostra el contingut tal com es va enviar, <b>Descodificat</b> descodificat: el text en el seu joc de caràcters i la resta en hexadecimal. Res no es mostra com una pàgina web. <b>Desa la part com a</b> desa la part completa com a fitxer i en descodifica la codificació de transferència quan correspon.</p>
+<h2>Problemes</h2>
+<p>Una part amb un problema queda marcada a l’esquema, i el botó de problemes que hi ha a sobre els llista tots. L’Inspector de missatges informa de les línies que superen el límit de 998 bytes, els delimitadors que falten, les dades 8-bit marcades com a 7bit, els enllaços <code>cid:</code> sense cap part corresponent i les parts en què la BODYSTRUCTURE del servidor no coincideix amb la còpia d’aquest ordinador. Una nota aporta informació útil, però no és un error.</p>
+<h2>Altres ordres avançades</h2>
+<table>
+    <tr><th>Ordre</th><th>Què fa</th></tr>
+    <tr><td><b>Copia la BODYSTRUCTURE</b></td><td>Copia en una sola línia la BODYSTRUCTURE del missatge que dona el servidor</td></tr>
+    <tr><td><b>Copia la ubicació del missatge</b></td><td>Copia on és el missatge al seu servidor, com a URL IMAP (RFC 5092)</td></tr>
+    <tr><td><b>Torna a baixar el missatge</b></td><td>Descarta la còpia local i sol·licita una altra baixada del servidor</td></tr>
+</table>
+<nav class="related"><a href="save-print-import.html">Desar, imprimir i importar missatges</a> <a href="message-not-shown.html">No es mostra un missatge</a> <a href="data-storage.html">On es guarden el correu i les contrasenyes</a></nav>
+</main></div>
+</body>
+</html>

@@ -95,6 +95,7 @@
 </ul>
 <h2>Options avancées</h2>
 <ul>
+<li><a href="inspect-message.html">Inspecter les parties d’un message</a></li>
 <li><a href="sign-in-apps.html">Applications de connexion</a></li>
 <li><a href="command-line.html">Options de la ligne de commande</a></li>
 </ul>
@@ -103,20 +104,20 @@
 <h1>Enregistrer, imprimer et importer des messages</h1>
 <p class="summary">Enregistrez des messages dans des fichiers, ouvrez et importez des fichiers de messages, imprimez un message et consultez ses en-têtes et son code source.</p>
 <h2>Enregistrer des messages dans des fichiers</h2>
-<p>Choisissez <b>Fichier</b> &gt; <b>Enregistrer sous</b> pour enregistrer le message affiché dans un fichier <code>.eml</code>, que les autres programmes de messagerie savent ouvrir. Si plusieurs messages sont sélectionnés, Inbox Classic demande un dossier et y enregistre chacun d'eux, nommé d'après son objet. L’enregistrement de plusieurs messages conserve les fichiers existants. Pour un seul message, le remplacement dépend du dialogue d’enregistrement du système.</p>
+<p>Choisissez <b>Fichier</b> &gt; <b>Enregistrer sous</b> pour enregistrer le message affiché dans un fichier <code>.eml</code>, que les autres programmes de messagerie savent ouvrir. Si plusieurs messages sont sélectionnés, Inbox Classic demande un dossier et y enregistre chacun d’eux, nommé d’après son objet. L’enregistrement de plusieurs messages conserve les fichiers existants et attribue des noms disponibles aux nouveaux fichiers. Pour un seul message, le remplacement dépend du dialogue d’enregistrement du système.</p>
 <p>Vous pouvez aussi faire glisser des messages de la liste sur le bureau ou dans un dossier du gestionnaire de fichiers.</p>
 <h2>Importer des fichiers de messages</h2>
-<p>Sélectionnez un dossier et choisissez <b>Fichier</b> &gt; <b>Importer des messages</b>, ou faites glisser des fichiers <code>.eml</code> sur un dossier de la liste des dossiers. Les messages sont mis en attente d’importation dans ce dossier du serveur ; ils apparaissent une fois l’opération terminée. Un fichier qui n'est pas un message n'est pas importé.</p>
+<p>Sélectionnez un dossier et choisissez <b>Fichier</b> &gt; <b>Importer des messages</b>, ou faites glisser des fichiers <code>.eml</code> sur un dossier de la liste des dossiers. Les messages sont mis en attente d’importation dans ce dossier du serveur ; ils apparaissent une fois l’opération terminée. Un fichier qui n’est pas un message n’est pas importé.</p>
 <h2>Ouvrir des fichiers de messages</h2>
-<p>Double-cliquez sur un fichier <code>.eml</code> dans le gestionnaire de fichiers, ou faites un clic droit dessus et ouvrez-le avec Inbox Classic. Il s'ouvre dans une fenêtre de message avec <b>Répondre</b>, <b>Répondre à tous</b>, <b>Transférer</b>, <b>Imprimer</b> et <b>Enregistrer sous</b>. Si une autre application l'ouvre, voir <a href="default-mail-program.html">Faire d'Inbox Classic votre application de messagerie</a>.</p>
+<p>Double-cliquez sur un fichier <code>.eml</code> dans le gestionnaire de fichiers, ou faites un clic droit dessus et ouvrez-le avec Inbox Classic. Il s’ouvre dans une fenêtre de message avec <b>Répondre</b>, <b>Répondre à tous</b>, <b>Transférer</b>, <b>Imprimer</b> et <b>Enregistrer sous</b>. Si une autre application l’ouvre, voir <a href="default-mail-program.html">Faire d'Inbox Classic votre application de messagerie</a>.</p>
 <h2>Imprimer</h2>
 <ol>
     <li>Choisissez <b>Fichier</b> &gt; <b>Imprimer</b> (<kbd>Ctrl</kbd>+<kbd>P</kbd>). La boîte de dialogue d’impression du système s’ouvre.</li>
-    <li>Choisissez l'imprimante, le nombre de copies et les pages, ou enregistrez en PDF.</li>
-    <li>Cliquez sur le bouton d'impression. Le message s'imprime avec son expéditeur, sa date, ses destinataires et son objet.</li>
+    <li>Choisissez l’imprimante, le nombre de copies et les pages, ou enregistrez en PDF.</li>
+    <li>Cliquez sur le bouton d’impression. Le message s’imprime avec son expéditeur, sa date, ses destinataires et son objet.</li>
 </ol>
 <h2>En-têtes et code source</h2>
-<p><b>Fichier</b> &gt; <b>Propriétés</b> (<kbd>Alt</kbd>+<kbd>Entrée</kbd>) affiche les en-têtes Internet du message : qui l'a envoyé, par quels serveurs et quand. L’affichage est limité aux premiers 256 Kio d’en-têtes. <b>Affichage</b> &gt; <b>Code source du message</b> (<kbd>Ctrl</kbd>+<kbd>U</kbd>) affiche le texte source du message, limité aux premiers 4 Mio. Un avertissement indique si le texte a été tronqué. <b>Enregistrer sous</b> dans cette fenêtre l'enregistre dans un fichier <code>.eml</code>.</p>
+<p><b>Fichier</b> &gt; <b>Propriétés</b> (<kbd>Alt</kbd>+<kbd>Entrée</kbd>) affiche dans son onglet <b>Général</b> l’essentiel du message : son expéditeur, son dossier, sa taille, ses pièces jointes, son type de sécurité et ses dates d’envoi et de réception. Le type de sécurité ne vérifie ni une signature ni l’identité de l’expéditeur. Son onglet <b>Détails</b> affiche les en-têtes Internet du message : qui l’a envoyé, par quels serveurs et quand. L’affichage est limité aux premiers 256 Kio d’en-têtes. <b>Affichage</b> &gt; <b>Code source du message</b> (<kbd>Ctrl</kbd>+<kbd>U</kbd>) affiche le texte source du message, limité aux premiers 4 Mio, dans l’Inspecteur de message. Un avertissement indique si le texte a été tronqué. <b>Enregistrer sous</b> dans cette fenêtre l’enregistre dans un fichier <code>.eml</code>.</p>
 <nav class="related"><a href="attachments.html">Pièces jointes</a> <a href="folders.html">Travailler avec les dossiers</a> <a href="address-book.html">Le carnet d'adresses</a></nav>
 </main></div>
 </body>

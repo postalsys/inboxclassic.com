@@ -95,6 +95,7 @@
 </ul>
 <h2>Avansert</h2>
 <ul>
+<li><a href="inspect-message.html">Undersøk delene i en melding</a></li>
 <li><a href="sign-in-apps.html">Påloggingsapper</a></li>
 <li><a href="command-line.html">Kommandolinjealternativer</a></li>
 </ul>
@@ -103,10 +104,10 @@
 <h1>Lagre, skriv ut og importer meldinger</h1>
 <p class="summary">Lagre meldinger som filer, åpne og importer meldingsfiler, skriv ut en melding og se meldingshodene og kilden.</p>
 <h2>Lagre meldinger som filer</h2>
-<p>Velg <b>Fil</b> &gt; <b>Lagre som</b> for å lagre meldingen som vises, som en <code>.eml</code>-fil, som andre e-postprogrammer kan åpne. Når flere meldinger er merket, spør programmet etter en mappe og lagrer hver melding der, med emnet som navn. Ved slik lagring av flere meldinger blir eksisterende filer ikke erstattet. Når du lagrer én melding, kan du bekrefte at en eksisterende fil skal erstattes i lagringsvinduet.</p>
+<p>Velg <b>Fil</b> &gt; <b>Lagre som</b> for å lagre meldingen som vises, som en <code>.eml</code>-fil, som andre e-postprogrammer kan åpne. Når flere meldinger er merket, spør programmet etter en mappe og lagrer hver melding der, med emnet som navn. Ved slik lagring av flere meldinger beholdes eksisterende filer, og nye filer får ledige navn. Når du lagrer én melding, kan du bekrefte at en eksisterende fil skal erstattes i lagringsvinduet.</p>
 <p>Du kan også dra meldinger fra listen til skrivebordet eller til en mappe i filbehandleren.</p>
 <h2>Importer meldingsfiler</h2>
-<p>Merk en mappe og velg <b>Fil</b> &gt; <b>Importer meldinger</b>, eller dra <code>.eml</code>-filer til en mappe i mappelisten. Meldingene legges i den mappen, også på serveren. En fil som ikke er en melding, blir ikke importert.</p>
+<p>Merk en mappe og velg <b>Fil</b> &gt; <b>Importer meldinger</b>, eller dra <code>.eml</code>-filer til en mappe i mappelisten. Meldingene settes i kø for import til den valgte servermappen og vises når operasjonen er ferdig. En fil som ikke er en melding, blir ikke importert.</p>
 <h2>Åpne meldingsfiler</h2>
 <p>Dobbeltklikk på en <code>.eml</code>-fil i filbehandleren, eller høyreklikk på den og åpne den med Inbox Classic. Den åpnes i et meldingsvindu med <b>Svar</b>, <b>Svar alle</b>, <b>Videresend</b>, <b>Skriv ut</b> og <b>Lagre som</b>. Se <a href="default-mail-program.html">Velg Inbox Classic som standard e-postprogram</a> hvis en annen app åpner den.</p>
 <h2>Skriv ut</h2>
@@ -116,7 +117,7 @@
     <li>Klikk på utskriftsknappen. Meldingen skrives ut med avsender, dato, mottakere og emne.</li>
 </ol>
 <h2>Meldingshoder og kilde</h2>
-<p><b>Fil</b> &gt; <b>Egenskaper</b> (<kbd>Alt</kbd>+<kbd>Enter</kbd>) viser Internett-hodene til meldingen: opplysninger om avsender, serverne meldingen har passert, og tidspunkt. <b>Vis</b> &gt; <b>Meldingskilde</b> (<kbd>Ctrl</kbd>+<kbd>U</kbd>) viser meldingskilden som tekst, begrenset til 4 MB. Visningen av meldingshoder er begrenset til 256 kB; den lagrede filen inneholder fortsatt hele meldingen. <b>Lagre som</b> i det vinduet lagrer den som en <code>.eml</code>-fil.</p>
+<p><b>Fil</b> &gt; <b>Egenskaper</b> (<kbd>Alt</kbd>+<kbd>Enter</kbd>) viser opplysninger om meldingen på fanen <b>Generelt</b>: avsender, mappe, størrelse, vedlegg, sikkerhetstype og dato for sending og mottak. Sikkerhetstypen bekrefter ikke en digital signatur eller avsenderens identitet. Fanen <b>Detaljer</b> viser meldingshodene: opplysninger om avsender, serverne meldingen har passert, og tidspunkt. Høyst de første 256 KiB av meldingshodene vises. <b>Vis</b> &gt; <b>Meldingskilde</b> (<kbd>Ctrl</kbd>+<kbd>U</kbd>) viser meldingskilden som tekst, opptil de første 4 MiB, i Meldingsinspektøren. En merknad viser når visningen er avkortet. <b>Lagre som</b> i det vinduet lagrer den som en <code>.eml</code>-fil.</p>
 <nav class="related"><a href="attachments.html">Vedlegg</a> <a href="folders.html">Arbeid med mapper</a> <a href="address-book.html">Adresseboken</a></nav>
 </main></div>
 </body>
